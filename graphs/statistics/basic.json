@@ -76016,7 +76016,25 @@
    "school": "원광대학교",
    "source": "https://bigdata-finstats.wku.ac.kr/?page_id=881#popup_16483",
    "research": "확률변수의 가중합과 완전수렴",
-   "scope": "학부 명단"
+   "listing": "https://wgs.wku.ac.kr/?page_id=790"
+  },
+  {
+   "id": "statistics|원광대학교|김혁주",
+   "school": "원광대학교",
+   "name": "김혁주",
+   "research": "",
+   "source": "https://wgs.wku.ac.kr/?page_id=790",
+   "scope": "학과대학원 위원회 명단. 현직 여부 미확인",
+   "listing": "https://bigdata-finstats.wku.ac.kr/?p=2076"
+  },
+  {
+   "id": "statistics|원광대학교|백종일",
+   "school": "원광대학교",
+   "name": "백종일",
+   "research": "확률과정의 종속성",
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001845950",
+   "scope": "학과대학원 위원회 명단. 현직 여부 미확인",
+   "listing": "https://wgs.wku.ac.kr/?page_id=790"
   },
   {
    "id": "statistics|을지대학교|강민수",

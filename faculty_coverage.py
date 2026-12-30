@@ -62,12 +62,14 @@ def network_index(graph):
     """One row per professor and publication. Preserve author spellings as listed."""
     output = io.StringIO(newline="")
     writer = csv.writer(output, lineterminator="\n")
-    writer.writerow(["교수 ID", "연도", "제목", "저자 표기", "공저자 표기", "DOI", "서지 근거"])
+    writer.writerow(["교수 ID", "연도", "제목", "저자 표기", "공저자 표기", "DOI", "대조 기준", "추가 근거", "서지 근거"])
     for key, works in sorted(graph["network"].items()):
         for work in sorted(works, key=lambda x: (-int(x["year"]), x["title"])):
             writer.writerow(safe_cell(x) for x in (
                 key, work["year"], work["title"], work.get("author", ""),
-                " / ".join(a[0] for a in work["coauthors"]), work.get("doi", ""), work["source"],
+                " / ".join(a[0] for a in work["coauthors"]), work.get("doi", ""),
+                work.get("basis", work["evidence"]), work.get("collaboration_source", work.get("anchor", "")),
+                work["source"],
             ))
     return output.getvalue()
 
@@ -103,6 +105,8 @@ def school_index(graphs):
         "교수별 근거는 [통계학](graphs/statistics/evidence.csv)과 [사회학](graphs/sociology/evidence.csv)에서 확인할 수 있다.",
         "공저 논문과 저자 목록은 [통계학](graphs/statistics/publications.csv)과 [사회학](graphs/sociology/publications.csv)에,",
         "같은 지도교수와 논문위원장을 확인한 근거는 [통계학](graphs/statistics/training.csv)과 [사회학](graphs/sociology/training.csv)에 있다.", "",
+        "동일인 여부가 불확실해 그래프에서 제외한 서지는 [통계학](graphs/statistics/review.csv)과 [사회학](graphs/sociology/review.csv)에서 따로 확인한다.", "",
+        "공시 과정과 명단의 차이, 학위논문과 보직 자료의 적용 범위는 [대조 기록](DATA.md#과정과-교수-명단을-대조한-기준)에 정리했다.", "",
         "학교명은 공시 표기를 따른다. 대학원 과정과 교과는 관련 후보도 포함한다. 교수 명단만 있는 학교도 포함한다. 교수 기록이 있어도 학교 전체 명단이나 개별 과정 소속, 지도 권한까지 확인한 것은 아니다.",
         "기본 검색은 연구 분야가 있고 시점·범위 제한이 없는 교수 기록 수다. 내부 공동논문은 학교마다 한 번, 인물 연결은 출발 교수마다 한 번씩 센다.",
         "공통 지도교수는 자료 내 교수끼리의 연결이다. 지도 동료는 그중 지도 시기가 겹친 사람과 자료 밖에서 확인한 동료를 합친다. 공통 위원장은 동일 시점의 학위논문위원장 기록이다. 0은 미확인을 뜻한다.", "",
@@ -114,12 +118,20 @@ def school_index(graphs):
         grad = {p["institution"] for p in graph["programs"]
                 if p["group"] != "관련 후보" and "대학원" in p["kind"]}
         known = {t["school"] for t in graph["faculty"]}
+        screened = {t["school"] for t in graph["faculty"]
+                    if not t.get("scope") and not t.get("period") and t["research"].strip()}
+        historical = known - {t["school"] for t in graph["faculty"] if not t.get("period")}
         lines.extend([
             "## " + {"statistics": "통계학", "sociology": "사회학"}[graph["field"]], "",
             f"중심 전공 학교 {len(core)}곳 중 {len(core & known)}곳에서 교수 기록을 확인했다. "
             f"대학원에 중심 전공이 있는 학교는 {len(grad)}곳이며 그중 {len(grad & known)}곳에 교수 기록이 있다. "
             f"관련 후보까지 포함한 공시 학교 {len(catalog)}곳 중 {len(catalog & known)}곳에 교수 기록이 있다. "
             f"교수 명단만 있는 학교까지 더하면 {len(schools)}곳 중 {len(known)}곳이다.", "",
+            f"중심 대학원 중 연구 분야로 기본 검색에 나오는 학교는 {len(grad & screened)}곳이다.",
+            "기본 검색에 나오지 않는 중심 대학원 소재 학교 · " + (", ".join(sorted(grad - screened)) or "없음"),
+            "",
+            "교수 기록이 모두 과거 시점으로 한정된 학교 · " + (", ".join(sorted(historical)) or "없음"),
+            "",
             "| 학교 표기 | 분류 | 대학원 과정 | 대학원 교과 | 교수 기록 | 기본 검색 | 박사 이력 | 내부 공동논문 | "
             "연구 분야 | 연구실 | CV | 교수–논문 연결 | 지도·위원 프로필 | 지도 동료 | 공통 지도교수 | 공통 위원장 |",
             "|---|---|" + "---:|" * 14,

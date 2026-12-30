@@ -19,3 +19,4 @@ private/
 !/graphs/*/evidence.csv
 !/graphs/*/training.csv
 !/graphs/*/publications.csv
+!/graphs/*/review.csv

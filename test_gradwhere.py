@@ -205,6 +205,49 @@ class GradWhereTests(unittest.TestCase):
                 dois = [p["doi"].casefold() for p in papers if p.get("doi")]
                 self.assertEqual(len(dois), len(set(dois)), uid)
 
+    def test_review_queue_is_separate_from_graphs(self):
+        import csv
+        for field in ("statistics", "sociology"):
+            graph = read(field, "expanded")
+            faculty = {entry["id"]: entry for entry in graph["faculty"]}
+            published = {(uid, w["source"]) for uid, works in graph["network"].items() for w in works}
+            published.update((uid, p["source"]) for p in graph["papers"] for uid in p["authors"])
+            seen = set()
+            with (ROOT / field / "review.csv").open(encoding="utf8", newline="") as stream:
+                rows = csv.reader(stream)
+                next(rows)
+                for uid, org, year, title, ref, url in rows:
+                    self.assertEqual(ref, faculty[uid]["source"])
+                    self.assertTrue(org and title and year.isdigit())
+                    self.assertTrue(url.startswith("https://www.kci.go.kr/"))
+                    self.assertNotIn((uid, url), published | seen)
+                    self.assertFalse(title.lstrip().startswith(("=", "-", "+", "@")))
+                    seen.add((uid, url))
+
+    def test_publication_identity_evidence(self):
+        for field in ("statistics", "sociology"):
+            graph = read(field, "expanded")
+            for uid, works in graph["network"].items():
+                for work in works:
+                    if not work.get("basis"):
+                        continue
+                    self.assertIn(work["basis"], {"department", "collaboration", "publication"})
+                    self.assertTrue(work["anchor"].startswith("https://"))
+                    self.assertTrue(work["affiliation"])
+                    if work["basis"] == "collaboration":
+                        self.assertTrue(work["collaboration_source"].startswith("https://"))
+        q = ("부산대학교", "공간통계학", "")
+        a, b = (packet(read("statistics", v), *q) for v in ("basic", "expanded"))
+        self.assertEqual(a["faculty"], b["faculty"])
+        self.assertNotIn("neighbors", a)
+        self.assertIn("이동혁", [t["name"] for t in b["neighbors"]])
+
+    def test_shared_advisor_across_degree_programs(self):
+        b = packet(read("statistics", "expanded"), "서울대학교", "인과관계추론", "")
+        uid = "statistics|서울대학교|이권상"
+        self.assertIn("Edward H. Kennedy", [t["name"] for t in b["peers"][uid]])
+        self.assertNotIn("Edward H. Kennedy", [t["name"] for t in b["neighbors"]])
+
     def test_verified_shared_supervision(self):
         query = ("동국대학교", "생물통계", "")
         a, b = [packet(read("statistics", v), *query) for v in ("basic", "expanded")]

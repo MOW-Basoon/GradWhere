@@ -7,7 +7,7 @@
   "programs": "학과 과정 → institution 학교, curriculum 교육과정 목록. 각 ref는 sources 참조",
   "faculty": "교수 → school 학교, research 공개 연구 분야, taught_unspecified_level 담당 이력(수준 미확인), lab [연구실 명칭, 근거, 홈페이지]. 연구실 연결은 지도 가능성 미확인. listing은 별도 명단 출처. scope는 관련 과정·학부·연구소 명단에서 확인한 범위이며 해당 과정의 대학원 지도 자격은 미확인.",
   "experience": "교수 ID → doctorate [박사 이력, 근거], advisors 당시 지도자. papers.authors는 확인한 공저자 ID 일부. 현재 협력 여부 미확인. appointments [기관, 역할, 출처] 및 postdoc_mentors는 박사후 경력. cv는 이력서 링크. committee_chairs는 논문 위원회 공동위원장이다. advisor_source는 별도 박사 지도 출처, committee_source는 위원장 확인 근거다.",
-  "network": "교수 ID → 논문 → coauthors [이름, 논문에 기재된 소속 목록]. 소속은 현재 근무지로 해석하지 않는다. profile_doi는 연구자 페이지와 DOI 대조, profile_citation은 교수의 공개 서지. 동명이인 가능성에 유의한다.",
+  "network": "교수 ID → 논문 → coauthors [이름, 논문에 기재된 소속 목록]. 소속은 현재 근무지로 해석하지 않는다. profile_doi는 연구자 페이지와 DOI 대조, profile_citation은 교수의 공개 서지. KCI 기반 추가분은 학과, 대학의 공동연구자 기록 또는 연구자별 논문 제목을 추가 확인했다. 동명이인 가능성에 유의한다.",
   "neighbor_profiles": "교수 ID → 직접 연결된 연구자. advisors 박사 지도교수, postdoc_mentors 박사후 멘토, committee_chairs 논문위원회 위원장. relation_source는 관계, source는 연구 주제 근거. 소개 여부는 미확인.",
   "peers": "교수 ID → 같은 지도교수 아래 박사과정 기간이 겹친 연구자. periods는 출발 교수와 상대의 재학 또는 지도 연도 범위다. sources는 학위·지도·기간 관련 근거다. 공동 활동은 activity에 별도로 기록한다. 친분·소개·연구실 문화는 미확인.",
   "chair_peers": "교수 ID → 동일 시점에 같은 학위논문위원장 또는 공동위원장을 둔 박사과정 연구자. evidence_year의 공동 명단과 양쪽 학위 기록을 확인한다. 직접 지도·사적 교류 여부는 미확인.",
@@ -26978,6 +26978,15 @@
    "id": "sociology|고려대학교|정일준"
   },
   {
+   "id": "sociology|공주교육대학교|장원순",
+   "school": "공주교육대학교",
+   "name": "장원순",
+   "research": "인권과 시민교육, 인공지능과 민주주의",
+   "source": "https://www.khlea.org/html/sub0301.html?Page=1&code=478133&issue=36455&journal=1&pageNm=article&searchType=&searchValue=&year=2025",
+   "scope": "사회과교육과 및 교육대학원 시민교육 분야 석사논문 지도 이력. 현 과정 담당 미확인",
+   "listing": "https://riss.kr/search/detail/DetailView.do?control_no=817904ea35685a91ffe0bdc3ef48d419&keyword=&p_mat_type=be54d9b8bc7cdb09"
+  },
+  {
    "id": "sociology|국립목포대학교|강민겸",
    "school": "국립목포대학교",
    "name": "강민겸",
@@ -28623,6 +28632,69 @@
    "id": "sociology|한림대학교|엄한진"
   },
   {
+   "id": "sociology|한세대학교|CHEN HUANCHANG",
+   "school": "한세대학교",
+   "name": "CHEN HUANCHANG",
+   "research": "",
+   "source": "https://www.christiandaily.co.kr/amp/news/156840",
+   "scope": "인문사회학부 중국어전공 주임 기록",
+   "period": "2026년 3월 1일 보직 기준. 이후 변경 여부 미확인"
+  },
+  {
+   "id": "sociology|한세대학교|김상철",
+   "school": "한세대학교",
+   "name": "김상철",
+   "research": "",
+   "source": "https://www.christiandaily.co.kr/amp/news/156840",
+   "scope": "인문사회학부 사회복지학전공 주임 기록",
+   "period": "2026년 3월 1일 보직 기준. 이후 변경 여부 미확인"
+  },
+  {
+   "id": "sociology|한세대학교|오지은",
+   "school": "한세대학교",
+   "name": "오지은",
+   "research": "",
+   "source": "https://www.christiandaily.co.kr/amp/news/156840",
+   "scope": "인문사회학부 관광경영학전공 주임 기록",
+   "period": "2026년 3월 1일 보직 기준. 이후 변경 여부 미확인"
+  },
+  {
+   "id": "sociology|한세대학교|윤준영",
+   "school": "한세대학교",
+   "name": "윤준영",
+   "research": "",
+   "source": "https://www.christiandaily.co.kr/amp/news/156840",
+   "scope": "인문사회학부 영어전공 주임 기록",
+   "period": "2026년 3월 1일 보직 기준. 이후 변경 여부 미확인"
+  },
+  {
+   "id": "sociology|한세대학교|이성대",
+   "school": "한세대학교",
+   "name": "이성대",
+   "research": "",
+   "source": "https://www.christiandaily.co.kr/amp/news/156840",
+   "scope": "인문사회학부 경찰행정학전공 주임 기록",
+   "period": "2026년 3월 1일 보직 기준. 이후 변경 여부 미확인"
+  },
+  {
+   "id": "sociology|한세대학교|조승국",
+   "school": "한세대학교",
+   "name": "조승국",
+   "research": "",
+   "source": "https://www.christiandaily.co.kr/amp/news/156840",
+   "scope": "인문사회학부 경영학전공 주임 기록",
+   "period": "2026년 3월 1일 보직 기준. 이후 변경 여부 미확인"
+  },
+  {
+   "id": "sociology|한세대학교|홍숙영",
+   "school": "한세대학교",
+   "name": "홍숙영",
+   "research": "",
+   "source": "https://www.christiandaily.co.kr/amp/news/156840",
+   "scope": "인문사회학부 미디어커뮤니케이션전공 주임 기록",
+   "period": "2026년 3월 1일 보직 기준. 이후 변경 여부 미확인"
+  },
+  {
    "id": "sociology|한신대학교|김종엽",
    "school": "한신대학교",
    "name": "김종엽",
@@ -29480,6 +29552,24 @@
    "authors": [
     "sociology|서울대학교|이도훈",
     "sociology|연세대학교|염유식"
+   ]
+  },
+  {
+   "title_or_doi": "From the Public Square to Institutional Politics: A Comparative Text Analysis of Speeches at Yoon Suk-yeol Resignation Rallies, Presidential Addresses, and National Policy Agendas",
+   "year": 2026,
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354480",
+   "authors": [
+    "sociology|강원대학교|김이선",
+    "sociology|한림대학교|김정환"
+   ]
+  },
+  {
+   "title_or_doi": "10.37243/kahms.2025.69.27",
+   "year": 2025,
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003241391",
+   "authors": [
+    "sociology|고려대학교|장서현",
+    "sociology|숭실대학교|백경민"
    ]
   }
  ],
@@ -31956,6 +32046,355 @@
       []
      ]
     ]
+   }
+  ],
+  "sociology|강원대학교|김재훈": [
+   {
+    "year": 2024,
+    "title": "The Effect of Trust on Happiness: A Comparison between Korea and China",
+    "author": "김재훈",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003053622",
+    "evidence": "profile_citation",
+    "anchor": "https://sociology.kangwon.ac.kr/sociology/prof/professor.do",
+    "affiliation": "강원대학교 사회학과",
+    "coauthors": [
+     [
+      "강산",
+      [
+       "강원대학교 사회학과"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.17789/discou.2024.27.1.003"
+   }
+  ],
+  "sociology|경북대학교|신형진": [
+   {
+    "year": 2024,
+    "title": "Bilingualism and social exclusion among multicultural youth in South Korea",
+    "author": "신형진",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003114253",
+    "evidence": "profile_citation",
+    "anchor": "https://research.knu.ac.kr/en/persons/hyoung-jin-shin/",
+    "affiliation": "경북대학교 사회학과",
+    "coauthors": [
+     [
+      "이준엽",
+      [
+       "경북대학교 사회과학연구원"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.14816/sky.2024.35.3.91"
+   }
+  ],
+  "sociology|아주대학교|김한상": [
+   {
+    "year": 2024,
+    "title": "The Identity Negotiation and Sustainability of the Migrant Community: An Ethnographic Study of the Suwon Migrant Center",
+    "author": "김한상",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003165626",
+    "evidence": "profile_citation",
+    "anchor": "https://www.ajou.ac.kr/soci/faculty/faculty.do",
+    "affiliation": "아주대학교 사회학과",
+    "coauthors": [
+     [
+      "남궁민재",
+      [
+       "아주대학교 사회학과"
+      ]
+     ],
+     [
+      "이혜지",
+      [
+       "아주대학교 사회학과"
+      ]
+     ],
+     [
+      "위수한",
+      [
+       "아주대학교 사회학과"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.17249/CCS.2024.12.30.2.57"
+   }
+  ],
+  "sociology|경희대학교|김은성": [
+   {
+    "year": 2025,
+    "title": "Government, Victims, and Expertise in the Discourse of Social Disasters: An Interpretive Policy Analysis",
+    "author": "김은성",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003224902",
+    "evidence": "profile_citation",
+    "anchor": "https://soc.khu.ac.kr/soc/user/bbs/BMSR00047/list.do?menuNo=1100053",
+    "affiliation": "경희대학교 사회학과",
+    "coauthors": [
+     [
+      "류현숙",
+      [
+       "한국행정연구원"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.14251/crisisonomy.2025.21.6.1"
+   }
+  ],
+  "sociology|영남대학교|허창덕": [
+   {
+    "year": 2025,
+    "title": "The Effects of Long-Term Care in Institutional Elderly Care in China on Older Adults’ Life Satisfaction: Focusing on the Mediating Roles of Psychological Resilience and Social Support",
+    "author": "허창덕",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003293102",
+    "evidence": "profile_citation",
+    "anchor": "https://socio.yu.ac.kr/socio/intro/faculty-full-time.do",
+    "affiliation": "영남대학교 사회학과 교수",
+    "coauthors": [
+     [
+      "오디",
+      [
+       "영남대학교 사회학과 박사과정"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.17949/jneac.1.85.202512.024"
+   }
+  ],
+  "sociology|강원대학교|김이선": [
+   {
+    "year": 2026,
+    "title": "From the Public Square to Institutional Politics: A Comparative Text Analysis of Speeches at Yoon Suk-yeol Resignation Rallies, Presidential Addresses, and National Policy Agendas",
+    "author": "김이선",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354480",
+    "evidence": "profile_citation",
+    "anchor": "https://sociology.kangwon.ac.kr/sociology/prof/professor.do",
+    "affiliation": "강원대학교 사회학과",
+    "coauthors": [
+     [
+      "박상은",
+      [
+       "충북대학교 사회학과"
+      ]
+     ],
+     [
+      "김정환",
+      [
+       "한림대학교 사회학과"
+      ]
+     ],
+     [
+      "유현미",
+      [
+       "국립창원대학교 사회과학연구소"
+      ]
+     ],
+     [
+      "장진범",
+      [
+       "충북대학교 사회학과"
+      ]
+     ]
+    ],
+    "basis": "department"
+   }
+  ],
+  "sociology|한림대학교|김정환": [
+   {
+    "year": 2026,
+    "title": "From the Public Square to Institutional Politics: A Comparative Text Analysis of Speeches at Yoon Suk-yeol Resignation Rallies, Presidential Addresses, and National Policy Agendas",
+    "author": "김정환",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354480",
+    "evidence": "profile_citation",
+    "anchor": "https://liberalarts.hallym.ac.kr/soc/2585/subview.do",
+    "affiliation": "한림대학교 사회학과",
+    "coauthors": [
+     [
+      "김이선",
+      [
+       "강원대학교 사회학과"
+      ]
+     ],
+     [
+      "박상은",
+      [
+       "충북대학교 사회학과"
+      ]
+     ],
+     [
+      "유현미",
+      [
+       "국립창원대학교 사회과학연구소"
+      ]
+     ],
+     [
+      "장진범",
+      [
+       "충북대학교 사회학과"
+      ]
+     ]
+    ],
+    "basis": "department"
+   }
+  ],
+  "sociology|중앙대학교|서찬석": [
+   {
+    "year": 2025,
+    "title": "Moving Apart, Coming Together: The Formation of an LGBTQ Movement Community in South Korea",
+    "source": "https://sociology.cau.ac.kr/FileData/202505/250531205046_2.pdf#page=1",
+    "evidence": "profile_citation",
+    "author": "Chan S. Suh",
+    "coauthors": [
+     [
+      "Seong-Jo Jeong",
+      []
+     ],
+     [
+      "Heeyoung Lee",
+      []
+     ]
+    ]
+   }
+  ],
+  "sociology|고려대학교|신은경": [
+   {
+    "year": 2026,
+    "title": "When the Classroom Disappeared: The Paradox of Assortativity in Co-Enrollment Networks",
+    "source": "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=2",
+    "evidence": "profile_citation",
+    "author": "Shin EK",
+    "coauthors": [
+     [
+      "Lee, B.",
+      []
+     ],
+     [
+      "Bae, J.",
+      []
+     ],
+     [
+      "So, J.",
+      []
+     ]
+    ]
+   }
+  ],
+  "sociology|서울대학교|김석호": [
+   {
+    "year": 2015,
+    "title": "What Made the Civic Type of National Identity More Important among Koreans? A Comparison between 2003 and 2010",
+    "author": "김석호",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002064550",
+    "evidence": "profile_citation",
+    "anchor": "https://sociology.snu.ac.kr/snu__professor/kim-seok-ho/",
+    "affiliation": "서울대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "양종회",
+      [
+       "성균관대학교"
+      ]
+     ],
+     [
+      "노민하",
+      [
+       "서울대학교"
+      ]
+     ]
+    ],
+    "doi": "https://doi.org/10.21588/dns.2015.44.3.007"
+   }
+  ],
+  "sociology|고려대학교|장서현": [
+   {
+    "year": 2025,
+    "title": "Factors Associated with Work-Related Injuries among Male Platform Delivery and Transportation Workers",
+    "author": "장서현",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003241391",
+    "evidence": "profile_citation",
+    "anchor": "https://socio.korea.ac.kr/socio/professor/emeritus.do?mode=view&articleNo=289203&article.offset=0&articleLimit=20",
+    "affiliation": "고려대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "백경민",
+      [
+       "숭실대학교"
+      ]
+     ]
+    ],
+    "doi": "https://doi.org/10.37243/kahms.2025.69.27"
+   }
+  ],
+  "sociology|숭실대학교|백경민": [
+   {
+    "year": 2025,
+    "title": "Factors Associated with Work-Related Injuries among Male Platform Delivery and Transportation Workers",
+    "author": "백경민",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003241391",
+    "evidence": "profile_citation",
+    "anchor": "https://socio.korea.ac.kr/socio/professor/emeritus.do?mode=view&articleNo=289203&article.offset=0&articleLimit=20",
+    "affiliation": "숭실대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "장서현",
+      [
+       "고려대학교"
+      ]
+     ]
+    ],
+    "doi": "https://doi.org/10.37243/kahms.2025.69.27"
+   }
+  ],
+  "sociology|부산대학교|주윤정": [
+   {
+    "year": 2025,
+    "title": "Living with “Slow Disaster”: Collective Efficacy, Local Wisdom, and Community Resilience in Post‐Tsunami Aceh",
+    "author": "주윤정",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003305025",
+    "evidence": "profile_citation",
+    "anchor": "https://scholar2.pusan.ac.kr/researchers/01a1906d-3831-75c8-b846-886f12edd682",
+    "affiliation": "부산대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "Saiful Mahdi",
+      [
+       "Universitas Syiah Kuala"
+      ]
+     ],
+     [
+      "Samia Sakinah Mahdi",
+      [
+       "Universitas Syiah Kuala"
+      ]
+     ],
+     [
+      "SungYong Lee",
+      [
+       "Soka University"
+      ]
+     ],
+     [
+      "Muhammad Riza Nurdin",
+      [
+       "International Centre for Aceh and Indian Ocean Studies"
+      ]
+     ],
+     [
+      "Rahmadhania",
+      [
+       "Institute for Statistics and Socio-Ecological Development"
+      ]
+     ]
+    ],
+    "doi": "https://doi.org/10.21588/dns.2025.54.4.001"
    }
   ]
  },

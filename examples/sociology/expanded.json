@@ -54,7 +54,35 @@
   "chair_peers": {},
   "peers": {},
   "neighbor_profiles": {},
-  "network": {},
+  "network": {
+    "sociology|서울대학교|김석호": [
+      {
+        "year": 2015,
+        "title": "What Made the Civic Type of National Identity More Important among Koreans? A Comparison between 2003 and 2010",
+        "author": "김석호",
+        "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002064550",
+        "evidence": "profile_citation",
+        "anchor": "https://sociology.snu.ac.kr/snu__professor/kim-seok-ho/",
+        "affiliation": "서울대학교",
+        "basis": "publication",
+        "coauthors": [
+          [
+            "양종회",
+            [
+              "성균관대학교"
+            ]
+          ],
+          [
+            "노민하",
+            [
+              "서울대학교"
+            ]
+          ]
+        ],
+        "doi": "https://doi.org/10.21588/dns.2015.44.3.007"
+      }
+    ]
+  },
   "cv": {},
   "experience": {
     "sociology|서울대학교|김석호": {
