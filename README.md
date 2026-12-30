@@ -1,6 +1,6 @@
 # StatKG · 통계학과 대학원 탐색
 
-**팀 공통본** · [발표용 사례와 분업안](PRESENTATION.md) · [실습 노트북](StatKG_Lab.ipynb) · [공통 데이터](data/StatKG.json) · [연구자 연결 근거](data/links.json)
+**팀 공통본** · [팀의 역할과 검색 검증 기록](PRESENTATION.md) · [실습 노트북](StatKG_Lab.ipynb) · [공통 데이터](data/StatKG.json) · [연구자 연결 근거](data/links.json)
 
 저장소 전체를 받아 폴더 안에서 실행한다. 터미널에서는 별도 설치 없이 다음 명령으로 비교할 수 있다.
 
