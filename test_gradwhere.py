@@ -10,7 +10,7 @@ class GradWhereTests(unittest.TestCase):
                 continue
             a, b = [read(folder.name, v) for v in ("basic", "expanded")]
             self.assertEqual(a["field"], folder.name)
-            self.assertEqual(set(b) - set(a), {"experience", "papers", "network", "cv", "neighbor_profiles"})
+            self.assertEqual(set(b) - set(a), {"experience", "papers", "network", "cv", "neighbor_profiles", "peers"})
             for k in a:
                 if k != "relations":
                     self.assertEqual(a[k], b[k])
@@ -80,13 +80,47 @@ class GradWhereTests(unittest.TestCase):
         self.assertIn("Larry Wasserman", [p["name"] for p in people])
         self.assertTrue(any(p["curriculum"] for p in result["programs"]))
 
+    def test_peers(self):
+        for field in ("statistics", "sociology"):
+            graph = read(field, "expanded")
+            for uid, people in graph["peers"].items():
+                self.assertEqual(len(people), len({p["name"] for p in people}))
+                for p in people:
+                    self.assertIn(p["advisor"], graph["experience"][uid]["advisors"])
+                    if "faculty_id" in p:
+                        reverse_link = graph["peers"][p["faculty_id"]]
+                        self.assertTrue(any(
+                            other.get("faculty_id") == uid and
+                            other["periods"] == p["periods"][::-1] and
+                            other["advisor"] == p["advisor"] for other in reverse_link))
+                    (a, b), (c, d) = p["periods"]
+                    self.assertLess(max(a, c), min(b, d))
+                    self.assertGreaterEqual(len(set(p["sources"])), 3)
+                    for url in p["sources"]:
+                        self.assertRegex(url, "^https://")
+                    if "activity" in p:
+                        self.assertRegex(p["activity"][1], "^https://")
+        q = ("서울대학교", "위상자료분석", "통계적 기계학습")
+        self.assertNotIn("peers", packet(read("statistics", "basic"), *q))
+        result = packet(read("statistics", "expanded"), *q)
+        self.assertEqual(list(result["peers"]), ["statistics|서울대학교|김지수"])
+        self.assertIn("Yen-Chi Chen", [p["name"] for p in next(iter(result["peers"].values()))])
+        self.assertFalse(packet(read("statistics", "expanded"), "서울대학교", "없는주제", "")["peers"])
+
+    def test_related_departments(self):
+        graph = read("statistics", "expanded")
+        q = ("한국과학기술원", "데이터사이언스", "")
+        self.assertFalse(packet(graph, *q)["faculty"])
+        self.assertTrue(packet(graph, *q, adjacent=True)["faculty"])
+
     def test_all_observed_queries(self):
         from evidence_check import measure
         for folder in ROOT.iterdir():
             if folder.is_dir() and (folder / "basic.json").is_file():
-                total, added, neighbors, missing = measure(folder.name)
+                total, added, neighbors, missing, peers = measure(folder.name)
                 self.assertGreater(total, 0)
                 self.assertLessEqual(neighbors, added)
+                self.assertLessEqual(peers, neighbors)
                 self.assertLessEqual(added, total)
                 self.assertLessEqual(missing, total)
 

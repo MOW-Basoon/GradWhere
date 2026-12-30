@@ -51,6 +51,86 @@
       "website": "https://jkim82133.github.io/"
     }
   ],
+  "peers": {
+    "statistics|서울대학교|김지수": [
+      {
+        "name": "Yen-Chi Chen",
+        "advisor": "Larry Wasserman",
+        "periods": [
+          [
+            2013,
+            2018
+          ],
+          [
+            2012,
+            2016
+          ]
+        ],
+        "research": "위상자료분석, 군집분석, 천문통계학",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://faculty.washington.edu/yenchic/CV_yenchic.pdf",
+          "https://geometrica.saclay.inria.fr/collaborations/CATS/CATS.html"
+        ],
+        "activity": [
+          "CATS 공동 연구팀",
+          "https://geometrica.saclay.inria.fr/collaborations/CATS/CATS.html"
+        ],
+        "work": [
+          "은하와 우주 거대구조 필라멘트 분석",
+          "https://faculty.washington.edu/yenchic/research.html"
+        ]
+      },
+      {
+        "name": "Fabrizio Lecci",
+        "advisor": "Alessandro Rinaldo",
+        "periods": [
+          [
+            2013,
+            2018
+          ],
+          [
+            2011,
+            2015
+          ]
+        ],
+        "research": "위상자료분석 소프트웨어",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://geometrica.saclay.inria.fr/collaborations/CATS/CATS.html",
+          "https://www.stat.cmu.edu/~arinaldo/students.html"
+        ],
+        "activity": [
+          "R 패키지 TDA 공동 저자",
+          "https://stat.ethz.ch/CRAN/web/packages/TDA/TDA.pdf"
+        ]
+      },
+      {
+        "name": "Ilmun Kim",
+        "advisor": "Larry Wasserman",
+        "periods": [
+          [
+            2013,
+            2018
+          ],
+          [
+            2015,
+            2020
+          ]
+        ],
+        "research": "비모수 추론, 커널 방법, 준지도 추론",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://ilmunk.github.io/",
+          "https://imstat.org/2021/05/14/preview-of-ims-lawrence-brown-phd-student-award-lecture-ilmun-kim/",
+          "https://lacuna.tiptreesystems.com/author/ilmun-kim",
+          "https://doi.org/10.1080/03610926.2017.1332218"
+        ],
+        "faculty_id": "statistics|한국과학기술원|김일문",
+        "note": "김일문의 시작 연도는 보조 출처 기준이며 2017년 소속과 2020년 박사학위는 별도 근거로 대조. 공동 활동 미확인."
+      }
+    ]
+  },
   "neighbor_profiles": {
     "statistics|서울대학교|김지수": [
       {

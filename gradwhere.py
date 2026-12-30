@@ -25,7 +25,8 @@ def packet(graph, school, topic, course, adjacent=False):
         programs.append({**row, "curriculum": selected, "catalog_size": len(row["curriculum"])})
     faculty = {t["id"]: t for t in graph["faculty"]}
     direct = [t for t in faculty.values()
-              if not t.get("period") and t["school"] == school and matches(t["research"], topic)]
+              if not t.get("period") and (adjacent or not t.get("scope"))
+              and t["school"] == school and matches(t["research"], topic)]
     result = {k: graph[k] for k in ("field", "guidance", "catalog_date", "profile_date", "sources")}
     result.update(question=dict(school=school, topic=topic, course=course),
                   programs=programs, faculty=direct)
@@ -39,7 +40,8 @@ def packet(graph, school, topic, course, adjacent=False):
                   ("profile_citation", "profile_doi")]
             for uid, papers in graph["network"].items() if uid in ids
         }
-        result.update(neighbor_profiles={uid: people for uid, people in graph["neighbor_profiles"].items()
+        result.update(peers={uid: people for uid, people in graph["peers"].items() if uid in ids},
+                      neighbor_profiles={uid: people for uid, people in graph["neighbor_profiles"].items()
                                          if uid in ids},
                       network={k: items for k, items in confirmed.items() if items},
                       cv={uid: url for uid, url in graph["cv"].items() if uid in ids},
@@ -64,5 +66,6 @@ if __name__ == "__main__":
             json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
         print(version, "과정", len(data["programs"]), "일치 과목",
               sum(len(p["curriculum"]) for p in data["programs"]),
-              "직접 후보", len(data["faculty"]), "내부 공저자", len(data.get("neighbors", [])),
+              "직접 후보", len(data["faculty"]), "같은 시기 지도 동료", sum(map(len, data.get("peers", {}).values())),
+              "내부 공저자", len(data.get("neighbors", [])),
               "지도·위원 프로필", sum(map(len, data.get("neighbor_profiles", {}).values())))
