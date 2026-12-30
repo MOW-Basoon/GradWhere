@@ -7,5 +7,33 @@
     "source": "https://pure.uos.ac.kr/en/publications/regularized-boxplot-via-convex-clustering/",
     "evidence": "논문 저자 목록에 두 연구자가 함께 있다. 여러 집단의 상자그림과 군집화에 관한 연구다.",
     "doi": "10.1080/00949655.2019.1576045"
+  },
+  {
+    "from": "S01",
+    "relation": "공저",
+    "to": "U07",
+    "year": 2016,
+    "source": "https://pure.uos.ac.kr/en/publications/consistent-model-selection-criteria-for-quadratically-supported-r/",
+    "evidence": "두 저자가 함께 통계 모형 선택 기준을 연구했다.",
+    "doi": "10.1214/15-AOS1413"
+  },
+  {
+    "from": "S01",
+    "relation": "공저",
+    "to": "S12",
+    "year": 2003,
+    "paper_topics": ["생존분석", "베이즈통계"],
+    "source": "https://snu.elsevierpure.com/en/publications/bayesian-analysis-of-proportional-hazard-models/",
+    "evidence": "두 저자가 비례위험모형을 베이즈 방식으로 분석한 논문이다.",
+    "doi": "10.1214/aos/1051027878"
+  },
+  {
+    "from": "S17",
+    "relation": "공저",
+    "to": "S05",
+    "year": 2020,
+    "source": "https://doi.org/10.1214/19-AOS1902",
+    "evidence": "논문 첫 쪽에 두 저자가 명시돼 있다. 힐베르트 공간의 반응변수에 대한 가법회귀를 다룬다.",
+    "doi": "10.1214/19-AOS1902"
   }
 ]

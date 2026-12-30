@@ -24,7 +24,7 @@ class StatKGTest(unittest.TestCase):
         a = self.g.compare("다단계지식그래프추론")
         b = self.g.compare("다단계지식그래프추론", expanded=True)
         self.assertEqual(a, [dict(r, clues=[]) for r in b])
-        clue = next(r for r in b if r["id"] == "U07")["clues"][0]
+        clue = next(c for r in b if r["id"] == "U07" for c in r["clues"] if c["id"] == "U04")
         self.assertEqual(clue["id"], "U04")
         self.assertNotIn("합성데이터", clue["topics"])
         self.assertIn("변수선택", clue["topics"])
@@ -38,6 +38,17 @@ class StatKGTest(unittest.TestCase):
     def test_evidence_required(self):
         with self.assertRaises(ValueError):
             Graph(self.data, [dict(self.links[0], source="")])
+
+    def test_no_transfer_of_unverified_topics(self):
+        rows = self.g.compare("생존분석", expanded=True, paper_only=True)
+        verified = [(r["id"], c["id"], t) for r in rows for c in r["clues"] for t in c["topics"]]
+        self.assertIn(("S01", "S12", "베이즈통계"), verified)
+        self.assertNotIn(("S01", "U07", "금융장기예측"), verified)
+
+    def test_all_fields(self):
+        from compare import run
+        results = run(self.data, self.links)
+        self.assertEqual(set(results), {e["t"] for e in self.data["edges"] if e["r"] == "연구분야"})
 
 
 if __name__ == "__main__":
