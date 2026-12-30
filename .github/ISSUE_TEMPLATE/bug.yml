@@ -1,0 +1,31 @@
+name: 재현 오류
+description: 재현 오류에 필요한 근거를 남깁니다.
+title: "[재현 오류] "
+body:
+  - type: markdown
+    attributes:
+      value: 공개 게시판입니다. 개인정보·연락처·학생 기록·비공개 문서는 첨부하지 마세요.
+  - type: textarea
+    id: item0
+    attributes:
+      label: 커밋과 Python 버전
+    validations:
+      required: true
+  - type: textarea
+    id: item1
+    attributes:
+      label: 개인 경로를 뺀 재현 명령
+    validations:
+      required: true
+  - type: textarea
+    id: item2
+    attributes:
+      label: 기대 결과
+    validations:
+      required: true
+  - type: textarea
+    id: item3
+    attributes:
+      label: 실제 결과
+    validations:
+      required: true

@@ -1,0 +1,57 @@
+"""Build two matched, portable evidence packets. Python 3.10+."""
+import argparse
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent / "graphs"
+
+
+def read(field, variant):
+    return json.loads((ROOT / field / f"{variant}.json").read_text(encoding="utf8"))
+
+
+def matches(text, term):
+    return "".join(term.casefold().split()) in "".join(text.casefold().split())
+
+
+def packet(graph, school, topic, course, adjacent=False):
+    programs = []
+    for row in graph["programs"]:
+        if row["institution"] != school or "대학원" not in row["kind"]:
+            continue
+        if not adjacent and row["group"] == "관련 후보":
+            continue
+        selected = [c for c in row["curriculum"] if matches(c["title"], course)]
+        programs.append({**row, "curriculum": selected, "catalog_size": len(row["curriculum"])})
+    faculty = {t["id"]: t for t in graph["faculty"]}
+    direct = [t for t in faculty.values()
+              if t["school"] == school and matches(t["research"], topic)]
+    result = {k: graph[k] for k in ("field", "guidance", "catalog_date", "profile_date", "sources")}
+    result.update(question=dict(school=school, topic=topic, course=course),
+                  programs=programs, faculty=direct)
+    if "experience" in graph:
+        ids = {t["id"] for t in direct}
+        edges = [p for p in graph["papers"] if ids.intersection(p["authors"])]
+        neighbors = {uid for p in edges for uid in p["authors"]} - ids
+        result.update(experience={uid: e for uid, e in graph["experience"].items() if uid in ids},
+                      papers=edges, neighbors=[faculty[uid] for uid in sorted(neighbors)])
+    return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="같은 진학 질문을 두 그래프에 적용합니다.")
+    parser.add_argument("field", choices=sorted(p.name for p in ROOT.iterdir() if p.is_dir()))
+    parser.add_argument("school", help="학교명. 과정의 institution 값과 일치해야 합니다.")
+    parser.add_argument("topic", help="연구 분야에서 찾을 문자열")
+    parser.add_argument("course", help="교과목명에서 찾을 문자열")
+    parser.add_argument("--adjacent", action="store_true", help="관련 후보 과정도 포함")
+    parser.add_argument("--out", type=Path, required=True, help="새로 만들 결과 폴더")
+    args = parser.parse_args()
+    args.out.mkdir(parents=True, exist_ok=False)
+    for version in ("basic", "expanded"):
+        data = packet(read(args.field, version), args.school, args.topic, args.course, args.adjacent)
+        (args.out / f"{version}.json").write_text(
+            json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+        print(version, "과정", len(data["programs"]), "일치 과목",
+              sum(len(p["curriculum"]) for p in data["programs"]),
+              "직접 후보", len(data["faculty"]), "공저자", len(data.get("neighbors", [])))

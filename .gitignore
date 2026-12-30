@@ -12,3 +12,7 @@ private/
 !/StatKG_Lab.ipynb
 !/data/StatKG.json
 !/data/links.json
+!/graphs/*/basic.json
+!/graphs/*/expanded.json
+!/examples/*/basic.json
+!/examples/*/expanded.json

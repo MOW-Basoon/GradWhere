@@ -1,0 +1,31 @@
+name: 새 전공 제안
+description: 새 전공 제안에 필요한 근거를 남깁니다.
+title: "[새 전공 제안] "
+body:
+  - type: markdown
+    attributes:
+      value: 공개 게시판입니다. 개인정보·연락처·학생 기록·비공개 문서는 첨부하지 마세요.
+  - type: textarea
+    id: item0
+    attributes:
+      label: 전공명과 범위
+    validations:
+      required: true
+  - type: textarea
+    id: item1
+    attributes:
+      label: 학생이 풀고 싶은 질문
+    validations:
+      required: true
+  - type: textarea
+    id: item2
+    attributes:
+      label: 학과 및 대학원 교육과정 출처 URL
+    validations:
+      required: true
+  - type: textarea
+    id: item3
+    attributes:
+      label: 두 그래프에서 비교할 관계와 예시
+    validations:
+      required: true

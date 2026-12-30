@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "인용 시 사용한 커밋과 분야, 기본형 또는 확장형을 함께 기재해 주세요."
+title: "GradWhere"
+type: dataset
+authors:
+  - name: GradWhere contributors
+repository-code: "https://github.com/MOW-Basoon/GradWhere"
+keywords:
+  - knowledge graph
+  - graduate education
+  - statistics
+  - sociology
