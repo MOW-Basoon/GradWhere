@@ -33,6 +33,7 @@
 
 ```sh
 python -X utf8 -m unittest -v
+python -X utf8 evidence_check.py
 git diff --check
 ```
 

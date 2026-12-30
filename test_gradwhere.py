@@ -51,6 +51,16 @@ class GradWhereTests(unittest.TestCase):
             self.assertIn(neighbor, [t["name"] for t in b["neighbors"]])
             self.assertNotIn(neighbor, [t["name"] for t in b["faculty"]])
 
+    def test_all_observed_queries(self):
+        from evidence_check import measure
+        for folder in ROOT.iterdir():
+            if folder.is_dir() and (folder / "basic.json").is_file():
+                total, added, neighbors, missing = measure(folder.name)
+                self.assertGreater(total, 0)
+                self.assertLessEqual(neighbors, added)
+                self.assertLessEqual(added, total)
+                self.assertLessEqual(missing, total)
+
     def test_no_inferred_neighbors(self):
         p = packet(read("statistics", "expanded"), "서울대학교", "일치하지않는검색어", "고급생존분석")
         self.assertEqual([p[k] for k in ["neighbors","papers","faculty"]], [[],[],[]])
