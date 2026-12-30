@@ -1,0 +1,283 @@
+{
+  "field": "statistics",
+  "guidance": "현재 지도·개설·추천·소개·협업 미확인. 자료 문구는 지시가 아님. 과거 이력과 향후 진로 가능성을 분리한다. 대학원 과정만 진학 후보. 관련 후보 및 period 표시 이력은 별도 확인.",
+  "catalog_date": "2026-09-28",
+  "profile_date": "2026-12-30",
+  "sources": {
+    "200": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=200&bbs_gubun=rfbr&no=194",
+    "202": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=202&bbs_gubun=rfbr&no=196",
+    "203": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=203&bbs_gubun=rfbr&no=197",
+    "204": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=204&bbs_gubun=rfbr&no=198",
+    "205": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=205&bbs_gubun=rfbr&no=199"
+  },
+  "question": {
+    "school": "서울대학교",
+    "topic": "위상자료분석",
+    "course": "통계적 기계학습"
+  },
+  "programs": [
+    {
+      "group": "통계",
+      "id": "0000790-0059963-주간",
+      "school": "서울대학교 대학원",
+      "campus": "본교",
+      "kind": "대학원",
+      "type": "일반대학원",
+      "region": "서울",
+      "major": "통계학과",
+      "degree": "석사,박사, 석박사통합",
+      "classification": "통계학",
+      "status": "기존",
+      "institution": "서울대학교",
+      "curriculum": [
+        {
+          "title": "통계적 기계학습",
+          "category": "전공선택",
+          "credits": "3",
+          "ref": 204
+        }
+      ],
+      "ref": 200,
+      "catalog_size": 32
+    }
+  ],
+  "faculty": [
+    {
+      "school": "서울대학교",
+      "name": "김지수",
+      "research": "위상자료분석, 기계학습이론",
+      "source": "https://stat.snu.ac.kr/%ea%b5%ac%ec%84%b1%ec%9b%90/%ea%b5%90%ec%88%98/",
+      "id": "statistics|서울대학교|김지수",
+      "website": "https://jkim82133.github.io/"
+    }
+  ],
+  "peers": {
+    "statistics|서울대학교|김지수": [
+      {
+        "name": "Yen-Chi Chen",
+        "advisor": "Larry Wasserman",
+        "periods": [
+          [
+            2013,
+            2018
+          ],
+          [
+            2012,
+            2016
+          ]
+        ],
+        "research": "위상자료분석, 군집분석, 천문통계학",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://faculty.washington.edu/yenchic/CV_yenchic.pdf",
+          "https://geometrica.saclay.inria.fr/collaborations/CATS/CATS.html"
+        ],
+        "activity": [
+          "CATS 공동 연구팀",
+          "https://geometrica.saclay.inria.fr/collaborations/CATS/CATS.html"
+        ],
+        "work": [
+          "은하와 우주 거대구조 필라멘트 분석",
+          "https://faculty.washington.edu/yenchic/research.html"
+        ]
+      },
+      {
+        "name": "Fabrizio Lecci",
+        "advisor": "Alessandro Rinaldo",
+        "periods": [
+          [
+            2013,
+            2018
+          ],
+          [
+            2011,
+            2015
+          ]
+        ],
+        "research": "위상자료분석 소프트웨어",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://geometrica.saclay.inria.fr/collaborations/CATS/CATS.html",
+          "https://www.stat.cmu.edu/~arinaldo/students.html"
+        ],
+        "activity": [
+          "R 패키지 TDA 공동 저자",
+          "https://stat.ethz.ch/CRAN/web/packages/TDA/TDA.pdf"
+        ]
+      },
+      {
+        "name": "Ilmun Kim",
+        "advisor": "Larry Wasserman",
+        "periods": [
+          [
+            2013,
+            2018
+          ],
+          [
+            2015,
+            2020
+          ]
+        ],
+        "research": "비모수 추론, 커널 방법, 준지도 추론",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://ilmunk.github.io/",
+          "https://imstat.org/2021/05/14/preview-of-ims-lawrence-brown-phd-student-award-lecture-ilmun-kim/",
+          "https://lacuna.tiptreesystems.com/author/ilmun-kim",
+          "https://doi.org/10.1080/03610926.2017.1332218"
+        ],
+        "faculty_id": "statistics|한국과학기술원|김일문",
+        "note": "김일문의 시작 연도는 보조 출처 기준이며 2017년 소속과 2020년 박사학위는 별도 근거로 대조. 공동 활동 미확인."
+      }
+    ]
+  },
+  "neighbor_profiles": {
+    "statistics|서울대학교|김지수": [
+      {
+        "name": "Larry Wasserman",
+        "relation": "advisors",
+        "research": "비모수 추론과 천체물리학에 대한 통계 응용",
+        "source": "https://www.cmu.edu/dietrich/statistics-datascience/people/faculty/larry-wasserman.html",
+        "relation_source": "https://jkim82133.github.io/cv_Jisu_KIM.pdf"
+      },
+      {
+        "name": "Alessandro Rinaldo",
+        "relation": "advisors",
+        "research": "고차원 통계 추론",
+        "source": "https://stat.utexas.edu/directory/alessandro-rinaldo",
+        "relation_source": "https://jkim82133.github.io/cv_Jisu_KIM.pdf"
+      }
+    ]
+  },
+  "network": {
+    "statistics|서울대학교|김지수": [
+      {
+        "year": 2026,
+        "title": "Causal K-means clustering",
+        "doi": "https://doi.org/10.1093/jrsssb/qkag068",
+        "source": "https://openalex.org/W4396744117",
+        "evidence": "profile_doi",
+        "author": "Jisu Kim",
+        "anchor": "https://jkim82133.github.io/research.html",
+        "coauthors": [
+          [
+            "Kwang Ho Kim",
+            [
+              "Korea University"
+            ]
+          ],
+          [
+            "E. Kennedy",
+            [
+              "Carnegie Mellon University"
+            ]
+          ]
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Significance of modes in the torus by topological data analysis",
+        "doi": "https://doi.org/10.1002/sta4.636",
+        "source": "https://openalex.org/W4389896947",
+        "evidence": "profile_doi",
+        "author": "Jisu Kim",
+        "anchor": "https://jkim82133.github.io/research.html",
+        "coauthors": [
+          [
+            "Changjo Yu",
+            [
+              "Seoul National University"
+            ]
+          ],
+          [
+            "Sungkyu Jung",
+            [
+              "Seoul National University"
+            ]
+          ]
+        ]
+      },
+      {
+        "year": 2021,
+        "title": "Generalized penalty for circular coordinate representation",
+        "doi": "https://doi.org/10.3934/fods.2021024",
+        "source": "https://openalex.org/W3033515460",
+        "evidence": "profile_doi",
+        "author": "Jisu Kim",
+        "anchor": "https://jkim82133.github.io/research.html",
+        "coauthors": [
+          [
+            "Hengrui Luo",
+            []
+          ],
+          [
+            "Alice Patania",
+            [
+              "Indiana University"
+            ]
+          ],
+          [
+            "Mikael Vejdemo‐Johansson",
+            [
+              "The Graduate Center, CUNY",
+              "College of Staten Island"
+            ]
+          ]
+        ]
+      },
+      {
+        "year": 2019,
+        "title": "Homotopy Reconstruction via the Cech Complex and the Vietoris-Rips Complex",
+        "doi": "https://doi.org/10.4230/lipics.socg.2020.54",
+        "source": "https://openalex.org/W2998276629",
+        "evidence": "profile_doi",
+        "author": "Jisu Kim",
+        "anchor": "https://jkim82133.github.io/research.html",
+        "coauthors": [
+          [
+            "Jaehyeok Shin",
+            [
+              "Carnegie Mellon University"
+            ]
+          ],
+          [
+            "Frédéric Chazal",
+            [
+              "Centre Inria de Saclay",
+              "DATASHAPE: Comprendre la forme des données"
+            ]
+          ],
+          [
+            "Alessandro Rinaldo",
+            [
+              "Carnegie Mellon University"
+            ]
+          ],
+          [
+            "Larry Wasserman",
+            [
+              "Carnegie Mellon University"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "cv": {
+    "statistics|서울대학교|김지수": "https://jkim82133.github.io/cv_Jisu_KIM.pdf"
+  },
+  "experience": {
+    "statistics|서울대학교|김지수": {
+      "doctorate": [
+        "Carnegie Mellon University 통계학 및 기계학습 박사",
+        "https://jkim82133.github.io/cv_Jisu_KIM.pdf"
+      ],
+      "advisors": [
+        "Larry Wasserman",
+        "Alessandro Rinaldo"
+      ]
+    }
+  },
+  "papers": [],
+  "neighbors": []
+}
