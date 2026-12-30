@@ -40,7 +40,9 @@ def packet(graph, school, topic, course, adjacent=False):
                   ("profile_citation", "profile_doi")]
             for uid, papers in graph["network"].items() if uid in ids
         }
-        result.update(peers={uid: people for uid, people in graph["peers"].items() if uid in ids},
+        result.update(lineage={uid: people for uid, people in graph["lineage"].items() if uid in ids},
+                      chair_peers={uid: people for uid, people in graph["chair_peers"].items() if uid in ids},
+                      peers={uid: people for uid, people in graph["peers"].items() if uid in ids},
                       neighbor_profiles={uid: people for uid, people in graph["neighbor_profiles"].items()
                                          if uid in ids},
                       network={k: items for k, items in confirmed.items() if items},
@@ -67,5 +69,7 @@ if __name__ == "__main__":
         print(version, "과정", len(data["programs"]), "일치 과목",
               sum(len(p["curriculum"]) for p in data["programs"]),
               "직접 후보", len(data["faculty"]), "같은 시기 지도 동료", sum(map(len, data.get("peers", {}).values())),
+              "공통 지도교수 연결", sum(map(len, data.get("lineage", {}).values())),
+              "공통 논문위원장 연결", sum(map(len, data.get("chair_peers", {}).values())),
               "내부 공저자", len(data.get("neighbors", [])),
               "지도·위원 프로필", sum(map(len, data.get("neighbor_profiles", {}).values())))

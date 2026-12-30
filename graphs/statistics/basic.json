@@ -72005,11 +72005,23 @@
  ],
  "faculty": [
   {
+   "id": "statistics|가천대학교|고승곤",
+   "school": "가천대학교",
+   "name": "고승곤",
+   "research": "통계학",
+   "source": "https://www.gachon.ac.kr/stat/6542/subview.do"
+  },
+  {
    "id": "statistics|가천대학교|김강진",
    "school": "가천대학교",
    "name": "김강진",
-   "research": "",
-   "source": "https://www.gachon.ac.kr/stat/6542/subview.do"
+   "research": "생물통계학",
+   "source": "https://www.gachon.ac.kr/stat/6542/subview.do",
+   "lab": [
+    "K² Lab",
+    "https://www.gachon.ac.kr/pr/1444/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGcHIlMkY0NjUlMkYxMjE0MjglMkZhcnRjbFZpZXcuZG8lM0Y%3D",
+    ""
+   ]
   },
   {
    "id": "statistics|가천대학교|김남형",
@@ -72025,6 +72037,120 @@
    "name": "양완연",
    "research": "",
    "source": "https://www.gachon.ac.kr/stat/6542/subview.do"
+  },
+  {
+   "id": "statistics|가천대학교|오현숙",
+   "school": "가천대학교",
+   "name": "오현숙",
+   "research": "통계학",
+   "source": "https://www.gachon.ac.kr/stat/6542/subview.do"
+  },
+  {
+   "id": "statistics|가천대학교|하형태",
+   "school": "가천대학교",
+   "name": "하형태",
+   "research": "통계학, 보험계리학",
+   "source": "https://www.gachon.ac.kr/stat/6542/subview.do"
+  },
+  {
+   "id": "statistics|가천대학교|황은주",
+   "school": "가천대학교",
+   "name": "황은주",
+   "research": "통계학",
+   "source": "https://www.gachon.ac.kr/stat/6542/subview.do"
+  },
+  {
+   "id": "statistics|가톨릭관동대학교|한아름",
+   "school": "가톨릭관동대학교",
+   "name": "한아름",
+   "research": "디지털 헬스, 보건과 예방의학",
+   "source": "https://www.cku.ac.kr/profl/grad/121/1332/artclView.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|가톨릭대학교|오재상",
+   "school": "가톨릭대학교",
+   "name": "오재상",
+   "research": "정밀의료 빅데이터",
+   "source": "https://gscuk1.catholic.ac.kr/gscuk/html/curriculum/class9faculty.jsp",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|강남대학교|김진묵",
+   "school": "강남대학교",
+   "name": "김진묵",
+   "research": "데이터사이언스, 정보학",
+   "source": "https://ace.kangnam.ac.kr/menu/b84918f80de84d6c742f3186a6539fab.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|강남대학교|박민수",
+   "school": "강남대학교",
+   "name": "박민수",
+   "research": "데이터사이언스, 정보학",
+   "source": "https://ace.kangnam.ac.kr/menu/b84918f80de84d6c742f3186a6539fab.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|강남대학교|서지훈",
+   "school": "강남대학교",
+   "name": "서지훈",
+   "research": "데이터사이언스",
+   "source": "https://ace.kangnam.ac.kr/menu/b84918f80de84d6c742f3186a6539fab.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|강남대학교|이준석",
+   "school": "강남대학교",
+   "name": "이준석",
+   "research": "데이터사이언스",
+   "source": "https://ace.kangnam.ac.kr/menu/b84918f80de84d6c742f3186a6539fab.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|강서대학교|김강",
+   "school": "강서대학교",
+   "name": "김강",
+   "research": "회계학",
+   "source": "https://gangseo.ac.kr/template/gsubr2025.pdf#page=356",
+   "scope": "학부 명단",
+   "period": "2025 대학 요람 기준. 현재 재직 미확인"
+  },
+  {
+   "id": "statistics|강서대학교|서재선",
+   "school": "강서대학교",
+   "name": "서재선",
+   "research": "중국어학",
+   "source": "https://gangseo.ac.kr/template/gsubr2025.pdf#page=356",
+   "scope": "학부 명단",
+   "period": "2025 대학 요람 기준. 현재 재직 미확인"
+  },
+  {
+   "id": "statistics|강서대학교|송경애",
+   "school": "강서대학교",
+   "name": "송경애",
+   "research": "중국문화",
+   "source": "https://gangseo.ac.kr/template/gsubr2025.pdf#page=356",
+   "scope": "학부 명단",
+   "period": "2025 대학 요람 기준. 현재 재직 미확인"
+  },
+  {
+   "id": "statistics|강서대학교|안영란",
+   "school": "강서대학교",
+   "name": "안영란",
+   "research": "언어학",
+   "source": "https://gangseo.ac.kr/template/gsubr2025.pdf#page=356",
+   "scope": "학부 명단",
+   "period": "2025 대학 요람 기준. 현재 재직 미확인"
+  },
+  {
+   "id": "statistics|강서대학교|이상철",
+   "school": "강서대학교",
+   "name": "이상철",
+   "research": "경영정보학",
+   "source": "https://gangseo.ac.kr/template/gsubr2025.pdf#page=356",
+   "scope": "학부 명단",
+   "period": "2025 대학 요람 기준. 현재 재직 미확인"
   },
   {
    "school": "강원대학교",
@@ -72076,12 +72202,92 @@
    "id": "statistics|강원대학교|이영경"
   },
   {
+   "id": "statistics|건국대학교(글로컬)|김수영",
+   "school": "건국대학교(글로컬)",
+   "name": "김수영",
+   "research": "",
+   "source": "https://kle.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=80",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|건국대학교(글로컬)|남재우",
+   "school": "건국대학교(글로컬)",
+   "name": "남재우",
+   "research": "",
+   "source": "https://kle.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=80",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|건국대학교|Heejun Shin",
    "school": "건국대학교",
    "name": "Heejun Shin",
    "research": "인과추론, 연속형 처치, 처치 효과 이질성, 환경보건",
    "source": "https://hshin111.github.io/",
    "website": "https://hshin111.github.io/"
+  },
+  {
+   "id": "statistics|건국대학교|권성훈",
+   "school": "건국대학교",
+   "name": "권성훈",
+   "research": "",
+   "source": "https://stat.konkuk.ac.kr/stat/10403/subview.do",
+   "website": "https://shkwon0522.cafe24.com/"
+  },
+  {
+   "id": "statistics|건국대학교|김성환",
+   "school": "건국대학교",
+   "name": "김성환",
+   "research": "",
+   "source": "https://stat.konkuk.ac.kr/stat/10403/subview.do"
+  },
+  {
+   "id": "statistics|건국대학교|김형문",
+   "school": "건국대학교",
+   "name": "김형문",
+   "research": "효율적 추정량, 원형 자료 분석, 추천시스템",
+   "source": "https://sites.google.com/view/hyoungbang/professor",
+   "website": "https://sites.google.com/view/hyoungbang/home",
+   "lab": [
+    "HB Laboratory",
+    "https://sites.google.com/view/hyoungbang/professor",
+    "https://sites.google.com/view/hyoungbang/home"
+   ],
+   "listing": "https://stat.konkuk.ac.kr/stat/10403/subview.do"
+  },
+  {
+   "id": "statistics|건국대학교|유규상",
+   "school": "건국대학교",
+   "name": "유규상",
+   "research": "",
+   "source": "https://stat.konkuk.ac.kr/stat/10403/subview.do"
+  },
+  {
+   "id": "statistics|건국대학교|이상규",
+   "school": "건국대학교",
+   "name": "이상규",
+   "research": "생존분석, 인과추론, 고차원 통계, 분위수 회귀, 베이즈 모형, 기계학습",
+   "source": "https://sangkyustat.github.io/VIBE/",
+   "website": "https://sangkyustat.github.io/VIBE/",
+   "lab": [
+    "VIBE",
+    "https://sangkyustat.github.io/VIBE/members/",
+    "https://sangkyustat.github.io/VIBE/"
+   ],
+   "listing": "https://stat.konkuk.ac.kr/stat/10403/subview.do"
+  },
+  {
+   "id": "statistics|건국대학교|조영주",
+   "school": "건국대학교",
+   "name": "조영주",
+   "research": "기계학습, 딥러닝, 인과추론, 생존분석",
+   "source": "https://sites.google.com/view/youngjoocho-stat",
+   "website": "https://sites.google.com/view/youngjoocho-stat",
+   "listing": "https://stat.konkuk.ac.kr/stat/10403/subview.do",
+   "lab": [
+    "Causal Inference & Time-to-Event Lab",
+    "https://sites.google.com/view/youngjoocho-stat",
+    "https://sites.google.com/view/youngjoocho-stat"
+   ]
   },
   {
    "id": "statistics|경기대학교|이상은",
@@ -72091,13 +72297,101 @@
    "source": "https://stat.or.kr/introduce/06_8.php?type=8"
   },
   {
+   "id": "statistics|경남대학교|신병주",
+   "school": "경남대학교",
+   "name": "신병주",
+   "research": "빅데이터 융합",
+   "source": "https://www.newspim.com/news/view/20251201000968",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경북대학교|고규형",
+   "school": "경북대학교",
+   "name": "고규형",
+   "research": "베이지안 추론, 기계학습, 모형 진단",
+   "source": "https://research.knu.ac.kr/en/persons/gyuhyeong-goh/",
+   "website": "https://bayesiangoh.knu.ac.kr/",
+   "lab": [
+    "Bayesian Statistical Learning Lab",
+    "https://bayesiangoh.knu.ac.kr/",
+    "https://bayesiangoh.knu.ac.kr/"
+   ]
+  },
+  {
+   "id": "statistics|경북대학교|김명진",
+   "school": "경북대학교",
+   "name": "김명진",
+   "research": "비모수·준모수 회귀분석, 공간 및 시공간 자료",
+   "source": "https://research.knu.ac.kr/en/persons/myungjin-kim/",
+   "website": "https://sites.google.com/view/mjkimknu",
+   "lab": [
+    "Nonparametric Inference Lab",
+    "https://sites.google.com/view/mjkimknu",
+    "https://sites.google.com/view/mjkimknu"
+   ]
+  },
+  {
+   "id": "statistics|경북대학교|김병원",
+   "school": "경북대학교",
+   "name": "김병원",
+   "research": "기하적 자료분석, 다변량통계",
+   "source": "https://home.knu.ac.kr/HOME/stat/sub.htm?nav_code=sta1623646332",
+   "website": "https://sites.google.com/view/ns208/home",
+   "lab": [
+    "비유클리드 자료 분석 연구실",
+    "https://sites.google.com/view/ns208/home",
+    "https://sites.google.com/view/ns208/home"
+   ]
+  },
+  {
+   "id": "statistics|경북대학교|김영민",
+   "school": "경북대학교",
+   "name": "김영민",
+   "research": "부트스트랩, 경험적 가능도, 데이터 프라이버시, 방사선 역학",
+   "source": "https://research.knu.ac.kr/en/persons/young-min-kim/",
+   "website": "https://sites.google.com/view/kymmyself"
+  },
+  {
+   "id": "statistics|경북대학교|김용구",
+   "school": "경북대학교",
+   "name": "김용구",
+   "research": "베이지안 계층 모형, 시공간 동적 모형",
+   "source": "https://research.knu.ac.kr/en/persons/yongku-kim/",
+   "website": "https://sites.google.com/site/spatialstatknu",
+   "lab": [
+    "공간통계연구실",
+    "https://sites.google.com/site/spatialstatknu",
+    "https://sites.google.com/site/spatialstatknu"
+   ]
+  },
+  {
    "id": "statistics|경북대학교|송준모",
    "school": "경북대학교",
    "name": "송준모",
    "research": "시계열 분석, 확률과정",
    "source": "https://sites.google.com/view/stopknu/%EC%97%B0%EA%B5%AC%EC%8B%A4-%EC%86%8C%EA%B0%9C",
    "website": "https://sites.google.com/view/stopknu/%EC%97%B0%EA%B5%AC%EC%8B%A4-%EC%86%8C%EA%B0%9C",
-   "listing": "https://sites.google.com/view/stopknu/"
+   "listing": "https://sites.google.com/view/stopknu/",
+   "lab": [
+    "송준모 교수 연구실",
+    "https://sites.google.com/view/stopknu/%EC%97%B0%EA%B5%AC%EC%8B%A4-%EC%86%8C%EA%B0%9C",
+    "https://sites.google.com/view/stopknu/%EC%97%B0%EA%B5%AC%EC%8B%A4-%EC%86%8C%EA%B0%9C"
+   ]
+  },
+  {
+   "id": "statistics|경북대학교|이경은",
+   "school": "경북대학교",
+   "name": "이경은",
+   "research": "베이지안 변수 선택, 성향점수, 함수형 군집화, 생존분석",
+   "source": "https://research.knu.ac.kr/en/persons/kyeong-eun-lee/"
+  },
+  {
+   "id": "statistics|경북대학교|이효정",
+   "school": "경북대학교",
+   "name": "이효정",
+   "research": "변화점 탐지",
+   "source": "https://research.knu.ac.kr/en/persons/hyojung-lee/",
+   "website": "https://sites.google.com/view/hjleeknu"
   },
   {
    "school": "경상국립대학교",
@@ -72159,11 +72453,160 @@
    "scope": "학부 명단"
   },
   {
+   "id": "statistics|경희대학교|권오병",
+   "school": "경희대학교",
+   "name": "권오병",
+   "research": "텍스트분석, AI윤리, 빅데이터경영",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|김민경",
+   "school": "경희대학교",
+   "name": "김민경",
+   "research": "소셜컴퓨팅과 확산과정 모형",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|김민용",
+   "school": "경희대학교",
+   "name": "김민용",
+   "research": "경영정보시스템",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|김영훈",
+   "school": "경희대학교",
+   "name": "김영훈",
+   "research": "제조와 보건의료 분야의 기계학습",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|김재경",
+   "school": "경희대학교",
+   "name": "김재경",
+   "research": "추천시스템, 기계학습과 네트워크",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|김태경",
+   "school": "경희대학교",
+   "name": "김태경",
+   "research": "데이터과학, 디지털 웰니스",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|박재홍",
+   "school": "경희대학교",
+   "name": "박재홍",
+   "research": "계량경제학, 인과추론, AI의 경제적 효과",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|박하은",
+   "school": "경희대학교",
+   "name": "박하은",
+   "research": "생성형 AI와 디지털 전환",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|신정우",
+   "school": "경희대학교",
+   "name": "신정우",
+   "research": "수요예측, 에너지와 환경정책",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|양성병",
+   "school": "경희대학교",
+   "name": "양성병",
+   "research": "온라인 리뷰 분석과 고객관계관리",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|이경전",
+   "school": "경희대학교",
+   "name": "이경전",
+   "research": "AI 응용과 거버넌스",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|정재윤",
+   "school": "경희대학교",
+   "name": "정재윤",
+   "research": "산업 AI와 공정 분석",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희대학교|최현홍",
+   "school": "경희대학교",
+   "name": "최현홍",
+   "research": "기술 확산과 기술시장 분석",
+   "source": "https://abigdata2.khu.ac.kr/sub02/sub02_1.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|경희사이버대학교|이주민",
+   "school": "경희사이버대학교",
+   "name": "이주민",
+   "research": "비즈니스 분석, AI 신뢰성, 디지털 마케팅",
+   "source": "https://khcu.ac.kr/notice/detail.do?category=PRESS&page=13&seq=200298706",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|계명대학교|Kim, Yang Sok",
+   "school": "계명대학교",
+   "name": "Kim, Yang Sok",
+   "research": "Computing",
+   "source": "https://cms.kmu.ac.kr/stat/4490/subview.do",
+   "scope": "겸임교수"
+  },
+  {
    "id": "statistics|계명대학교|김무섭",
    "school": "계명대학교",
    "name": "김무섭",
-   "research": "강건한 다변량 회귀모형 추정",
-   "source": "https://www.kbmaeil.com/article/20261002500235"
+   "research": "극단값 분석",
+   "source": "https://cms.kmu.ac.kr/stat/4490/subview.do"
+  },
+  {
+   "id": "statistics|계명대학교|김성동",
+   "school": "계명대학교",
+   "name": "김성동",
+   "research": "통계학",
+   "source": "https://cms.kmu.ac.kr/stat/4490/subview.do",
+   "scope": "초빙교수"
+  },
+  {
+   "id": "statistics|계명대학교|손낙훈",
+   "school": "계명대학교",
+   "name": "손낙훈",
+   "research": "의학전산통계학",
+   "source": "https://cms.kmu.ac.kr/stat/4490/subview.do"
+  },
+  {
+   "id": "statistics|계명대학교|조진연",
+   "school": "계명대학교",
+   "name": "조진연",
+   "research": "응용통계",
+   "source": "https://cms.kmu.ac.kr/stat/4490/subview.do"
+  },
+  {
+   "id": "statistics|계명대학교|하정철",
+   "school": "계명대학교",
+   "name": "하정철",
+   "research": "시계열분석",
+   "source": "https://cms.kmu.ac.kr/stat/4490/subview.do"
   },
   {
    "id": "statistics|고려대학교(세종)|권용진",
@@ -72341,6 +72784,22 @@
    "id": "statistics|고려대학교|신승준"
   },
   {
+   "id": "statistics|고려대학교|안형진",
+   "school": "고려대학교",
+   "name": "안형진",
+   "research": "의학통계학",
+   "source": "https://biostat.korea.ac.kr/kubiostat/people/faculty.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|고려대학교|양경숙",
+   "school": "고려대학교",
+   "name": "양경숙",
+   "research": "의학통계학",
+   "source": "https://biostat.korea.ac.kr/kubiostat/people/faculty.do",
+   "scope": "관련 후보"
+  },
+  {
    "school": "고려대학교",
    "name": "이경재",
    "research": "Statistical Optimization, Reinforcement Learning",
@@ -72348,11 +72807,27 @@
    "id": "statistics|고려대학교|이경재"
   },
   {
+   "id": "statistics|고려대학교|이준영",
+   "school": "고려대학교",
+   "name": "이준영",
+   "research": "의학통계학",
+   "source": "https://biostat.korea.ac.kr/kubiostat/people/faculty.do",
+   "scope": "관련 후보"
+  },
+  {
    "school": "고려대학교",
    "name": "임성빈",
    "research": "Artificial Intelligence",
    "source": "https://stat.korea.ac.kr/stat/intro/faculty_fulltime.do",
    "id": "statistics|고려대학교|임성빈"
+  },
+  {
+   "id": "statistics|고려대학교|정유진",
+   "school": "고려대학교",
+   "name": "정유진",
+   "research": "의학통계학",
+   "source": "https://biostat.korea.ac.kr/kubiostat/people/faculty.do",
+   "scope": "관련 후보"
   },
   {
    "school": "고려대학교",
@@ -72397,11 +72872,90 @@
    "id": "statistics|고려대학교|최태련"
   },
   {
+   "id": "statistics|고려대학교|최항석",
+   "school": "고려대학교",
+   "name": "최항석",
+   "research": "의학통계학",
+   "source": "https://biostat.korea.ac.kr/kubiostat/people/faculty.do",
+   "scope": "관련 후보"
+  },
+  {
    "school": "고려대학교",
    "name": "하홍준",
    "research": "Actuarial science, Option pricing, Information Economics, Statistical Learning",
    "source": "https://stat.korea.ac.kr/stat/intro/faculty_fulltime.do",
    "id": "statistics|고려대학교|하홍준"
+  },
+  {
+   "id": "statistics|고려대학교|한승봉",
+   "school": "고려대학교",
+   "name": "한승봉",
+   "research": "의학통계학",
+   "source": "https://biostat.korea.ac.kr/kubiostat/people/faculty.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|고려대학교|황순영",
+   "school": "고려대학교",
+   "name": "황순영",
+   "research": "의학통계학",
+   "source": "https://biostat.korea.ac.kr/kubiostat/people/faculty.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|고려사이버대학교|김윤기",
+   "school": "고려사이버대학교",
+   "name": "김윤기",
+   "research": "분산 병렬 컴퓨팅, 클라우드 플랫폼",
+   "source": "https://www.cuk.edu/cms/FrCon/index.do?MENU_ID=8500",
+   "scope": "학부 명단",
+   "lab": [
+    "AIP Lab",
+    "https://www.cuk.edu/cms/FrCon/index.do?MENU_ID=8500",
+    ""
+   ]
+  },
+  {
+   "id": "statistics|고려사이버대학교|정해선",
+   "school": "고려사이버대학교",
+   "name": "정해선",
+   "research": "텍스트·시계열 데이터 분석",
+   "source": "https://www.cuk.edu/cms/FrCon/index.do?MENU_ID=8500",
+   "scope": "학부 명단",
+   "lab": [
+    "Applied Artificial Intelligence & Data Science",
+    "https://www.cuk.edu/cms/FrCon/index.do?MENU_ID=8500",
+    ""
+   ]
+  },
+  {
+   "id": "statistics|고려사이버대학교|최대영",
+   "school": "고려사이버대학교",
+   "name": "최대영",
+   "research": "연합학습과 분산 기계학습",
+   "source": "https://www.cuk.edu/cms/FrCon/index.do?MENU_ID=8500",
+   "scope": "학부 명단",
+   "lab": [
+    "EIFL Research Group",
+    "https://www.cuk.edu/cms/FrCon/index.do?MENU_ID=8500",
+    ""
+   ]
+  },
+  {
+   "id": "statistics|광운대학교|박아름",
+   "school": "광운대학교",
+   "name": "박아름",
+   "research": "경영정보시스템, 비즈니스 분석",
+   "source": "https://biz.kw.ac.kr/introduce/member_view.php?no=114",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|광운대학교|최재운",
+   "school": "광운대학교",
+   "name": "최재운",
+   "research": "경영정보시스템, 비즈니스 분석",
+   "source": "https://biz.kw.ac.kr/introduce/faculty.php",
+   "scope": "관련 후보"
   },
   {
    "id": "statistics|국립경국대학교|고정환",
@@ -72432,6 +72986,100 @@
    "name": "조애정",
    "research": "고차원 모형 추론, 바이오통계, 빅데이터시각화",
    "source": "https://data.gknu.ac.kr/module/prof/list.php?mid=%2Fmember%2Fprofessor&prcode=professor"
+  },
+  {
+   "id": "statistics|국립공주대학교|김용기",
+   "school": "국립공주대학교",
+   "name": "김용기",
+   "research": "광학",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|국립공주대학교|송정훈",
+   "school": "국립공주대학교",
+   "name": "송정훈",
+   "research": "반도체 물리학",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보",
+   "lab": [
+    "송정훈 교수 연구실",
+    "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+    "https://sites.google.com/view/semiconductornano-photonics/home"
+   ]
+  },
+  {
+   "id": "statistics|국립공주대학교|송태근",
+   "school": "국립공주대학교",
+   "name": "송태근",
+   "research": "실험물리, 양자소자 데이터 분석, 차원 축소",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보",
+   "lab": [
+    "송태근 교수 연구실",
+    "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+    "https://sites.google.com/view/tslab-aip/"
+   ]
+  },
+  {
+   "id": "statistics|국립공주대학교|이기원",
+   "school": "국립공주대학교",
+   "name": "이기원",
+   "research": "응집물질물리학실험",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|국립공주대학교|이욱재",
+   "school": "국립공주대학교",
+   "name": "이욱재",
+   "research": "광물성 실험물리학",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보",
+   "lab": [
+    "이욱재 교수 연구실",
+    "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+    "https://sites.google.com/view/iqplab"
+   ]
+  },
+  {
+   "id": "statistics|국립공주대학교|이호석",
+   "school": "국립공주대학교",
+   "name": "이호석",
+   "research": "응용응집물질물리학실험",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보",
+   "lab": [
+    "이호석 교수 연구실",
+    "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+    "https://nano.kongju.ac.kr"
+   ]
+  },
+  {
+   "id": "statistics|국립공주대학교|최진우",
+   "school": "국립공주대학교",
+   "name": "최진우",
+   "research": "응집물질물리학실험",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보",
+   "lab": [
+    "최진우 교수 연구실",
+    "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+    "https://foodlab-sciedu.com"
+   ]
+  },
+  {
+   "id": "statistics|국립공주대학교|한철희",
+   "school": "국립공주대학교",
+   "name": "한철희",
+   "research": "양자정보과학",
+   "source": "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+   "scope": "관련 후보",
+   "lab": [
+    "한철희 교수 연구실",
+    "https://dip.kongju.ac.kr/ZC0920/5574/subview.do",
+    "https://sites.google.com/view/qmit-ch"
+   ]
   },
   {
    "school": "국립군산대학교",
@@ -72474,6 +73122,46 @@
    "research": "Database, Semantic Web, Semantic GIS, Ubiquitous Computing,Cloud Computing, Security(Access Control)",
    "source": "https://www.kunsan.ac.kr/scs/index.kunsan?menuCd=DOM_000007202000000000",
    "id": "statistics|국립군산대학교|정동원"
+  },
+  {
+   "id": "statistics|국립금오공과대학교|신승혁",
+   "school": "국립금오공과대학교",
+   "name": "신승혁",
+   "research": "",
+   "source": "https://i-dap.kumoh.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTEwNA%3D%3D%7C%7C&nav_code=yuh1672388497",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|국립금오공과대학교|양지연",
+   "school": "국립금오공과대학교",
+   "name": "양지연",
+   "research": "척도 개발과 타당화",
+   "source": "https://i-dap.kumoh.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTEwMw%3D%3D%7C%7C&nav_code=yuh1672388497",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|국립금오공과대학교|이경준",
+   "school": "국립금오공과대학교",
+   "name": "이경준",
+   "research": "",
+   "source": "https://i-dap.kumoh.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTEwNQ%3D%3D%7C%7C&nav_code=yuh1672388497",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|국립금오공과대학교|이해성",
+   "school": "국립금오공과대학교",
+   "name": "이해성",
+   "research": "물리 정보 신경망의 오차 추정",
+   "source": "https://i-dap.kumoh.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTEwNg%3D%3D%7C%7C&nav_code=yuh1672388497",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|국립금오공과대학교|전윤배",
+   "school": "국립금오공과대학교",
+   "name": "전윤배",
+   "research": "",
+   "source": "https://i-dap.kumoh.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTEwMg%3D%3D%7C%7C&nav_code=yuh1672388497",
+   "scope": "관련 후보"
   },
   {
    "school": "국립부경대학교",
@@ -72745,6 +73433,14 @@
    "scope": "관련 후보"
   },
   {
+   "id": "statistics|남서울대학교|김성준",
+   "school": "남서울대학교",
+   "name": "김성준",
+   "research": "",
+   "source": "https://gr.nsu.ac.kr/kor/67/dept/0212?tab=B",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|단국대학교|박노진",
    "school": "단국대학교",
    "name": "박노진",
@@ -72778,6 +73474,118 @@
    "name": "조민영",
    "research": "",
    "source": "https://cms.dankook.ac.kr/web/dkustat/-4"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|김기성",
+   "school": "대구가톨릭대학교",
+   "name": "김기성",
+   "research": "암호학,정보이론",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|김대학",
+   "school": "대구가톨릭대학교",
+   "name": "김대학",
+   "research": "빅데이터분석, 머신러닝, 통계학",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|김병창",
+   "school": "대구가톨릭대학교",
+   "name": "김병창",
+   "research": "음성언어처리(음성인식/TTL),자연어처리,정보검색,임베디드 시스템",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|도수희",
+   "school": "대구가톨릭대학교",
+   "name": "도수희",
+   "research": "데이터분석",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|박형근",
+   "school": "대구가톨릭대학교",
+   "name": "박형근",
+   "research": "IT 및 무선통신 시스템",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|서민관",
+   "school": "대구가톨릭대학교",
+   "name": "서민관",
+   "research": "인공지능 및 빅데이터 분석 플랫폼",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|신정훈",
+   "school": "대구가톨릭대학교",
+   "name": "신정훈",
+   "research": "뇌공학, HCI(Human Computer Interaction), 오감정보처리",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|윤협상",
+   "school": "대구가톨릭대학교",
+   "name": "윤협상",
+   "research": "미디어서비스플랫폼, 통신시스템 머신러닝",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|이승민",
+   "school": "대구가톨릭대학교",
+   "name": "이승민",
+   "research": "신호처리",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|이종혁",
+   "school": "대구가톨릭대학교",
+   "name": "이종혁",
+   "research": "분산 컴퓨팅(클라우드, 빅데이터)",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|이진구",
+   "school": "대구가톨릭대학교",
+   "name": "이진구",
+   "research": "인공지능 및 빅데이터 분석 플랫폼",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|전수빈",
+   "school": "대구가톨릭대학교",
+   "name": "전수빈",
+   "research": "자율주행 자동차, 사물인터넷, 무선 센서 네트워크, 지능형 교통시스템",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|전용준",
+   "school": "대구가톨릭대학교",
+   "name": "전용준",
+   "research": "인공지능, 의료정보시스템, 소프트웨어공학",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|대구가톨릭대학교|최경택",
+   "school": "대구가톨릭대학교",
+   "name": "최경택",
+   "research": "파이썬, 머신러닝, 딥러닝, 신호 및 시스템 등",
+   "source": "https://academics.cu.ac.kr/home/professor/software/bigdata/list/",
+   "scope": "관련 후보"
   },
   {
    "school": "대구대학교",
@@ -72908,6 +73716,14 @@
    "scope": "학부 명단"
   },
   {
+   "id": "statistics|대진대학교|서혜선",
+   "school": "대진대학교",
+   "name": "서혜선",
+   "research": "AI와 빅데이터",
+   "source": "https://www.mju.ac.kr/bbs/mjukr/146/212645/artclView.do",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|덕성여자대학교|경민정",
    "school": "덕성여자대학교",
    "name": "경민정",
@@ -73003,6 +73819,150 @@
    "id": "statistics|동덕여자대학교|조권익"
   },
   {
+   "id": "statistics|동서대학교|김요한",
+   "school": "동서대학교",
+   "name": "김요한",
+   "research": "",
+   "source": "https://www.dongseo.ac.kr/kr/?idx=93375&mode=view&pCode=MN2000192",
+   "scope": "AI 심화트랙 참여, 빅데이터전공 소속 미확인"
+  },
+  {
+   "id": "statistics|동서대학교|박승민",
+   "school": "동서대학교",
+   "name": "박승민",
+   "research": "",
+   "source": "https://www.dongseo.ac.kr/kr/?idx=93375&mode=view&pCode=MN2000192",
+   "scope": "AI 심화트랙 참여, 빅데이터전공 소속 미확인"
+  },
+  {
+   "id": "statistics|동서대학교|최봉준",
+   "school": "동서대학교",
+   "name": "최봉준",
+   "research": "",
+   "source": "https://www.dongseo.ac.kr/kr/?idx=93375&mode=view&pCode=MN2000192",
+   "scope": "AI 심화트랙 참여, 빅데이터전공 소속 미확인"
+  },
+  {
+   "id": "statistics|동아대학교|손민국",
+   "school": "동아대학교",
+   "name": "손민국",
+   "research": "의생명공학과 의료정보학",
+   "source": "https://www.yes24.com/product/author/485873",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동양대학교|김호림",
+   "school": "동양대학교",
+   "name": "김호림",
+   "research": "",
+   "source": "https://ai.dyu.ac.kr/professors/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동양대학교|백승원",
+   "school": "동양대학교",
+   "name": "백승원",
+   "research": "산업공학",
+   "source": "https://ai.dyu.ac.kr/professors/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동양대학교|안병천",
+   "school": "동양대학교",
+   "name": "안병천",
+   "research": "",
+   "source": "https://ai.dyu.ac.kr/professors/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동양대학교|정재영",
+   "school": "동양대학교",
+   "name": "정재영",
+   "research": "정보공학",
+   "source": "https://ai.dyu.ac.kr/professors/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동양대학교|차현철",
+   "school": "동양대학교",
+   "name": "차현철",
+   "research": "컴퓨터공학",
+   "source": "https://ai.dyu.ac.kr/professors/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동양미래대학교|남승현",
+   "school": "동양미래대학교",
+   "name": "남승현",
+   "research": "경영정보시스템과 실물옵션 가치평가",
+   "source": "https://m.dongyang.ac.kr/dmu/4727/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|동양미래대학교|류현수",
+   "school": "동양미래대학교",
+   "name": "류현수",
+   "research": "컴퓨터 프로그래밍",
+   "source": "https://m.dongyang.ac.kr/dmu/4727/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|동양미래대학교|박종학",
+   "school": "동양미래대학교",
+   "name": "박종학",
+   "research": "MIS, BPR",
+   "source": "https://m.dongyang.ac.kr/dmu/4727/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|동양미래대학교|심지환",
+   "school": "동양미래대학교",
+   "name": "심지환",
+   "research": "데이터사이언스",
+   "source": "https://m.dongyang.ac.kr/dmu/4727/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|동양미래대학교|오상조",
+   "school": "동양미래대학교",
+   "name": "오상조",
+   "research": "경영정보시스템, 전자상거래",
+   "source": "https://m.dongyang.ac.kr/dmu/4727/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|동양미래대학교|이종만",
+   "school": "동양미래대학교",
+   "name": "이종만",
+   "research": "경영정보시스템",
+   "source": "https://m.dongyang.ac.kr/dmu/4727/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|동의대학교|강창완",
+   "school": "동의대학교",
+   "name": "강창완",
+   "research": "",
+   "source": "https://app.rndcircle.io/lab/80e54f5c-edf8-4903-a450-89a6a5c77ea0/careers",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동의대학교|유종훈",
+   "school": "동의대학교",
+   "name": "유종훈",
+   "research": "",
+   "source": "https://app.rndcircle.io/lab/4f52aac5-b11f-4c84-92f1-92edba02c773",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|동의대학교|최승배",
+   "school": "동의대학교",
+   "name": "최승배",
+   "research": "빅데이터",
+   "source": "https://icms.pknu.ac.kr/dsbacademy/3234?action=view&no=9943140",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|명지대학교|박진수",
    "school": "명지대학교",
    "name": "박진수",
@@ -73035,6 +73995,45 @@
    "scope": "학부 명단"
   },
   {
+   "id": "statistics|명지전문대학|김성진",
+   "school": "명지전문대학",
+   "name": "김성진",
+   "research": "추천시스템",
+   "source": "https://m.dhnews.co.kr/news/view/1065572961392763",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|목원대학교|김기연",
+   "school": "목원대학교",
+   "name": "김기연",
+   "research": "AI와 데이터 분석, 경영정보시스템, 디지털 마케팅",
+   "source": "https://sites.google.com/view/k-aidandslab/pi",
+   "scope": "관련 후보",
+   "website": "https://sites.google.com/view/k-aidandslab/pi",
+   "lab": [
+    "AID&S Lab",
+    "https://sites.google.com/view/k-aidandslab/pi",
+    "https://sites.google.com/view/k-aidandslab/home"
+   ],
+   "listing": "https://www.mokwon.ac.kr/marbig/html/sub02/0201.html"
+  },
+  {
+   "id": "statistics|목원대학교|이만섭",
+   "school": "목원대학교",
+   "name": "이만섭",
+   "research": "",
+   "source": "https://www.mokwon.ac.kr/marbig/html/sub02/0201.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|목원대학교|홍수정",
+   "school": "목원대학교",
+   "name": "홍수정",
+   "research": "",
+   "source": "https://www.mokwon.ac.kr/marbig/html/sub02/0201.html",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|부산대학교|김민우",
    "school": "부산대학교",
    "name": "김민우",
@@ -73050,7 +74049,12 @@
    "research": "머신러닝, 이미지 분석, 법과학",
    "source": "https://stat.pusan.ac.kr/stat/4796/subview.do",
    "website": "https://sites.google.com/view/statistical-data-science-lab/",
-   "listing": "https://scholar2.pusan.ac.kr/organizations/01a18fe5-af50-75c4-846f-cf3214b55a90"
+   "listing": "https://scholar2.pusan.ac.kr/organizations/01a18fe5-af50-75c4-846f-cf3214b55a90",
+   "lab": [
+    "Statistical Data Science Lab",
+    "https://sites.google.com/view/statistical-data-science-lab/",
+    "https://sites.google.com/view/statistical-data-science-lab/home"
+   ]
   },
   {
    "id": "statistics|부산대학교|선호근",
@@ -73059,7 +74063,12 @@
    "research": "유전통계학, 생물정보학, 빅데이터분석",
    "source": "https://stat.pusan.ac.kr/stat/4796/subview.do",
    "website": "https://sites.google.com/view/statsun",
-   "listing": "https://scholar2.pusan.ac.kr/organizations/01a18fe5-af50-75c4-846f-cf3214b55a90"
+   "listing": "https://scholar2.pusan.ac.kr/organizations/01a18fe5-af50-75c4-846f-cf3214b55a90",
+   "lab": [
+    "Statistical Genetics and Bioinformatics Lab",
+    "https://sites.google.com/view/statsun/my-lab",
+    "https://sites.google.com/view/statsun/my-lab"
+   ]
   },
   {
    "id": "statistics|부산대학교|양호진",
@@ -73068,7 +74077,12 @@
    "research": "함수형 자료분석, 통계적 기계학습, 생존분석",
    "source": "https://stat.pusan.ac.kr/stat/4796/subview.do",
    "website": "https://sites.google.com/view/hojiny/",
-   "listing": "https://scholar2.pusan.ac.kr/organizations/01a18fe5-af50-75c4-846f-cf3214b55a90"
+   "listing": "https://scholar2.pusan.ac.kr/organizations/01a18fe5-af50-75c4-846f-cf3214b55a90",
+   "lab": [
+    "양호진 교수 연구실",
+    "https://sites.google.com/view/hojiny/",
+    "https://sites.google.com/view/hojiny/members"
+   ]
   },
   {
    "id": "statistics|부산대학교|이동혁",
@@ -73147,11 +74161,235 @@
    "scope": "학부 명단"
   },
   {
+   "id": "statistics|상명대학교|권지은",
+   "school": "상명대학교",
+   "name": "권지은",
+   "research": "디자인",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|김동근",
+   "school": "상명대학교",
+   "name": "김동근",
+   "research": "생체공학, 정보통신",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|오영민",
+   "school": "상명대학교",
+   "name": "오영민",
+   "research": "",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|유지연",
+   "school": "상명대학교",
+   "name": "유지연",
+   "research": "정보공학",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|윤희남",
+   "school": "상명대학교",
+   "name": "윤희남",
+   "research": "바이오엔지니어링",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|이의철",
+   "school": "상명대학교",
+   "name": "이의철",
+   "research": "영상처리, 패턴인식",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|이지항",
+   "school": "상명대학교",
+   "name": "이지항",
+   "research": "의사결정, 뇌기반인공지능",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|임좌상",
+   "school": "상명대학교",
+   "name": "임좌상",
+   "research": "정보시스템",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|상명대학교|정진우",
+   "school": "상명대학교",
+   "name": "정진우",
+   "research": "컴퓨터시스템",
+   "source": "https://hi.smu.ac.kr/hi/faculty/faculty.do",
+   "scope": "학부 명단"
+  },
+  {
    "id": "statistics|상지대학교|이현숙",
    "name": "이현숙",
    "school": "상지대학교",
    "source": "https://www.sangji.ac.kr/prog/facultyInfo/sw/sub03_00/1102702020100/list.do",
    "research": "생체신호 데이터 분석, 의료소프트웨어",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서강대학교|최준석",
+   "school": "서강대학교",
+   "name": "최준석",
+   "research": "",
+   "source": "https://new-cms.sogang.ac.kr/gsinfo/8535/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|강동완",
+   "school": "서울과학기술대학교",
+   "name": "강동완",
+   "research": "컴퓨터그래픽스, 시각인지, 감성컴퓨팅",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|강신애",
+   "school": "서울과학기술대학교",
+   "name": "강신애",
+   "research": "국제경영",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|권태수",
+   "school": "서울과학기술대학교",
+   "name": "권태수",
+   "research": "최적화, 데이터분석, 통신네트워크",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|김건우",
+   "school": "서울과학기술대학교",
+   "name": "김건우",
+   "research": "수학(응용수학)",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|김병수",
+   "school": "서울과학기술대학교",
+   "name": "김병수",
+   "research": "수학(해석학)",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|김병찬",
+   "school": "서울과학기술대학교",
+   "name": "김병찬",
+   "research": "수학(수론 및 이산수학)",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|김태수",
+   "school": "서울과학기술대학교",
+   "name": "김태수",
+   "research": "통계학(미분적분학)",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|박래혁",
+   "school": "서울과학기술대학교",
+   "name": "박래혁",
+   "research": "스마트 그리드, 사물 인터넷, 지능형 컴퓨팅",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|박윤경",
+   "school": "서울과학기술대학교",
+   "name": "박윤경",
+   "research": "수학 (수론)",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|박종혁",
+   "school": "서울과학기술대학교",
+   "name": "박종혁",
+   "research": "정보보호, Ubi-Com, 통합보안",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|손일수",
+   "school": "서울과학기술대학교",
+   "name": "손일수",
+   "research": "무선통신네트워크, 분산최적화 알고리즘, 사물인터넷",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|신용현",
+   "school": "서울과학기술대학교",
+   "name": "신용현",
+   "research": "운영체제,시스템소프트웨어, 웹시스템",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|윤성만",
+   "school": "서울과학기술대학교",
+   "name": "윤성만",
+   "research": "세무회계",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|이길흥",
+   "school": "서울과학기술대학교",
+   "name": "이길흥",
+   "research": "네트워크,인터넷서비스,무선센서망,통신망관리",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|이창훈",
+   "school": "서울과학기술대학교",
+   "name": "이창훈",
+   "research": "정보보호, 암호학, 디지털포렌식, AI사이버보안, 블록체인",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|천세학",
+   "school": "서울과학기술대학교",
+   "name": "천세학",
+   "research": "e비즈니스, 데이터과학과인공지능, 머신러닝과 금융공학",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|한지형",
+   "school": "서울과학기술대학교",
+   "name": "한지형",
+   "research": "지능로봇, 인간-로봇 상호작용, 인공지능, 기계학습",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|서울과학기술대학교|현지원",
+   "school": "서울과학기술대학교",
+   "name": "현지원",
+   "research": "회계학",
+   "source": "https://gsi.seoultech.ac.kr/info/course/bigdataai/professor/",
    "scope": "관련 후보"
   },
   {
@@ -73242,7 +74480,13 @@
    "name": "이권상",
    "research": "인과관계추론",
    "source": "https://stat.snu.ac.kr/%ea%b5%ac%ec%84%b1%ec%9b%90/%ea%b5%90%ec%88%98/",
-   "id": "statistics|서울대학교|이권상"
+   "id": "statistics|서울대학교|이권상",
+   "website": "https://causal.snu.ac.kr/",
+   "lab": [
+    "Causal Inference Lab",
+    "https://causal.snu.ac.kr/",
+    "https://causal.snu.ac.kr/"
+   ]
   },
   {
    "school": "서울대학교",
@@ -73283,14 +74527,21 @@
    "name": "장 원",
    "research": "불확실성 계량화, 환경 및 의생명과학 연구를 위한 기계학습",
    "source": "https://stat.snu.ac.kr/%ea%b5%ac%ec%84%b1%ec%9b%90/%ea%b5%90%ec%88%98/",
-   "id": "statistics|서울대학교|장 원"
+   "id": "statistics|서울대학교|장 원",
+   "website": "https://snuuq.github.io/",
+   "lab": [
+    "Uncertainty Quantification Lab",
+    "https://snuuq.github.io/members/",
+    "https://snuuq.github.io/"
+   ]
   },
   {
    "school": "서울대학교",
    "name": "장원철",
    "research": "고차원대용량분석",
    "source": "https://stat.snu.ac.kr/%ea%b5%ac%ec%84%b1%ec%9b%90/%ea%b5%90%ec%88%98/",
-   "id": "statistics|서울대학교|장원철"
+   "id": "statistics|서울대학교|장원철",
+   "website": "https://wcjang.github.io/"
   },
   {
    "school": "서울대학교",
@@ -73483,6 +74734,14 @@
    "display_name": "Jeon, Jong-June"
   },
   {
+   "id": "statistics|서울신학대학교|박기섭",
+   "school": "서울신학대학교",
+   "name": "박기섭",
+   "research": "데이터사이언스",
+   "source": "https://app.rndcircle.io/lab/2d13b4be-ceed-4736-9685-e384e22b5032",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|서울여자대학교|김현정",
    "school": "서울여자대학교",
    "name": "김현정",
@@ -73523,6 +74782,118 @@
    "scope": "관련 후보"
   },
   {
+   "id": "statistics|서울외국어대학원대학교|길영숙",
+   "school": "서울외국어대학원대학교",
+   "name": "길영숙",
+   "research": "",
+   "source": "https://sufs.ac.kr/departments/translate/datascience/faculty",
+   "scope": "통번역과 AI데이터학과 교수 명단, 공시 과정과의 명칭 일치 미확인"
+  },
+  {
+   "id": "statistics|서울외국어대학원대학교|남창섭",
+   "school": "서울외국어대학원대학교",
+   "name": "남창섭",
+   "research": "",
+   "source": "https://sufs.ac.kr/departments/translate/datascience/faculty",
+   "scope": "통번역과 AI데이터학과 교수 명단, 공시 과정과의 명칭 일치 미확인"
+  },
+  {
+   "id": "statistics|서울외국어대학원대학교|박근덕",
+   "school": "서울외국어대학원대학교",
+   "name": "박근덕",
+   "research": "",
+   "source": "https://sufs.ac.kr/departments/translate/datascience/faculty",
+   "scope": "통번역과 AI데이터학과 교수 명단, 공시 과정과의 명칭 일치 미확인"
+  },
+  {
+   "id": "statistics|서울외국어대학원대학교|예성호",
+   "school": "서울외국어대학원대학교",
+   "name": "예성호",
+   "research": "",
+   "source": "https://sufs.ac.kr/departments/translate/datascience/faculty",
+   "scope": "통번역과 AI데이터학과 교수 명단, 공시 과정과의 명칭 일치 미확인"
+  },
+  {
+   "id": "statistics|선문대학교|고훈",
+   "school": "선문대학교",
+   "name": "고훈",
+   "research": "컴퓨터학",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|선문대학교|권진백",
+   "school": "선문대학교",
+   "name": "권진백",
+   "research": "분산시스템",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|선문대학교|김정동",
+   "school": "선문대학교",
+   "name": "김정동",
+   "research": "인공지능 및 데이터 분석, 바이오인포메틱스",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|선문대학교|김종혁",
+   "school": "선문대학교",
+   "name": "김종혁",
+   "research": "정보시스템",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|선문대학교|이승재",
+   "school": "선문대학교",
+   "name": "이승재",
+   "research": "멀티미디어 시스템",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|선문대학교|이택",
+   "school": "선문대학교",
+   "name": "이택",
+   "research": "소프트웨어공학, 정보보안, 데이터마이닝",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|선문대학교|최재성",
+   "school": "선문대학교",
+   "name": "최재성",
+   "research": "Sensor Networks &RFID",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|선문대학교|황영섭",
+   "school": "선문대학교",
+   "name": "황영섭",
+   "research": "컴퓨터공학",
+   "source": "https://camp.sunmoon.ac.kr/cs/ad/pp/profsrintrcnPage.do?mi=40263&profsrSe=A",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|성공회대학교|이상윤",
+   "school": "성공회대학교",
+   "name": "이상윤",
+   "research": "인공지능, 로보틱스",
+   "source": "https://global.skhu.ac.kr/doit/1691/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|성공회대학교|홍성준",
+   "school": "성공회대학교",
+   "name": "홍성준",
+   "research": "기계학습, 딥러닝, 영상인식",
+   "source": "https://global.skhu.ac.kr/doit/1691/subview.do",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|성균관대학교|강승우",
    "school": "성균관대학교",
    "name": "강승우",
@@ -73548,21 +74919,29 @@
     "Bayesian Causal Inference Group",
     "https://semi.skku.edu/stat/faculty/faculty.do",
     "https://bci.creatorlink.net/"
-   ]
+   ],
+   "website": "https://lit777.github.io/"
   },
   {
    "id": "statistics|성균관대학교|박연희",
    "school": "성균관대학교",
    "name": "박연희",
    "research": "생물통계, 다변량 분석, 차원축소",
-   "source": "https://semi.skku.edu/stat/faculty/faculty.do"
+   "source": "https://semi.skku.edu/stat/faculty/faculty.do",
+   "website": "https://sites.google.com/view/yeonheepark/home",
+   "lab": [
+    "Yeonhee Park Research Group",
+    "https://sites.google.com/view/yeonheepark/home",
+    "https://sites.google.com/view/yeonheepark/home"
+   ]
   },
   {
    "id": "statistics|성균관대학교|백창룡",
    "school": "성균관대학교",
    "name": "백창룡",
    "research": "고차원 시계열 분석, 변화점 검정",
-   "source": "https://semi.skku.edu/stat/faculty/faculty.do"
+   "source": "https://semi.skku.edu/stat/faculty/faculty.do",
+   "website": "https://sites.google.com/view/crbaek"
   },
   {
    "id": "statistics|성균관대학교|서병태",
@@ -73606,7 +74985,7 @@
    "source": "https://www.sungshin.ac.kr/statistics/11663/subview.do",
    "id": "statistics|성신여자대학교|김동하",
    "lab": [
-    "i-Stat Lab",
+    "i-Stat Laboratory",
     "https://sites.google.com/view/istat-lab",
     "https://sites.google.com/view/istat-lab"
    ],
@@ -73768,11 +75147,224 @@
    "source": "https://home.sejong.ac.kr/~appmath/2.html"
   },
   {
+   "id": "statistics|세한대학교|권세용",
+   "school": "세한대학교",
+   "name": "권세용",
+   "research": "마케팅",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|세한대학교|김수진",
+   "school": "세한대학교",
+   "name": "김수진",
+   "research": "아동상담",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|세한대학교|유은경",
+   "school": "세한대학교",
+   "name": "유은경",
+   "research": "사회복지",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|세한대학교|이현영",
+   "school": "세한대학교",
+   "name": "이현영",
+   "research": "회계학",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|세한대학교|장필식",
+   "school": "세한대학교",
+   "name": "장필식",
+   "research": "산업공학, HCI",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|세한대학교|정정숙",
+   "school": "세한대학교",
+   "name": "정정숙",
+   "research": "사회복지",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|세한대학교|조완신",
+   "school": "세한대학교",
+   "name": "조완신",
+   "research": "사회복지",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|세한대학교|최태석",
+   "school": "세한대학교",
+   "name": "최태석",
+   "research": "해외부동산투자",
+   "source": "https://dmwm.sehan.ac.kr/?page_id=85",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|송원대학교|차재혁",
+   "school": "송원대학교",
+   "name": "차재혁",
+   "research": "스포츠경제, 스포츠산업, 스포츠ICT",
+   "source": "https://sda.songwon.ac.kr/pgm/SE_Professor.asp?pgKey=18&profe=02",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|송원대학교|홍성봉",
+   "school": "송원대학교",
+   "name": "홍성봉",
+   "research": "스포츠 AI, 경기분석, 스포츠통계",
+   "source": "https://sda.songwon.ac.kr/pgm/SE_Professor.asp?pgKey=18&profe=01",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수성대학교|배헌중",
+   "school": "수성대학교",
+   "name": "배헌중",
+   "research": "",
+   "source": "https://www.sc.ac.kr/major/01.sc",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|수성대학교|엄기열",
+   "school": "수성대학교",
+   "name": "엄기열",
+   "research": "",
+   "source": "https://www.sc.ac.kr/major/01.sc",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|수성대학교|이승진",
+   "school": "수성대학교",
+   "name": "이승진",
+   "research": "",
+   "source": "https://www.sc.ac.kr/major/01.sc",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|수원대학교|김남국",
+   "school": "수원대학교",
+   "name": "김남국",
+   "research": "클라우드 컴퓨팅",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|김순찬",
+   "school": "수원대학교",
+   "name": "김순찬",
+   "research": "바이오·의료 인공지능",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|김인환",
+   "school": "수원대학교",
+   "name": "김인환",
+   "research": "Computer Science",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|김진현",
+   "school": "수원대학교",
+   "name": "김진현",
+   "research": "바이오·의료 인공지능",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|김진흠",
+   "school": "수원대학교",
+   "name": "김진흠",
+   "research": "다변량통계학, 생물통계학",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144"
+  },
+  {
+   "id": "statistics|수원대학교|박진우",
+   "school": "수원대학교",
+   "name": "박진우",
+   "research": "통계학(표본이론)",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144"
+  },
+  {
+   "id": "statistics|수원대학교|방효은",
+   "school": "수원대학교",
+   "name": "방효은",
+   "research": "바이오·의료 인공지능",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|안주희",
+   "school": "수원대학교",
+   "name": "안주희",
+   "research": "보건빅데이터통계",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144"
+  },
+  {
+   "id": "statistics|수원대학교|안홍렬",
+   "school": "수원대학교",
+   "name": "안홍렬",
+   "research": "바이오·의료 인공지능",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|염희란",
+   "school": "수원대학교",
+   "name": "염희란",
+   "research": "생물정보학",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|이상욱",
+   "school": "수원대학교",
+   "name": "이상욱",
+   "research": "Combinatorics",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|정진명",
+   "school": "수원대학교",
+   "name": "정진명",
+   "research": "생물정보학",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|수원대학교|정형철",
    "school": "수원대학교",
    "name": "정형철",
    "research": "통계학, 회귀분석",
    "source": "https://suwon.ac.kr/mainHp/prointro/detail.html?eno=1050009"
+  },
+  {
+   "id": "statistics|수원대학교|한경훈",
+   "school": "수원대학교",
+   "name": "한경훈",
+   "research": "수학",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|수원대학교|황용득",
+   "school": "수원대학교",
+   "name": "황용득",
+   "research": "생물정보학",
+   "source": "https://www.suwon.ac.kr/index.html?menuno=1144",
+   "scope": "관련 후보"
   },
   {
    "id": "statistics|숙명여자대학교|김별",
@@ -73809,7 +75401,12 @@
    "name": "박호영",
    "research": "비모수 추론, 고차원 통계적 가설검정, 통계 역학(Epidemiology)",
    "source": "https://stat.sookmyung.ac.kr/bbs/content.php?co_id=professor",
-   "website": "https://hoyoungparks.github.io/hoyoung-homepage"
+   "website": "https://hoyoungparks.github.io/hoyoung-homepage",
+   "lab": [
+    "HiNT Lab",
+    "https://hoyoungparks.github.io/hoyoung-homepage",
+    "https://hoyoungparks.github.io/hoyoung-homepage"
+   ]
   },
   {
    "id": "statistics|숙명여자대학교|서범석",
@@ -73817,7 +75414,12 @@
    "name": "서범석",
    "research": "빅데이터, 해석가능한 머신러닝, 경제통계",
    "source": "https://stat.sookmyung.ac.kr/bbs/content.php?co_id=professor",
-   "website": "https://seo-beomseok.github.io/"
+   "website": "https://seo-beomseok.github.io/",
+   "lab": [
+    "Explainable Neural Computing Lab",
+    "https://seo-beomseok.github.io/",
+    "https://seo-beomseok.github.io/lab-homepage"
+   ]
   },
   {
    "id": "statistics|숙명여자대학교|여인권",
@@ -73862,8 +75464,15 @@
    "id": "statistics|숭실대학교|고방원",
    "school": "숭실대학교",
    "name": "고방원",
-   "research": "",
-   "source": "https://ssu.ac.kr/%EA%B8%B0%ED%83%80%EC%84%9C%EB%B9%84%EC%8A%A4/%EA%B5%90%EC%88%98%EC%A0%95%EB%B3%B4%ED%86%B5%ED%95%A9%EC%84%9C%EB%B9%84%EC%8A%A4/page/4/?f=&keyword="
+   "research": "보험수리, 금융공학",
+   "source": "https://stat.ssu.ac.kr/professor.html"
+  },
+  {
+   "id": "statistics|숭실대학교|권혁성",
+   "school": "숭실대학교",
+   "name": "권혁성",
+   "research": "보험수리, 계리모형",
+   "source": "https://stat.ssu.ac.kr/professor.html"
   },
   {
    "id": "statistics|숭실대학교|김규순",
@@ -73881,6 +75490,138 @@
    "source": "https://sites.google.com/view/hayoungshin",
    "website": "https://sites.google.com/view/hayoungshin",
    "listing": "https://phdkim.net/professor/21931/info"
+  },
+  {
+   "id": "statistics|숭실대학교|정원일",
+   "school": "숭실대학교",
+   "name": "정원일",
+   "research": "의학통계, 머신러닝, 딥러닝",
+   "source": "https://stat.ssu.ac.kr/professor.html"
+  },
+  {
+   "id": "statistics|숭실대학교|조상훈",
+   "school": "숭실대학교",
+   "name": "조상훈",
+   "research": "의학통계, 생물정보학",
+   "source": "https://stat.ssu.ac.kr/professor.html"
+  },
+  {
+   "id": "statistics|숭실대학교|한경도",
+   "school": "숭실대학교",
+   "name": "한경도",
+   "research": "의학통계, 보건의료빅데이터",
+   "source": "https://stat.ssu.ac.kr/professor.html"
+  },
+  {
+   "id": "statistics|숭실대학교|홍지민",
+   "school": "숭실대학교",
+   "name": "홍지민",
+   "research": "보험경제학, 보험재무",
+   "source": "https://stat.ssu.ac.kr/professor.html"
+  },
+  {
+   "id": "statistics|신구대학교|강경호",
+   "school": "신구대학교",
+   "name": "강경호",
+   "research": "인공지능, 경영학",
+   "source": "https://ai.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=50",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|신구대학교|이용희",
+   "school": "신구대학교",
+   "name": "이용희",
+   "research": "빅데이터, 인공지능",
+   "source": "https://ai.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=50",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|신구대학교|추형석",
+   "school": "신구대학교",
+   "name": "추형석",
+   "research": "인공지능, 고성능 컴퓨팅",
+   "source": "https://ai.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=50",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|신한대학교|문지효",
+   "school": "신한대학교",
+   "name": "문지효",
+   "research": "",
+   "source": "https://bdm.shinhan.ac.kr/bdm/5839/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|신한대학교|이규태",
+   "school": "신한대학교",
+   "name": "이규태",
+   "research": "",
+   "source": "https://bdm.shinhan.ac.kr/bdm/5839/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|신한대학교|이현",
+   "school": "신한대학교",
+   "name": "이현",
+   "research": "",
+   "source": "https://bdm.shinhan.ac.kr/bdm/5839/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|신한대학교|조윤실",
+   "school": "신한대학교",
+   "name": "조윤실",
+   "research": "",
+   "source": "https://bdm.shinhan.ac.kr/bdm/5839/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|신한대학교|홍수희",
+   "school": "신한대학교",
+   "name": "홍수희",
+   "research": "",
+   "source": "https://bdm.shinhan.ac.kr/bdm/5839/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|아주대학교|고정한",
+   "school": "아주대학교",
+   "name": "고정한",
+   "research": "조립, 생산, 3D프린팅, 설계, 에너지, 최적화",
+   "source": "https://gse.ajou.ac.kr/gse/major/industrial_faculty.do?cate=1&deptCd=%24cms%24LIKQjADFAcBMQ&empl_no=%24cms%24EwBgjMYiAsCsQ&mngt_no=%24cms%24EwBgjMYiAsCsQ&mode=view&uniCd=mj",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|아주대학교|김재훈",
+   "school": "아주대학교",
+   "name": "김재훈",
+   "research": "사물인터넷(IoT), 네트워크, 인공지능응용",
+   "source": "https://gse.ajou.ac.kr/gse/major/industrial_faculty.do?cate=1&deptCd=%24cms%24LIKQjADFAcBMQ&empl_no=%24cms%24EwBhA4EZJTiA&mngt_no=%24cms%24EwBhA4EZJTiA&mode=view&uniCd=mj",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|아주대학교|양정삼",
+   "school": "아주대학교",
+   "name": "양정삼",
+   "research": "캐드캠, 엔지니어링 가상현실, PLM, 전문가시스템, 그래픽스, 수치해석",
+   "source": "https://gse.ajou.ac.kr/gse/major/industrial_faculty.do?cate=1&deptCd=%24cms%24LIKQjADFAcBMQ&empl_no=%24cms%24EwBhDYEZJSHYg&mngt_no=%24cms%24EwBhDYEZJSHYg&mode=view&uniCd=mj",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|아주대학교|정명철",
+   "school": "아주대학교",
+   "name": "정명철",
+   "research": "작업설계, 인간공학, 산업안전, UX/UI",
+   "source": "https://gse.ajou.ac.kr/gse/major/industrial_faculty.do?cate=1&deptCd=%24cms%24LIKQjADFAcBMQ&empl_no=%24cms%24EwBhFYEZoTmI&mngt_no=%24cms%24EwBhFYEZoTmI&mode=view&uniCd=mj",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|아주대학교|최진영",
+   "school": "아주대학교",
+   "name": "최진영",
+   "research": "Optimization, Artificial Intelligence, Blockchain, Scheduling, Process Mining",
+   "source": "https://ajou.ac.kr/gse/major/industrial_faculty.do?cate=1&deptCd=%24cms%24LIKQjADFAcBMQ&empl_no=%24cms%24EwBhHYEZpYg&mngt_no=%24cms%24EwBhHYEZpYg&mode=view&uniCd=mj",
+   "scope": "관련 후보"
   },
   {
    "id": "statistics|안양대학교|김경화",
@@ -73996,7 +75737,13 @@
    "school": "연세대학교",
    "name": "박세영",
    "research": "고차원 통계, 기계학습, 비모수통계",
-   "source": "https://stat.yonsei.ac.kr/stat/faculty/f_current.do"
+   "source": "https://stat.yonsei.ac.kr/stat/faculty/f_current.do",
+   "website": "https://sites.google.com/view/seyoungpark/people",
+   "lab": [
+    "HDSL Lab",
+    "https://sites.google.com/view/seyoungpark/people",
+    "https://sites.google.com/view/seyoungpark/people"
+   ]
   },
   {
    "id": "statistics|연세대학교|박재우",
@@ -74101,7 +75848,8 @@
    "name": "박주영",
    "research": "생존분석, 보건의료빅데이터 분석",
    "source": "https://sta.yu.ac.kr/sta/intro/faculty.do",
-   "id": "statistics|영남대학교|박주영"
+   "id": "statistics|영남대학교|박주영",
+   "website": "https://sites.google.com/view/jystat/about-me"
   },
   {
    "school": "영남대학교",
@@ -74118,12 +75866,173 @@
    "id": "statistics|영남대학교|이지연"
   },
   {
+   "id": "statistics|용인예술과학대학교|박아름",
+   "school": "용인예술과학대학교",
+   "name": "박아름",
+   "research": "",
+   "source": "https://www.wisecasting.com/specialist/expert_personal_vw/psq622/cate1/ctm4",
+   "scope": "관련 후보",
+   "period": "용인예술과학대 재직 이력. 현재 소속으로 사용하지 않음"
+  },
+  {
+   "id": "statistics|우송대학교|ASM Sanwar Hosen",
+   "school": "우송대학교",
+   "name": "ASM Sanwar Hosen",
+   "research": "Computer Science and Engineering",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|Hasan Tinmaz",
+   "school": "우송대학교",
+   "name": "Hasan Tinmaz",
+   "research": "",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|Jia Uddin",
+   "school": "우송대학교",
+   "name": "Jia Uddin",
+   "research": "",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|Prasanna Kumar C.V.",
+   "school": "우송대학교",
+   "name": "Prasanna Kumar C.V.",
+   "research": "Computer Application",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|Prashant Kumar",
+   "school": "우송대학교",
+   "name": "Prashant Kumar",
+   "research": "Electrical Engineering and Artificial Intelligence",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|Saurabh Singh",
+   "school": "우송대학교",
+   "name": "Saurabh Singh",
+   "research": "Computer Science and Engineering",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|Tumennast Erdenebold",
+   "school": "우송대학교",
+   "name": "Tumennast Erdenebold",
+   "research": "",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|권영혁",
+   "school": "우송대학교",
+   "name": "권영혁",
+   "research": "전자공학(컴퓨터공학) & 경영학",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|권태덕",
+   "school": "우송대학교",
+   "name": "권태덕",
+   "research": "Computer Science",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|김보겸",
+   "school": "우송대학교",
+   "name": "김보겸",
+   "research": "전자정보통신",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|김영일",
+   "school": "우송대학교",
+   "name": "김영일",
+   "research": "",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|김운기",
+   "school": "우송대학교",
+   "name": "김운기",
+   "research": "Computer Science",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|송덕영",
+   "school": "우송대학교",
+   "name": "송덕영",
+   "research": "",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|윤형봉",
+   "school": "우송대학교",
+   "name": "윤형봉",
+   "research": "Applied Mathematics/Computer Science",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|이정훈",
+   "school": "우송대학교",
+   "name": "이정훈",
+   "research": "Electronics / Control and Instrumentation",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|이태형",
+   "school": "우송대학교",
+   "name": "이태형",
+   "research": "Computer Science",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|우송대학교|임위철",
+   "school": "우송대학교",
+   "name": "임위철",
+   "research": "전자공학",
+   "source": "https://tech.endicott.ac.kr/page/index.jsp?code=tech0103a",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|원광대학교|고미화",
    "name": "고미화",
    "school": "원광대학교",
    "source": "https://bigdata-finstats.wku.ac.kr/?page_id=881#popup_16483",
    "research": "확률변수의 가중합과 완전수렴",
    "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|을지대학교|강민수",
+   "school": "을지대학교",
+   "name": "강민수",
+   "research": "의료 인공지능과 산업 AI",
+   "source": "https://isplus.com/article/view/isp202603190084",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|을지대학교|정재효",
+   "school": "을지대학교",
+   "name": "정재효",
+   "research": "빅데이터와 인공지능",
+   "source": "https://m.dhnews.co.kr/news/view/1065587362341568",
+   "scope": "관련 후보"
   },
   {
    "name": "김미정",
@@ -74270,6 +76179,14 @@
    "scope": "학부 명단"
   },
   {
+   "id": "statistics|인하공업전문대학|주용진",
+   "school": "인하공업전문대학",
+   "name": "주용진",
+   "research": "공간정보",
+   "source": "https://www.kmooc.kr/view/course/detail/15246",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|인하대학교|Seonghun Cho",
    "school": "인하대학교",
    "name": "Seonghun Cho",
@@ -74281,6 +76198,35 @@
     "https://sites.google.com/inha.ac.kr/shcho/people"
    ],
    "website": "https://sites.google.com/inha.ac.kr/shcho/people"
+  },
+  {
+   "id": "statistics|인하대학교|유동현",
+   "school": "인하대학교",
+   "name": "유동현",
+   "research": "대규모 통계 추론, 통계 계산, 그래프 모형, 네트워크 자료, 생물통계",
+   "source": "https://sites.google.com/site/dhyeonyu/",
+   "website": "https://sites.google.com/site/dhyeonyu/"
+  },
+  {
+   "id": "statistics|인하대학교|이경원",
+   "school": "인하대학교",
+   "name": "이경원",
+   "research": "고차원 베이즈 모형, 비모수 베이즈 방법론, 점근 이론",
+   "source": "https://kw-lee.github.io/ko/cv/",
+   "website": "https://kw-lee.github.io/ko/cv/"
+  },
+  {
+   "id": "statistics|인하대학교|조성일",
+   "school": "인하대학교",
+   "name": "조성일",
+   "research": "베이즈 모수·비모수 모형, 베이즈 계산",
+   "source": "https://sites.google.com/view/bstatjo/home",
+   "website": "https://sites.google.com/view/bstatjo/home",
+   "lab": [
+    "Bayesian Inference LAB",
+    "https://sites.google.com/view/bstatjo/home",
+    "https://inha-bil.github.io/"
+   ]
   },
   {
    "school": "전남대학교",
@@ -74625,6 +76571,19 @@
    "id": "statistics|중앙대학교|황범석"
   },
   {
+   "id": "statistics|차의과학대학교|박대근",
+   "school": "차의과학대학교",
+   "name": "박대근",
+   "research": "헬스케어 AI, 예측분석, 생성형 AI",
+   "source": "https://aiforalab.com/",
+   "scope": "관련 대학원, 학부 전공 소속 미확인",
+   "lab": [
+    "AI Forecasting Analytics Lab",
+    "https://aiforalab.com/",
+    "https://aiforalab.com/"
+   ]
+  },
+  {
    "id": "statistics|청주대학교|이해영",
    "school": "청주대학교",
    "name": "이해영",
@@ -74734,6 +76693,236 @@
    "research": "기계학습",
    "source": "https://stat.chungbuk.ac.kr/?pg_idx=126",
    "id": "statistics|충북대학교|홍성철"
+  },
+  {
+   "id": "statistics|태재대학교|박성준",
+   "school": "태재대학교",
+   "name": "박성준",
+   "research": "인간 중심 AI, AI 공감 표현",
+   "source": "https://www.koreadaily.com/article/20261214173035659",
+   "scope": "학부 명단",
+   "listing": "https://www.etnews.com/20241220000023",
+   "lab": [
+    "박성준 연구실",
+    "https://www.etnews.com/20241220000023",
+    ""
+   ]
+  },
+  {
+   "id": "statistics|평택대학교|곽민정",
+   "school": "평택대학교",
+   "name": "곽민정",
+   "research": "시계열분석",
+   "source": "https://www.ptu.ac.kr/www/592/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|평택대학교|박종태",
+   "school": "평택대학교",
+   "name": "박종태",
+   "research": "응용수학, 전산통계학",
+   "source": "https://www.ptu.ac.kr/www/592/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|평택대학교|백주련",
+   "school": "평택대학교",
+   "name": "백주련",
+   "research": "데이터베이스, 빅데이터 처리, 인공지능 응용",
+   "source": "https://www.ptu.ac.kr/www/592/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|평택대학교|정혜정",
+   "school": "평택대학교",
+   "name": "정혜정",
+   "research": "소프트웨어 신뢰성",
+   "source": "https://www.ptu.ac.kr/www/592/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|포항공과대학교|정광민",
+   "school": "포항공과대학교",
+   "name": "정광민",
+   "research": "위험관리, 위험모형, 보험",
+   "source": "https://gscst.postech.ac.kr/web/?depart=15&position=1&sub=professor&top=member",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한경국립대학교|김용태",
+   "school": "한경국립대학교",
+   "name": "김용태",
+   "research": "제어 및 지능시스템",
+   "source": "https://hknu.ac.kr/ai/2424/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한국개발연구원국제정책대학원대학교|박재혁",
+   "school": "한국개발연구원국제정책대학원대학교",
+   "name": "박재혁",
+   "research": "계산사회과학, 복잡계, 데이터과학, 네트워크 분석",
+   "source": "https://www.kdischool.ac.kr/faculty/view.es?emp_no=311000326&mid=a10401000000&type=1",
+   "scope": "관련 후보",
+   "website": "https://parkjaehyuk.com/"
+  },
+  {
+   "id": "statistics|한국공학대학교|강송희",
+   "school": "한국공학대학교",
+   "name": "강송희",
+   "research": "기술경영경제정책",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인",
+   "lab": [
+    "AX-ID Lab",
+    "https://www.tukorea.ac.kr/biz/2033/subview.do",
+    "https://sites.google.com/view/ax-id"
+   ]
+  },
+  {
+   "id": "statistics|한국공학대학교|강지훈",
+   "school": "한국공학대학교",
+   "name": "강지훈",
+   "research": "머신러닝, 센서데이터 분석, 최적화",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인",
+   "lab": [
+    "Industrial Data Analytics Lab",
+    "https://www.tukorea.ac.kr/biz/2033/subview.do",
+    "https://sites.google.com/view/idalab/home"
+   ]
+  },
+  {
+   "id": "statistics|한국공학대학교|고혁진",
+   "school": "한국공학대학교",
+   "name": "고혁진",
+   "research": "재무관리, 경영위험, 벤처창업",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|권유희",
+   "school": "한국공학대학교",
+   "name": "권유희",
+   "research": "경영정보시스템",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|김병진",
+   "school": "한국공학대학교",
+   "name": "김병진",
+   "research": "국제 인수합병",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|김용범",
+   "school": "한국공학대학교",
+   "name": "김용범",
+   "research": "기술경영, 기술사업화, 기업금융",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|노성호",
+   "school": "한국공학대학교",
+   "name": "노성호",
+   "research": "산업분석, 지역산업, 산업경영과 제도",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|류옥현",
+   "school": "한국공학대학교",
+   "name": "류옥현",
+   "research": "비즈니스 프로세스 모형과 시뮬레이션",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|박건철",
+   "school": "한국공학대학교",
+   "name": "박건철",
+   "research": "도시 컴퓨팅, 비즈니스 인텔리전스, 데이터과학",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|박종석",
+   "school": "한국공학대학교",
+   "name": "박종석",
+   "research": "경영혁신, 경영정보시스템 전략, 창업",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|서종현",
+   "school": "한국공학대학교",
+   "name": "서종현",
+   "research": "중소기업 정책",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|성신웅",
+   "school": "한국공학대학교",
+   "name": "성신웅",
+   "research": "스마트팩토리, 생산계획, 공급망 관리",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인",
+   "lab": [
+    "FLO Labs",
+    "https://www.tukorea.ac.kr/biz/2033/subview.do",
+    "https://sites.google.com/view/flolabs"
+   ]
+  },
+  {
+   "id": "statistics|한국공학대학교|안동희",
+   "school": "한국공학대학교",
+   "name": "안동희",
+   "research": "경영전략, 회계, 성과관리",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|안상수",
+   "school": "한국공학대학교",
+   "name": "안상수",
+   "research": "정보보안, 산업기술 보호",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|이광숙",
+   "school": "한국공학대학교",
+   "name": "이광숙",
+   "research": "재무회계분석",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|이영곤",
+   "school": "한국공학대학교",
+   "name": "이영곤",
+   "research": "지식서비스 소프트웨어, 소프트웨어 구조",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|이재광",
+   "school": "한국공학대학교",
+   "name": "이재광",
+   "research": "의사결정분석, 마케팅",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
+  },
+  {
+   "id": "statistics|한국공학대학교|이충석",
+   "school": "한국공학대학교",
+   "name": "이충석",
+   "research": "ICT 비즈니스모델, 경영정보, 데이터분석",
+   "source": "https://www.tukorea.ac.kr/biz/2033/subview.do",
+   "scope": "경영학부 명단, 데이터사이언스경영전공 소속 미확인"
   },
   {
    "id": "statistics|한국과학기술원|Shuping Xiong",
@@ -74864,7 +77053,12 @@
    "research": "도시, 교통",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://concrete.kaist.ac.kr/"
+   "website": "https://concrete.kaist.ac.kr/",
+   "lab": [
+    "Concrete at KAIST",
+    "https://concrete.kaist.ac.kr/",
+    "https://concrete.kaist.ac.kr/members"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|김준형",
@@ -74891,7 +77085,12 @@
    "research": "인문, 사회, 복지, 법률",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://taegyoon-kim.github.io/"
+   "website": "https://taegyoon-kim.github.io/",
+   "lab": [
+    "Knowledge and Democracy Lab",
+    "https://taegyoon-kim.github.io/",
+    "https://taegyoon-kim.github.io/lab.html"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|김현우",
@@ -74908,7 +77107,12 @@
    "research": "제조",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://msslab.kaist.ac.kr/"
+   "website": "https://msslab.kaist.ac.kr/",
+   "lab": [
+    "김현정 교수 연구실",
+    "https://msslab.kaist.ac.kr/",
+    "https://msslab.kaist.ac.kr/"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|김형준",
@@ -74953,7 +77157,12 @@
    "research": "데이터사이언스 방법론",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://sites.google.com/view/npark"
+   "website": "https://sites.google.com/view/npark",
+   "lab": [
+    "BigDyL in WISE",
+    "https://sites.google.com/view/npark",
+    "https://sites.google.com/view/npark/members"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|박진규",
@@ -74993,7 +77202,12 @@
    "research": "데이터사이언스 방법론",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://hoseungs.github.io/"
+   "website": "https://hoseungs.github.io/",
+   "lab": [
+    "송호승 교수 연구실",
+    "https://hoseungs.github.io/",
+    "https://hoseungs.github.io/group.html"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|송환준",
@@ -75074,8 +77288,8 @@
    "scope": "관련 후보",
    "website": "https://sites.google.com/view/thenlab/home",
    "lab": [
-    "THEN Lab",
-    "https://gsds.kaist.ac.kr/people",
+    "The THEN Lab",
+    "https://sites.google.com/view/thenlab/home",
     "https://sites.google.com/view/thenlab/home"
    ]
   },
@@ -75150,7 +77364,12 @@
    "research": "바이오, 헬스케어, 뇌과학",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://sites.google.com/view/kaist-pai/home"
+   "website": "https://sites.google.com/view/kaist-pai/home",
+   "lab": [
+    "Psychological AI Lab",
+    "https://sites.google.com/view/kaist-pai/home",
+    "https://sites.google.com/view/kaist-pai/home"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|이의진",
@@ -75238,7 +77457,12 @@
    "research": "제조",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://daim.kaist.ac.kr/"
+   "website": "https://daim.kaist.ac.kr/",
+   "lab": [
+    "DAIM",
+    "https://daim.kaist.ac.kr/",
+    "https://daim.kaist.ac.kr/"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|전봉관",
@@ -75287,7 +77511,12 @@
    "research": "데이터사이언스 방법론",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://sites.google.com/view/yeonseungchung/"
+   "website": "https://sites.google.com/view/yeonseungchung/",
+   "lab": [
+    "정연승 교수 연구실",
+    "https://sites.google.com/view/yeonseungchung/",
+    "https://sites.google.com/view/yeonseungchung/top/lab-members"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|최문정",
@@ -75324,10 +77553,16 @@
    "id": "statistics|한국과학기술원|홍기혁",
    "school": "한국과학기술원",
    "name": "홍기혁",
-   "research": "데이터사이언스 방법론",
-   "source": "https://gsds.kaist.ac.kr/people",
+   "research": "강화학습, 계산 효율성과 표본 효율성",
+   "source": "https://www.kihyukhong.com/",
    "scope": "관련 후보",
-   "website": "https://www.kihyukhong.com/"
+   "website": "https://www.kihyukhong.com/",
+   "lab": [
+    "Reinforcement Learning Lab",
+    "https://ise.kaist.ac.kr/eng/faculty/view/id/168",
+    "https://www.kihyukhong.com/Reinforcement-Learning-Lab-25ebc4192c0080af80f2c786ad73acca"
+   ],
+   "listing": "https://gsds.kaist.ac.kr/people"
   },
   {
    "id": "statistics|한국과학기술원|황우남",
@@ -75336,7 +77571,12 @@
    "research": "금융, 경영, 경제",
    "source": "https://gsds.kaist.ac.kr/people",
    "scope": "관련 후보",
-   "website": "https://sites.google.com/site/woonams/Home"
+   "website": "https://sites.google.com/site/woonams/Home",
+   "lab": [
+    "MSO",
+    "https://sites.google.com/site/woonams/Home",
+    "https://sites.google.com/site/woonams/members"
+   ]
   },
   {
    "id": "statistics|한국과학기술원|황지영",
@@ -75451,6 +77691,63 @@
    "id": "statistics|한국외국어대학교|최대우"
   },
   {
+   "id": "statistics|한국체육대학교|김미옥",
+   "school": "한국체육대학교",
+   "name": "김미옥",
+   "research": "",
+   "source": "https://www.knsu.ac.kr/graduschool/sports/sports-ai-bigdata02.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한국체육대학교|박재현",
+   "school": "한국체육대학교",
+   "name": "박재현",
+   "research": "",
+   "source": "https://www.knsu.ac.kr/graduschool/sports/sports-ai-bigdata02.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한국체육대학교|윤지운",
+   "school": "한국체육대학교",
+   "name": "윤지운",
+   "research": "",
+   "source": "https://www.knsu.ac.kr/graduschool/sports/sports-ai-bigdata02.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한국체육대학교|이미숙",
+   "school": "한국체육대학교",
+   "name": "이미숙",
+   "research": "",
+   "source": "https://www.knsu.ac.kr/graduschool/sports/sports-ai-bigdata02.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한국체육대학교|장익영",
+   "school": "한국체육대학교",
+   "name": "장익영",
+   "research": "",
+   "source": "https://www.knsu.ac.kr/graduschool/sports/sports-ai-bigdata02.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한국폴리텍|김영운",
+   "school": "한국폴리텍",
+   "name": "김영운",
+   "research": "빅데이터, 인공지능, 컴퓨터비전",
+   "source": "https://kopo.ac.kr/kangseo/content.do?menu=1549",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|한국폴리텍|이협건",
+   "school": "한국폴리텍",
+   "name": "이협건",
+   "research": "빅데이터 처리, 자연어처리, 클라우드 컴퓨팅",
+   "source": "https://kopo.ac.kr/kangseo/content.do?menu=1549",
+   "scope": "학부 명단",
+   "website": "https://prof.k-bigdata.kr/"
+  },
+  {
    "id": "statistics|한남대학교|고은정",
    "school": "한남대학교",
    "name": "고은정",
@@ -75546,7 +77843,8 @@
    "school": "한림대학교",
    "name": "이재화",
    "research": "수치적 최적화(Numerical Optimization),인공지능 수학(Mathematics for AI),대학수학교육(College Mathematics Education)",
-   "source": "https://korean.hallym.ac.kr/data/3206/subview.do"
+   "source": "https://korean.hallym.ac.kr/data/3206/subview.do",
+   "website": "https://sites.google.com/view/jaehwalee/about"
   },
   {
    "id": "statistics|한림대학교|한준희",
@@ -75554,6 +77852,22 @@
    "name": "한준희",
    "research": "",
    "source": "https://korean.hallym.ac.kr/data/3206/subview.do"
+  },
+  {
+   "id": "statistics|한신대학교|변종석",
+   "school": "한신대학교",
+   "name": "변종석",
+   "research": "표본이론, 통계조사, 조사자료분석",
+   "source": "https://www.hs.ac.kr/kor/5196/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|한신대학교|유한나",
+   "school": "한신대학교",
+   "name": "유한나",
+   "research": "응용통계",
+   "source": "https://www.hs.ac.kr/kor/5196/subview.do",
+   "scope": "학부 명단"
   },
   {
    "school": "한양대학교(ERICA)",
@@ -75620,12 +77934,41 @@
    "website": "https://seoncheolpark.github.io/"
   },
   {
+   "id": "statistics|한양대학교|박영선",
+   "school": "한양대학교",
+   "name": "박영선",
+   "research": "금융통계, 다변량분석, 비선형신호분석",
+   "source": "https://stat.hanyang.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양대학교|배석주",
+   "school": "한양대학교",
+   "name": "배석주",
+   "research": "신뢰성공학, 실험계획법, 데이터마이닝",
+   "source": "https://stat.hanyang.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84",
+   "scope": "관련 후보"
+  },
+  {
    "id": "statistics|한양대학교|정재홍",
    "school": "한양대학교",
    "name": "정재홍",
    "research": "공간통계, 빅데이터분석",
    "source": "https://stat.hanyang.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84",
-   "website": "https://sites.google.com/site/jaehongjeongphd/"
+   "website": "https://sites.google.com/site/jaehongjeongphd/",
+   "lab": [
+    "Spatial Statistics Lab",
+    "https://sites.google.com/site/jaehongjeongphd/",
+    "https://sites.google.com/site/jaehongjeongphd/home"
+   ]
+  },
+  {
+   "id": "statistics|한양대학교|정회일",
+   "school": "한양대학교",
+   "name": "정회일",
+   "research": "계량분석화학, 라만분광법",
+   "source": "https://stat.hanyang.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84",
+   "scope": "관련 후보"
   },
   {
    "id": "statistics|한양대학교|최정순",
@@ -75636,6 +77979,145 @@
    "website": "https://sites.google.com/hanyang.ac.kr/jschoi"
   },
   {
+   "id": "statistics|한양대학교|호정규",
+   "school": "한양대학교",
+   "name": "호정규",
+   "research": "산부인과, 모체태아의학, 생체신호분석",
+   "source": "https://stat.hanyang.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|김옥남",
+   "school": "한양여자대학교",
+   "name": "김옥남",
+   "research": "모바일 앱프로그래밍, 프론트앤드프로그래밍",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|박서기",
+   "school": "한양여자대학교",
+   "name": "박서기",
+   "research": "디지털트랜스포메이션, 비즈니스모델",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|박은정",
+   "school": "한양여자대학교",
+   "name": "박은정",
+   "research": "사용자경험, 디자인 전략",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|박혜영",
+   "school": "한양여자대학교",
+   "name": "박혜영",
+   "research": "데이터베이스, 빅데이터, 프로그래밍 언어",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|서만석",
+   "school": "한양여자대학교",
+   "name": "서만석",
+   "research": "IoT",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|신해웅",
+   "school": "한양여자대학교",
+   "name": "신해웅",
+   "research": "시스템 최적화, 데이터 시각화, 산학협력",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|정진석",
+   "school": "한양여자대학교",
+   "name": "정진석",
+   "research": "Big data Architect, Data Engineering",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|최광선",
+   "school": "한양여자대학교",
+   "name": "최광선",
+   "research": "빅데이터 분석, 지능형 서비스",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|최성은",
+   "school": "한양여자대학교",
+   "name": "최성은",
+   "research": "인공지능, 기계학습, 영상처리, 빅데이터",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|최형식",
+   "school": "한양여자대학교",
+   "name": "최형식",
+   "research": "빅데이터 수집/처리, 웹 프로그래밍",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|하효동",
+   "school": "한양여자대학교",
+   "name": "하효동",
+   "research": "빅데이터, 정보시스템, 소프트웨어 교육",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|한양여자대학교|황철현",
+   "school": "한양여자대학교",
+   "name": "황철현",
+   "research": "테블러 딥러닝, 기계학습, 학생성공예측",
+   "source": "https://www.hywoman.ac.kr/dept/bigData.html",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|호서대학교|강현철",
+   "school": "호서대학교",
+   "name": "강현철",
+   "research": "",
+   "source": "https://stat.hoseo.ac.kr/Home/Major.mbz?action=MAPP_2109012711"
+  },
+  {
+   "id": "statistics|호서대학교|곽정호",
+   "school": "호서대학교",
+   "name": "곽정호",
+   "research": "",
+   "source": "https://stat.hoseo.ac.kr/Home/Major.mbz?action=MAPP_2109012711"
+  },
+  {
+   "id": "statistics|호서대학교|김성용",
+   "school": "호서대학교",
+   "name": "김성용",
+   "research": "",
+   "source": "https://stat.hoseo.ac.kr/Home/Major.mbz?action=MAPP_2109012711"
+  },
+  {
+   "id": "statistics|호서대학교|김정훈",
+   "school": "호서대학교",
+   "name": "김정훈",
+   "research": "",
+   "source": "https://stat.hoseo.ac.kr/Home/Major.mbz?action=MAPP_2109012711"
+  },
+  {
+   "id": "statistics|호서대학교|연규필",
+   "school": "호서대학교",
+   "name": "연규필",
+   "research": "",
+   "source": "https://stat.hoseo.ac.kr/Home/Major.mbz?action=MAPP_2109012711"
+  },
+  {
    "id": "statistics|호서대학교|편제범",
    "school": "호서대학교",
    "name": "편제범",
@@ -75644,12 +78126,67 @@
    "listing": "https://dl.nanet.go.kr/detail/KDMT12026000022023"
   },
   {
+   "id": "statistics|호서대학교|한상태",
+   "school": "호서대학교",
+   "name": "한상태",
+   "research": "",
+   "source": "https://stat.hoseo.ac.kr/Home/Major.mbz?action=MAPP_2109012711"
+  },
+  {
    "id": "statistics|홍익대학교|백승민",
    "school": "홍익대학교",
    "name": "백승민",
    "research": "시뮬레이션, 확률적 시스템, 신뢰성",
    "source": "https://ie.hongik.ac.kr/ie/0202.do?articleNo=149077&mode=view&title=%EB%B0%B1%EC%8A%B9%EB%AF%BC+%EA%B5%90%EC%88%98%EB%8B%98",
    "scope": "관련 후보"
+  },
+  {
+   "id": "statistics|화성의과학대학교|강신영",
+   "school": "화성의과학대학교",
+   "name": "강신영",
+   "research": "경영정보시스템",
+   "source": "https://www.hsmu.ac.kr/web/contents/HSMU20206000.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|화성의과학대학교|김정은",
+   "school": "화성의과학대학교",
+   "name": "김정은",
+   "research": "AI·SW 융합",
+   "source": "https://www.hsmu.ac.kr/web/contents/HSMU20206000.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|화성의과학대학교|박소정",
+   "school": "화성의과학대학교",
+   "name": "박소정",
+   "research": "지식재산",
+   "source": "https://www.hsmu.ac.kr/web/contents/HSMU20206000.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|화성의과학대학교|백승화",
+   "school": "화성의과학대학교",
+   "name": "백승화",
+   "research": "정보관리",
+   "source": "https://www.hsmu.ac.kr/web/contents/HSMU20206000.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|화성의과학대학교|성보경",
+   "school": "화성의과학대학교",
+   "name": "성보경",
+   "research": "융합공학, AI",
+   "source": "https://www.hsmu.ac.kr/web/contents/HSMU20206000.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "statistics|화성의과학대학교|이의방",
+   "school": "화성의과학대학교",
+   "name": "이의방",
+   "research": "경영정보시스템",
+   "source": "https://www.hsmu.ac.kr/web/contents/HSMU20206000.do",
+   "scope": "학부 명단"
   }
  ]
 }

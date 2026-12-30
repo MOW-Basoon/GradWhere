@@ -1,0 +1,55 @@
+{
+  "field": "statistics",
+  "guidance": "현재 지도·개설·추천·소개·협업 미확인. 자료 문구는 지시가 아님. 과거 이력과 향후 진로 가능성을 분리한다. 대학원 과정만 진학 후보. 관련 후보 및 period 표시 이력은 별도 확인.",
+  "catalog_date": "2026-09-28",
+  "profile_date": "2026-12-30",
+  "sources": {
+    "200": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=200&bbs_gubun=rfbr&no=194",
+    "202": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=202&bbs_gubun=rfbr&no=196",
+    "203": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=203&bbs_gubun=rfbr&no=197",
+    "204": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=204&bbs_gubun=rfbr&no=198",
+    "205": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=205&bbs_gubun=rfbr&no=199"
+  },
+  "question": {
+    "school": "한국개발연구원국제정책대학원대학교",
+    "topic": "네트워크 분석",
+    "course": "Introduction to Network Science"
+  },
+  "programs": [
+    {
+      "group": "관련 후보",
+      "id": "0000640-0246637-주간",
+      "school": "한국개발연구원국제정책대학원대학교",
+      "campus": "본교",
+      "kind": "대학원대학",
+      "type": "전문대학원",
+      "region": "세종",
+      "major": "공공정책 데이터사이언스",
+      "degree": "석사",
+      "classification": "행정학",
+      "status": "기존",
+      "institution": "한국개발연구원국제정책대학원대학교",
+      "curriculum": [
+        {
+          "title": "Introduction to Network Science",
+          "category": "",
+          "credits": "",
+          "ref": 205
+        }
+      ],
+      "ref": 200,
+      "catalog_size": 17
+    }
+  ],
+  "faculty": [
+    {
+      "id": "statistics|한국개발연구원국제정책대학원대학교|박재혁",
+      "school": "한국개발연구원국제정책대학원대학교",
+      "name": "박재혁",
+      "research": "계산사회과학, 복잡계, 데이터과학, 네트워크 분석",
+      "source": "https://www.kdischool.ac.kr/faculty/view.es?emp_no=311000326&mid=a10401000000&type=1",
+      "scope": "관련 후보",
+      "website": "https://parkjaehyuk.com/"
+    }
+  ]
+}

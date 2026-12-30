@@ -6,10 +6,12 @@
  "relations": {
   "programs": "학과 과정 → institution 학교, curriculum 교육과정 목록. 각 ref는 sources 참조",
   "faculty": "교수 → school 학교, research 공개 연구 분야, taught_unspecified_level 담당 이력(수준 미확인), lab [연구실 명칭, 근거, 홈페이지]. 연구실 연결은 지도 가능성 미확인. listing은 별도 명단 출처. scope는 관련 과정·학부·연구소 명단에서 확인한 범위이며 해당 과정의 대학원 지도 자격은 미확인.",
-  "experience": "교수 ID → doctorate [박사 이력, 근거], advisors 당시 지도자. papers.authors는 확인한 공저자 ID 일부. 현재 협력 여부 미확인. appointments [기관, 역할, 출처] 및 postdoc_mentors는 박사후 경력. cv는 이력서 링크. committee_chairs는 논문 위원회 공동위원장이다.",
+  "experience": "교수 ID → doctorate [박사 이력, 근거], advisors 당시 지도자. papers.authors는 확인한 공저자 ID 일부. 현재 협력 여부 미확인. appointments [기관, 역할, 출처] 및 postdoc_mentors는 박사후 경력. cv는 이력서 링크. committee_chairs는 논문 위원회 공동위원장이다. advisor_source는 별도 박사 지도 출처, committee_source는 위원장 확인 근거다.",
   "network": "교수 ID → 논문 → coauthors [이름, 논문에 기재된 소속 목록]. 소속은 현재 근무지로 해석하지 않는다. profile_doi는 연구자 페이지와 DOI 대조, profile_citation은 교수의 공개 서지. 동명이인 가능성에 유의한다.",
   "neighbor_profiles": "교수 ID → 직접 연결된 연구자. advisors 박사 지도교수, postdoc_mentors 박사후 멘토, committee_chairs 논문위원회 위원장. relation_source는 관계, source는 연구 주제 근거. 소개 여부는 미확인.",
-  "peers": "교수 ID → 같은 지도교수 아래 박사과정 재학 기간이 겹친 연구자. periods는 각각 본인과 상대의 박사과정 연도 범위다. sources는 양측 자료와 공동 명단 순서. 함께한 활동은 activity로 별도 표시한다. 친분·소개·연구실 문화는 미확인."
+  "peers": "교수 ID → 같은 지도교수 아래 박사과정 기간이 겹친 연구자. periods는 출발 교수와 상대의 재학 또는 지도 연도 범위다. sources는 학위·지도·기간 관련 근거다. 공동 활동은 activity에 별도로 기록한다. 친분·소개·연구실 문화는 미확인.",
+  "chair_peers": "교수 ID → 동일 시점에 같은 학위논문위원장 또는 공동위원장을 둔 박사과정 연구자. evidence_year의 공동 명단과 양쪽 학위 기록을 확인한다. 직접 지도·사적 교류 여부는 미확인.",
+  "lineage": "교수 ID → 같은 박사 지도교수를 학위 이력에서 확인한 다른 교수. 두 사람의 학교와 지도 근거를 대조한 경우만 싣는다. overlap이 true인 경우에만 재학·지도 기간 중첩 근거가 peers에 있다. 나머지는 시기 미확인 또는 비중첩이다."
  },
  "sources": {
   "200": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=200&bbs_gubun=rfbr&no=194",
@@ -26603,6 +26605,88 @@
    "id": "sociology|강원대학교|문상석"
   },
   {
+   "id": "sociology|경남대학교|김동완",
+   "school": "경남대학교",
+   "name": "김동완",
+   "research": "도시사회학, 도시계획",
+   "source": "https://www.kyungnam.ac.kr/sociology/4517/subview.do",
+   "scope": "사회학과 명단, 공동체혁신전공 소속 미확인"
+  },
+  {
+   "id": "sociology|경남대학교|양승훈",
+   "school": "경남대학교",
+   "name": "양승훈",
+   "research": "과학기술정책, 산업사회학, 데이터사이언스",
+   "source": "https://www.kyungnam.ac.kr/usg/9242/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|경남대학교|조정우",
+   "school": "경남대학교",
+   "name": "조정우",
+   "research": "역사사회학, 지역사회학",
+   "source": "https://www.kyungnam.ac.kr/sociology/4517/subview.do",
+   "scope": "사회학과 명단, 공동체혁신전공 소속 미확인"
+  },
+  {
+   "id": "sociology|경남대학교|지주형",
+   "school": "경남대학교",
+   "name": "지주형",
+   "research": "정치경제학, 국가론, 사회이론",
+   "source": "https://www.kyungnam.ac.kr/sociology/4517/subview.do",
+   "scope": "사회학과 명단, 공동체혁신전공 소속 미확인"
+  },
+  {
+   "id": "sociology|경북대학교|김정원",
+   "school": "경북대학교",
+   "name": "김정원",
+   "research": "사회운동, 사회적경제, 빈곤, 지역사회학",
+   "source": "https://home.knu.ac.kr/HOME/socio/sub.htm?nav_code=soc1622454104"
+  },
+  {
+   "id": "sociology|경북대학교|신형진",
+   "school": "경북대학교",
+   "name": "신형진",
+   "research": "사회인구학, 이민, 아동·청년과 가족",
+   "source": "https://research.knu.ac.kr/en/persons/hyoung-jin-shin/"
+  },
+  {
+   "id": "sociology|경북대학교|육주원",
+   "school": "경북대학교",
+   "name": "육주원",
+   "research": "문화정책, 이주와 시민권, 인종과 젠더, 예술사회학",
+   "source": "https://research.knu.ac.kr/en/persons/joowon-yuk/"
+  },
+  {
+   "id": "sociology|경북대학교|이상직",
+   "school": "경북대학교",
+   "name": "이상직",
+   "research": "노동사회학, 가족사회학, 교육사회학, 농촌사회학, 환경사회학, 장애학, 연구방법론",
+   "source": "https://home.knu.ac.kr/HOME/socio/sub.htm?nav_code=soc1622454104",
+   "website": "https://sites.google.com/view/sangjiclee"
+  },
+  {
+   "id": "sociology|경북대학교|이정연",
+   "school": "경북대학교",
+   "name": "이정연",
+   "research": "사회변동과 종교",
+   "source": "https://research.knu.ac.kr/en/persons/jungyeon-yi/"
+  },
+  {
+   "id": "sociology|경북대학교|조주은",
+   "school": "경북대학교",
+   "name": "조주은",
+   "research": "정보사회, 정보기술과 사회",
+   "source": "https://research.knu.ac.kr/en/persons/jooeun-cho/"
+  },
+  {
+   "id": "sociology|경북대학교|천선영",
+   "school": "경북대학교",
+   "name": "천선영",
+   "research": "문화사회학, 사회이론",
+   "source": "https://home.knu.ac.kr/HOME/socio/sub.htm?nav_code=soc1622454104"
+  },
+  {
    "id": "sociology|경상국립대학교|권수현",
    "school": "경상국립대학교",
    "name": "권수현",
@@ -26629,7 +26713,12 @@
    "name": "김철효",
    "research": "이주사회학, 인권사회학",
    "source": "https://socio.gnu.ac.kr/socio/pi/prfsr/selectPrfsrIntrdView.do?ctgrySn=1390&mi=11929",
-   "website": "https://sites.google.com/view/mhrlab-tch"
+   "website": "https://sites.google.com/view/mhrlab-tch",
+   "lab": [
+    "이주인권연구실",
+    "https://sites.google.com/view/mhrlab-tch/people",
+    "https://sites.google.com/view/mhrlab-tch"
+   ]
   },
   {
    "id": "sociology|경상국립대학교|윤여일",
@@ -26705,6 +26794,90 @@
    "id": "sociology|경희대학교|최혜원"
   },
   {
+   "id": "sociology|경희사이버대학교|서유경",
+   "school": "경희사이버대학교",
+   "name": "서유경",
+   "research": "시민정치철학",
+   "source": "https://m.etnews.com/20190618000350",
+   "scope": "관련 후보",
+   "period": "2019년 학술회의 당시. 현재 재직 미확인"
+  },
+  {
+   "id": "sociology|계명대학교|Chan Kwok Leung(Steve)",
+   "school": "계명대학교",
+   "name": "Chan Kwok Leung(Steve)",
+   "research": "정치사회학 및 공공정책",
+   "source": "https://cms.kmu.ac.kr/sociology/3941/subview.do"
+  },
+  {
+   "id": "sociology|계명대학교|김정규",
+   "school": "계명대학교",
+   "name": "김정규",
+   "research": "일탈과 범죄, 사회문제, 인종과 민족, 미국사회, 국제지역학",
+   "source": "https://cms.kmu.ac.kr/sociology/3941/subview.do"
+  },
+  {
+   "id": "sociology|계명대학교|박해남",
+   "school": "계명대학교",
+   "name": "박해남",
+   "research": "역사사회학, 도시사회학, 종교사회학, 스포츠사회학, 사회변동",
+   "source": "https://cms.kmu.ac.kr/sociology/3941/subview.do"
+  },
+  {
+   "id": "sociology|계명대학교|임운택",
+   "school": "계명대학교",
+   "name": "임운택",
+   "research": "노동사회학, 사회정책, 사회이론, 정치사회학, IPE(국제정치경제학), 지역통합론(EU, 동아시아))",
+   "source": "https://cms.kmu.ac.kr/sociology/3941/subview.do"
+  },
+  {
+   "id": "sociology|계명대학교|최종렬",
+   "school": "계명대학교",
+   "name": "최종렬",
+   "research": "문화사회학, 사회문화이론, 질적방법론",
+   "source": "https://lis.kmu.ac.kr/sociology/3941/subview.do"
+  },
+  {
+   "id": "sociology|고려대학교(세종)|김근태",
+   "school": "고려대학교(세종)",
+   "name": "김근태",
+   "research": "사회인구학, 가족사회학, 사회통계",
+   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "sociology|고려대학교(세종)|김승완",
+   "school": "고려대학교(세종)",
+   "name": "김승완",
+   "research": "비교사회학, 사회인구학, 생애주기, 시간사용, 혼합방법론",
+   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "sociology|고려대학교(세종)|김윤태",
+   "school": "고려대학교(세종)",
+   "name": "김윤태",
+   "research": "정치사회학, 사회학이론, 사회발전론, 문화사회학",
+   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "sociology|고려대학교(세종)|이재인",
+   "school": "고려대학교(세종)",
+   "name": "이재인",
+   "research": "건강불평등, 정신건강, 사회태도, 사회통계",
+   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "sociology|고려대학교(세종)|황명진",
+   "school": "고려대학교(세종)",
+   "name": "황명진",
+   "research": "사회사업, 사회통계",
+   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
+   "scope": "학부 명단"
+  },
+  {
    "school": "고려대학교",
    "name": "강민형",
    "research": "산업/노동사회학, 사회운동론/정치사회학",
@@ -26716,7 +26889,8 @@
    "name": "김수한",
    "research": "조직사회학, 사회불평등",
    "source": "https://socio.korea.ac.kr/socio/professor/emeritus.do",
-   "id": "sociology|고려대학교|김수한"
+   "id": "sociology|고려대학교|김수한",
+   "website": "https://sites.google.com/site/kimsoohan99/"
   },
   {
    "school": "고려대학교",
@@ -26744,7 +26918,8 @@
    "name": "신은경",
    "research": "사회연결망분석, 데이터사이언스",
    "source": "https://socio.korea.ac.kr/socio/professor/emeritus.do",
-   "id": "sociology|고려대학교|신은경"
+   "id": "sociology|고려대학교|신은경",
+   "website": "https://www.eunkyongshin.com/"
   },
   {
    "school": "고려대학교",
@@ -26801,6 +26976,78 @@
    "research": "사회사, 사회사상",
    "source": "https://socio.korea.ac.kr/socio/professor/emeritus.do",
    "id": "sociology|고려대학교|정일준"
+  },
+  {
+   "id": "sociology|국립목포대학교|강민겸",
+   "school": "국립목포대학교",
+   "name": "강민겸",
+   "research": "도덕·윤리교과교육학",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|강일국",
+   "school": "국립목포대학교",
+   "name": "강일국",
+   "research": "교육학(교육사회전공)",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|김누리",
+   "school": "국립목포대학교",
+   "name": "김누리",
+   "research": "교육학(상담 및 교육심리전공)",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|김지선",
+   "school": "국립목포대학교",
+   "name": "김지선",
+   "research": "교육학(교육행정전공)",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|남정아",
+   "school": "국립목포대학교",
+   "name": "남정아",
+   "research": "헌법",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|박석일",
+   "school": "국립목포대학교",
+   "name": "박석일",
+   "research": "민법",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|안영하",
+   "school": "국립목포대학교",
+   "name": "안영하",
+   "research": "민법",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|하상복",
+   "school": "국립목포대학교",
+   "name": "하상복",
+   "research": "정치사상, 문화정치",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|국립목포대학교|허윤회",
+   "school": "국립목포대학교",
+   "name": "허윤회",
+   "research": "윤리·시민교육응용윤리",
+   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
+   "scope": "관련 후보"
   },
   {
    "school": "국립창원대학교",
@@ -26887,6 +27134,78 @@
    "id": "sociology|국민대학교|최항섭"
   },
   {
+   "id": "sociology|나주대학교|박소현",
+   "school": "나주대학교",
+   "name": "박소현",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 조교수",
+   "taught_unspecified_level": "인간행동과 사회환경, 여성과 사회, 성인학습 및 상담"
+  },
+  {
+   "id": "sociology|나주대학교|신창임",
+   "school": "나주대학교",
+   "name": "신창임",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 겸임교수",
+   "taught_unspecified_level": "가족복지론"
+  },
+  {
+   "id": "sociology|나주대학교|이동훈",
+   "school": "나주대학교",
+   "name": "이동훈",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 강의전담",
+   "taught_unspecified_level": "지역사회복지론, 사회복지실천론"
+  },
+  {
+   "id": "sociology|나주대학교|이영이",
+   "school": "나주대학교",
+   "name": "이영이",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 겸임교수",
+   "taught_unspecified_level": "자원봉사론, 사회복지현장실습"
+  },
+  {
+   "id": "sociology|나주대학교|임성욱",
+   "school": "나주대학교",
+   "name": "임성욱",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 겸임교수",
+   "taught_unspecified_level": "사회복지개론, 사회복지실천기술론, 장애인복지론"
+  },
+  {
+   "id": "sociology|나주대학교|조정진",
+   "school": "나주대학교",
+   "name": "조정진",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 학과장",
+   "taught_unspecified_level": "상담심리학, 가족상담 및 가족치료, 사회복지 정책론"
+  },
+  {
+   "id": "sociology|나주대학교|최경라",
+   "school": "나주대학교",
+   "name": "최경라",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 겸임교수",
+   "taught_unspecified_level": "정신건강론, 성인학습 및 상담"
+  },
+  {
+   "id": "sociology|나주대학교|최호진",
+   "school": "나주대학교",
+   "name": "최호진",
+   "research": "",
+   "source": "https://www.naju.ac.kr/sub.jsp?sID=0210",
+   "scope": "학부 명단, 부교수",
+   "taught_unspecified_level": "인간행동과 사회환경, 사회복지조사론, 가족복지론, 사회복지정책론"
+  },
+  {
    "school": "대구대학교",
    "name": "이승협",
    "research": "노동복지, 노사관계, 기업의 사회적 책임, 인적자원개발",
@@ -26901,6 +27220,30 @@
    "source": "https://sociology.daegu.ac.kr/professor/list",
    "taught_unspecified_level": "일상생활의사회학, 가족과공동체, 인간과사회, 사회탐사와디자인, 소수자사회학, 섹슈얼리티의사회학",
    "id": "sociology|대구대학교|이희영"
+  },
+  {
+   "id": "sociology|덕성여자대학교|김두환",
+   "school": "덕성여자대학교",
+   "name": "김두환",
+   "research": "",
+   "source": "https://kossda.methods.snu.ac.kr/course/course_view.jsp?cid=113746&id=168670&page=3",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "sociology|덕성여자대학교|김은정",
+   "school": "덕성여자대학교",
+   "name": "김은정",
+   "research": "가족사회학, 생애 발달, 질적 방법론",
+   "source": "https://store.kyobobook.co.kr/person/detail/1000099994",
+   "scope": "학부 명단"
+  },
+  {
+   "id": "sociology|덕성여자대학교|김종길",
+   "school": "덕성여자대학교",
+   "name": "김종길",
+   "research": "",
+   "source": "https://www.kyosu.net/news/articleView.html?idxno=149435",
+   "scope": "학부 명단"
   },
   {
    "school": "동국대학교",
@@ -26946,6 +27289,55 @@
    "name": "장세훈",
    "research": "도시사회학, 조직사회학",
    "source": "https://sociology.donga.ac.kr/sociology/CMS/ProfessorMgr/list.do?mCode=MN025"
+  },
+  {
+   "id": "sociology|백석대학교|이건수",
+   "school": "백석대학교",
+   "name": "이건수",
+   "research": "범죄심리",
+   "source": "https://www.bu.ac.kr/web/4457/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGd2ViJTJGMTE1NyUyRjM5NDA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+   "scope": "경찰학부 소속, 범죄심리학 과정 소개. 대학원 담당 미확인",
+   "period": "2023년 대학원 신설 안내"
+  },
+  {
+   "id": "sociology|부산가톨릭대학교|김은하",
+   "school": "부산가톨릭대학교",
+   "name": "김은하",
+   "research": "간호학",
+   "source": "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|부산가톨릭대학교|송승국",
+   "school": "부산가톨릭대학교",
+   "name": "송승국",
+   "research": "상담심리",
+   "source": "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|부산가톨릭대학교|신소연",
+   "school": "부산가톨릭대학교",
+   "name": "신소연",
+   "research": "간호학",
+   "source": "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|부산가톨릭대학교|이미경",
+   "school": "부산가톨릭대학교",
+   "name": "이미경",
+   "research": "사회복지실천",
+   "source": "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|부산가톨릭대학교|홍성민",
+   "school": "부산가톨릭대학교",
+   "name": "홍성민",
+   "research": "중독, 영성",
+   "source": "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do",
+   "scope": "관련 후보"
   },
   {
    "id": "sociology|부산대학교|김대욱",
@@ -27020,6 +27412,20 @@
    "listing": "https://scholar2.pusan.ac.kr/organizations/01a18fe5-ae62-7829-a587-7812032ee63e"
   },
   {
+   "id": "sociology|서강대학교|김경만",
+   "school": "서강대학교",
+   "name": "김경만",
+   "research": "이론사회학, 지식사회학",
+   "source": "https://scc.sogang.ac.kr/sociology/sociology02_1_1.html"
+  },
+  {
+   "id": "sociology|서강대학교|이재혁",
+   "school": "서강대학교",
+   "name": "이재혁",
+   "research": "수리사회학, 경제사회학, 이론사회학, 양적연구방법론",
+   "source": "https://scc.sogang.ac.kr/sociology/sociology02_1_5.html"
+  },
+  {
    "school": "서울대학교",
    "name": "강정한",
    "research": "지식정보사회학, 사회학방법론, 보건사회학, 조직사회학",
@@ -27037,7 +27443,8 @@
    "name": "권오재",
    "research": "가족사회학, 사회인구학, 계층론, 젠더불평등, 양적 방법론",
    "source": "https://sociology.snu.ac.kr/faculty/current/",
-   "id": "sociology|서울대학교|권오재"
+   "id": "sociology|서울대학교|권오재",
+   "website": "https://ohjaegowen.com/"
   },
   {
    "school": "서울대학교",
@@ -27128,7 +27535,8 @@
    "school": "서울시립대학교",
    "name": "Ahn, Junehui",
    "research": "문화인류학, 언어인류학, 아동, 교육",
-   "source": "https://www.uos.ac.kr/eng/web/contents/UOS_Academics_01_06_07"
+   "source": "https://www.uos.ac.kr/eng/web/contents/UOS_Academics_01_06_07",
+   "website": "https://sites.google.com/view/junehui-ahn"
   },
   {
    "id": "sociology|서울시립대학교|JANG, Won-ho",
@@ -27187,6 +27595,167 @@
    "source": "https://www.uos.ac.kr/eng/web/contents/UOS_Academics_01_06_07"
   },
   {
+   "id": "sociology|서울여자대학교|김아래미",
+   "school": "서울여자대학교",
+   "name": "김아래미",
+   "research": "사회복지행정",
+   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|서울여자대학교|박남춘",
+   "school": "서울여자대학교",
+   "name": "박남춘",
+   "research": "UX디자인",
+   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|서울여자대학교|배선영",
+   "school": "서울여자대학교",
+   "name": "배선영",
+   "research": "분석화학",
+   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|서울여자대학교|송미경",
+   "school": "서울여자대학교",
+   "name": "송미경",
+   "research": "임상 및 상담심리",
+   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|서울여자대학교|윤수진",
+   "school": "서울여자대학교",
+   "name": "윤수진",
+   "research": "교육학",
+   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|서울여자대학교|전병호",
+   "school": "서울여자대학교",
+   "name": "전병호",
+   "research": "전자비즈니스",
+   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|서울여자대학교|주신하",
+   "school": "서울여자대학교",
+   "name": "주신하",
+   "research": "조경계획, 경관계획",
+   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|선문대학교|남부현",
+   "school": "선문대학교",
+   "name": "남부현",
+   "research": "다문화교육",
+   "source": "https://graduate.sunmoon.ac.kr/graduate/cm/cntnts/cntntsView.do?cntntsId=240515&mi=45981",
+   "scope": "관련 연구 분야, 해당 과정 소속 미확인"
+  },
+  {
+   "id": "sociology|선학유피대학원대학교|위인규",
+   "school": "선학유피대학원대학교",
+   "name": "위인규",
+   "research": "평화학, NGO학",
+   "source": "https://sunhakup.ac.kr/bbs/content.php?co_id=01_about04",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|성공회대학교|강성현",
+   "school": "성공회대학교",
+   "name": "강성현",
+   "research": "역사사회학, 정치사회학, 냉전평화사",
+   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
+  },
+  {
+   "id": "sociology|성공회대학교|박경태",
+   "school": "성공회대학교",
+   "name": "박경태",
+   "research": "소수자 연구, 인종문제, 다문화주의",
+   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
+  },
+  {
+   "id": "sociology|성공회대학교|박상희",
+   "school": "성공회대학교",
+   "name": "박상희",
+   "research": "정치사회학, 인권사회학, 난민과 이주",
+   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
+  },
+  {
+   "id": "sociology|성공회대학교|정연보",
+   "school": "성공회대학교",
+   "name": "정연보",
+   "research": "젠더연구, 과학기술학",
+   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
+  },
+  {
+   "id": "sociology|성공회대학교|황준서",
+   "school": "성공회대학교",
+   "name": "황준서",
+   "research": "녹색범죄학, 평화학, 인권학",
+   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
+  },
+  {
+   "id": "sociology|성균관대학교|구정우",
+   "school": "성균관대학교",
+   "name": "구정우",
+   "research": "소셜빅데이터, 인권, 국제개발협력",
+   "source": "https://soc.skku.edu/soc/faculty.do",
+   "lab": [
+    "솜SCI 랩",
+    "https://soc.skku.edu/soc/faculty.do",
+    ""
+   ]
+  },
+  {
+   "id": "sociology|성균관대학교|김상욱",
+   "school": "성균관대학교",
+   "name": "김상욱",
+   "research": "사회통계학, 사회조사방법론",
+   "source": "https://soc.skku.edu/soc/faculty.do"
+  },
+  {
+   "id": "sociology|성균관대학교|김지범",
+   "school": "성균관대학교",
+   "name": "김지범",
+   "research": "노년사회학, 사회조사방법론",
+   "source": "https://soc.skku.edu/soc/faculty.do"
+  },
+  {
+   "id": "sociology|성균관대학교|이해나",
+   "school": "성균관대학교",
+   "name": "이해나",
+   "research": "사회인구학, 노년사회학, 도시사회학, 가족사회학",
+   "source": "https://soc.skku.edu/soc/faculty.do"
+  },
+  {
+   "id": "sociology|성균관대학교|정종현",
+   "school": "성균관대학교",
+   "name": "정종현",
+   "research": "정신건강 사회학, 종교사회학, 사회심리",
+   "source": "https://soc.skku.edu/soc/faculty.do"
+  },
+  {
+   "id": "sociology|성균관대학교|정태의",
+   "school": "성균관대학교",
+   "name": "정태의",
+   "research": "정치사회학, 지식사회학, 역사사회학",
+   "source": "https://soc.skku.edu/soc/faculty.do"
+  },
+  {
+   "id": "sociology|성균관대학교|한상원",
+   "school": "성균관대학교",
+   "name": "한상원",
+   "research": "사회연결망, 문화와 인지, 전산사회과학",
+   "source": "https://soc.skku.edu/soc/faculty.do"
+  },
+  {
    "id": "sociology|숭실대학교|박창호",
    "school": "숭실대학교",
    "name": "박창호",
@@ -27235,6 +27804,118 @@
    "period": "2022–2023 대학원 요람 기준. 현재 재직 미확인"
   },
   {
+   "id": "sociology|신경주대학교|강정수",
+   "school": "신경주대학교",
+   "name": "강정수",
+   "research": "",
+   "source": "https://sgu.ac.kr/departments/funeral-culture",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신경주대학교|김미혜",
+   "school": "신경주대학교",
+   "name": "김미혜",
+   "research": "",
+   "source": "https://sgu.ac.kr/departments/funeral-culture",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신경주대학교|박영숙",
+   "school": "신경주대학교",
+   "name": "박영숙",
+   "research": "",
+   "source": "https://sgu.ac.kr/departments/funeral-culture",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신경주대학교|이민형",
+   "school": "신경주대학교",
+   "name": "이민형",
+   "research": "",
+   "source": "https://sgu.ac.kr/departments/funeral-culture",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신경주대학교|이재원",
+   "school": "신경주대학교",
+   "name": "이재원",
+   "research": "",
+   "source": "https://sgu.ac.kr/departments/funeral-culture",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신경주대학교|임영숙",
+   "school": "신경주대학교",
+   "name": "임영숙",
+   "research": "",
+   "source": "https://sgu.ac.kr/departments/funeral-culture",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신경주대학교|정호열",
+   "school": "신경주대학교",
+   "name": "정호열",
+   "research": "",
+   "source": "https://sgu.ac.kr/departments/funeral-culture",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신라대학교|권순현",
+   "school": "신라대학교",
+   "name": "권순현",
+   "research": "법학",
+   "source": "https://grad.silla.ac.kr/grad/index.php?pCode=1626315368",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신라대학교|김순석",
+   "school": "신라대학교",
+   "name": "김순석",
+   "research": "경찰학",
+   "source": "https://grad.silla.ac.kr/grad/index.php?pCode=1626315368",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신라대학교|김양현",
+   "school": "신라대학교",
+   "name": "김양현",
+   "research": "경찰학",
+   "source": "https://grad.silla.ac.kr/grad/index.php?pCode=1626315368",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신라대학교|백은주",
+   "school": "신라대학교",
+   "name": "백은주",
+   "research": "교육심리",
+   "source": "https://grad.silla.ac.kr/grad/index.php?pCode=1626315368",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신라대학교|윤채영",
+   "school": "신라대학교",
+   "name": "윤채영",
+   "research": "교육학",
+   "source": "https://grad.silla.ac.kr/grad/index.php?pCode=1626315368",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신라대학교|조민상",
+   "school": "신라대학교",
+   "name": "조민상",
+   "research": "경찰학",
+   "source": "https://grad.silla.ac.kr/grad/index.php?pCode=1626315368",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|신라대학교|지모선",
+   "school": "신라대학교",
+   "name": "지모선",
+   "research": "교육학",
+   "source": "https://grad.silla.ac.kr/grad/index.php?pCode=1626315368",
+   "scope": "관련 후보"
+  },
+  {
    "school": "아주대학교",
    "name": "김한상",
    "research": "영상사회학, 아카이브, 인종화, 모빌리티, 질적연구방법론",
@@ -27270,6 +27951,54 @@
    "id": "sociology|아주대학교|황현석"
   },
   {
+   "id": "sociology|연세대학교|김영미",
+   "school": "연세대학교",
+   "name": "김영미",
+   "research": "",
+   "source": "https://civil.yonsei.ac.kr/faculty/depMember.do?mode=view&userId=r8VRQTOQJj%2F06%2Bk9Aqc5Ug%3D%3D"
+  },
+  {
+   "id": "sociology|연세대학교|박찬웅",
+   "school": "연세대학교",
+   "name": "박찬웅",
+   "research": "경제사회학, 사회정책, 연결망 분석",
+   "source": "https://lawschool.yonsei.ac.kr/socom/about/member.do"
+  },
+  {
+   "id": "sociology|연세대학교|염유식",
+   "school": "연세대학교",
+   "name": "염유식",
+   "research": "사회연결망, 청소년 정신건강, 노년기 사회관계와 건강",
+   "source": "https://snnlab.yonsei.ac.kr/join-us",
+   "lab": [
+    "Yonsei SNN Lab",
+    "https://snnlab.yonsei.ac.kr/join-us",
+    "https://snnlab.yonsei.ac.kr/join-us"
+   ]
+  },
+  {
+   "id": "sociology|연세대학교|원재연",
+   "school": "연세대학교",
+   "name": "원재연",
+   "research": "중국 사회주의와 탈사회주의 주체 형성",
+   "source": "https://www.yes24.com/product/goods/45469242",
+   "listing": "https://gsis.yonsei.ac.kr/socsci/about/team2.do"
+  },
+  {
+   "id": "sociology|연세대학교|최성수",
+   "school": "연세대학교",
+   "name": "최성수",
+   "research": "사회학",
+   "source": "https://sites.google.com/view/seongsoo-choi/home/cv"
+  },
+  {
+   "id": "sociology|연세대학교|한준",
+   "school": "연세대학교",
+   "name": "한준",
+   "research": "",
+   "source": "https://cms.yonsei.ac.kr/faculty/depMember.do?mode=view&userId=YoozdKRepW4SL9cEd%2F4aQQ%3D%3D"
+  },
+  {
    "school": "영남대학교",
    "name": "정용교",
    "research": "다문화사회, 시민교육",
@@ -27289,6 +28018,42 @@
    "research": "사회문제론, 사회심리학",
    "source": "https://socio.yu.ac.kr/socio/intro/faculty-full-time.do",
    "id": "sociology|영남대학교|허창덕"
+  },
+  {
+   "id": "sociology|영남신학대학교|최윤영",
+   "school": "영남신학대학교",
+   "name": "최윤영",
+   "research": "국제언어다문화학과와 지역교회 연합",
+   "source": "https://www.kidok.com/news/articleView.html?idxno=509582",
+   "scope": "학부 명단",
+   "listing": "https://www.youtube.com/watch?v=rwEn_v3soms"
+  },
+  {
+   "id": "sociology|원광대학교|김흥주",
+   "school": "원광대학교",
+   "name": "김흥주",
+   "research": "",
+   "source": "https://ga.wku.ac.kr/?page_id=1142",
+   "scope": "관련 후보",
+   "period": "과거 학과 소개 기준. 현재 재직 미확인"
+  },
+  {
+   "id": "sociology|원광대학교|성제환",
+   "school": "원광대학교",
+   "name": "성제환",
+   "research": "",
+   "source": "https://ga.wku.ac.kr/?page_id=1142",
+   "scope": "관련 후보",
+   "period": "과거 학과 소개 기준. 현재 재직 미확인"
+  },
+  {
+   "id": "sociology|원광대학교|원도연",
+   "school": "원광대학교",
+   "name": "원도연",
+   "research": "",
+   "source": "https://ga.wku.ac.kr/?page_id=1142",
+   "scope": "관련 후보",
+   "period": "과거 학과 소개 기준. 현재 재직 미확인"
   },
   {
    "id": "sociology|이화여자대학교|권혜원",
@@ -27332,6 +28097,14 @@
    "name": "최샛별",
    "research": "문화사회학, 예술사회학, 대중문화, 문화예술정책",
    "source": "https://www.ewha.ac.kr/ewha/professor/info.do?mode=view&pId=LNtskGkanMyF9JAm4t3bhg%3D%3D"
+  },
+  {
+   "id": "sociology|인하대학교|채보근",
+   "school": "인하대학교",
+   "name": "채보근",
+   "research": "",
+   "source": "https://www.ekw.co.kr/news/articleView.html?idxno=20494",
+   "scope": "겸임교수"
   },
   {
    "school": "전남대학교",
@@ -27430,6 +28203,56 @@
    "research": "소수자연구, 젠더와 가족사회학, 페미니즘 연구, 문화사회학, 질적연구방법론",
    "source": "https://top.jbnu.ac.kr/soc/35815/subview.do",
    "id": "sociology|전북대학교|추주희"
+  },
+  {
+   "id": "sociology|제주대학교|고성만",
+   "school": "제주대학교",
+   "name": "고성만",
+   "research": "역사사회학, 지역사회학, 문화인류학, 동아시아연구, 생활사연구, 질적연구방법론",
+   "source": "https://cms.jejunu.ac.kr/sociology/professor/professorinfo.htm"
+  },
+  {
+   "id": "sociology|제주대학교|김도균",
+   "school": "제주대학교",
+   "name": "김도균",
+   "research": "복지국가론, 계급·계층, 경제사회학, 사회변동",
+   "source": "https://cms.jejunu.ac.kr/sociology/professor/professorinfo.htm"
+  },
+  {
+   "id": "sociology|제주대학교|백영경",
+   "school": "제주대학교",
+   "name": "백영경",
+   "research": "의료사회학 문화인류학",
+   "source": "https://cms.jejunu.ac.kr/sociology/professor/professorinfo.htm"
+  },
+  {
+   "id": "sociology|제주대학교|서영표",
+   "school": "제주대학교",
+   "name": "서영표",
+   "research": "환경사회학, 사회학이론, 정치사회학, 도시사회학",
+   "source": "https://cms.jejunu.ac.kr/sociology/professor/professorinfo.htm"
+  },
+  {
+   "id": "sociology|제주대학교|전원근",
+   "school": "제주대학교",
+   "name": "전원근",
+   "research": "동아시아 사회문화, 비판적 경계 및 안보연구, 다종적 모빌리티, 퀴어 생태학",
+   "source": "https://cms.jejunu.ac.kr/sociology/professor/professorinfo.htm"
+  },
+  {
+   "id": "sociology|제주대학교|최현",
+   "school": "제주대학교",
+   "name": "최현",
+   "research": "문화사회학, 정치사회학",
+   "source": "https://sociology.jejunu.ac.kr/sociology/professor/professorinfo.htm"
+  },
+  {
+   "id": "sociology|중부대학교|황문규",
+   "school": "중부대학교",
+   "name": "황문규",
+   "research": "과학수사",
+   "source": "https://m.joongdo.co.kr/view.php?key=20241203010000888",
+   "scope": "관련 후보"
   },
   {
    "school": "중앙대학교",
@@ -27578,11 +28401,184 @@
    "id": "sociology|충북대학교|홍덕화"
   },
   {
+   "id": "sociology|포항공과대학교|감종훈",
+   "school": "포항공과대학교",
+   "name": "감종훈",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|강명훈",
+   "school": "포항공과대학교",
+   "name": "강명훈",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|고영명",
+   "school": "포항공과대학교",
+   "name": "고영명",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|김형태",
+   "school": "포항공과대학교",
+   "name": "김형태",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|배영",
+   "school": "포항공과대학교",
+   "name": "배영",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|서지현",
+   "school": "포항공과대학교",
+   "name": "서지현",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|송민석",
+   "school": "포항공과대학교",
+   "name": "송민석",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|신훈철",
+   "school": "포항공과대학교",
+   "name": "신훈철",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|육장수",
+   "school": "포항공과대학교",
+   "name": "육장수",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|이근배",
+   "school": "포항공과대학교",
+   "name": "이근배",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|정광민",
+   "school": "포항공과대학교",
+   "name": "정광민",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|정우성",
+   "school": "포항공과대학교",
+   "name": "정우성",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|정진호",
+   "school": "포항공과대학교",
+   "name": "정진호",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|포항공과대학교|채민우",
+   "school": "포항공과대학교",
+   "name": "채민우",
+   "research": "",
+   "source": "https://psds.postech.ac.kr/professor",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|한국학대학원|김철식",
+   "school": "한국학대학원",
+   "name": "김철식",
+   "research": "",
+   "source": "https://grad.aks.ac.kr/cms/usr/wap/selectAplctnDataList.do?aplctnLangSearch=kor&courseSearch=B303&lang=kor&menuNo=3010133000&siteAplctnId=majorInfoUks"
+  },
+  {
    "id": "sociology|한국학대학원|서호철",
    "school": "한국학대학원",
    "name": "서호철",
    "research": "역사사회학, 정치사회학",
    "source": "https://grad.aks.ac.kr/cms/usr/wap/selectAplctnData.do?lang=kor&menuNo=1010140000&seq=88&siteAplctnId=professorUks"
+  },
+  {
+   "id": "sociology|한국학대학원|최수연",
+   "school": "한국학대학원",
+   "name": "최수연",
+   "research": "",
+   "source": "https://grad.aks.ac.kr/cms/usr/wap/selectAplctnDataList.do?aplctnLangSearch=kor&courseSearch=B303&lang=kor&menuNo=3010133000&siteAplctnId=majorInfoUks"
+  },
+  {
+   "id": "sociology|한국학대학원|한도현",
+   "school": "한국학대학원",
+   "name": "한도현",
+   "research": "",
+   "source": "https://grad.aks.ac.kr/cms/usr/wap/selectAplctnDataList.do?aplctnLangSearch=kor&courseSearch=B303&lang=kor&menuNo=3010133000&siteAplctnId=majorInfoUks"
+  },
+  {
+   "id": "sociology|한남대학교|김선일",
+   "school": "한남대학교",
+   "name": "김선일",
+   "research": "국제법, 공법",
+   "source": "https://gra.hannam.ac.kr/major-24/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|한남대학교|박미랑",
+   "school": "한남대학교",
+   "name": "박미랑",
+   "research": "범죄학",
+   "source": "https://gra.hannam.ac.kr/major-24/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|한남대학교|심희섭",
+   "school": "한남대학교",
+   "name": "심희섭",
+   "research": "형사사법학",
+   "source": "https://gra.hannam.ac.kr/major-24/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|한남대학교|이도선",
+   "school": "한남대학교",
+   "name": "이도선",
+   "research": "경찰학",
+   "source": "https://gra.hannam.ac.kr/major-24/",
+   "scope": "관련 후보"
+  },
+  {
+   "id": "sociology|한남대학교|이진권",
+   "school": "한남대학교",
+   "name": "이진권",
+   "research": "형사법",
+   "source": "https://gra.hannam.ac.kr/major-24/",
+   "scope": "관련 후보"
   },
   {
    "school": "한림대학교",
@@ -27627,6 +28623,14 @@
    "id": "sociology|한림대학교|엄한진"
   },
   {
+   "id": "sociology|한신대학교|김종엽",
+   "school": "한신대학교",
+   "name": "김종엽",
+   "research": "",
+   "source": "https://ridibooks.com/author/36839",
+   "scope": "학부 명단"
+  },
+  {
    "school": "한양대학교",
    "name": "김병수",
    "research": "사회불평등, 일과직업의사회학, 가족사회학, 조직이론",
@@ -27657,8 +28661,8 @@
   {
    "school": "한양대학교",
    "name": "성필두",
-   "research": "",
-   "source": "https://socio.hanyang.ac.kr/-20",
+   "research": "사회자본",
+   "source": "https://site.hanyang.ac.kr/web/socio/-20",
    "id": "sociology|한양대학교|성필두"
   },
   {
@@ -27681,339 +28685,6 @@
    "research": "사회적 배제, 사회적 소수자, 장애학",
    "source": "https://socio.hanyang.ac.kr/-20",
    "id": "sociology|한양대학교|이유신"
-  },
-  {
-   "id": "sociology|서강대학교|이재혁",
-   "school": "서강대학교",
-   "name": "이재혁",
-   "research": "수리사회학, 경제사회학, 이론사회학, 양적연구방법론",
-   "source": "https://scc.sogang.ac.kr/sociology/sociology02_1_5.html"
-  },
-  {
-   "id": "sociology|성균관대학교|구정우",
-   "school": "성균관대학교",
-   "name": "구정우",
-   "research": "소셜빅데이터, 인권, 국제개발협력",
-   "source": "https://soc.skku.edu/soc/faculty.do",
-   "lab": [
-    "솜SCI 랩",
-    "https://soc.skku.edu/soc/faculty.do",
-    ""
-   ]
-  },
-  {
-   "id": "sociology|성균관대학교|김상욱",
-   "school": "성균관대학교",
-   "name": "김상욱",
-   "research": "사회통계학, 사회조사방법론",
-   "source": "https://soc.skku.edu/soc/faculty.do"
-  },
-  {
-   "id": "sociology|성균관대학교|김지범",
-   "school": "성균관대학교",
-   "name": "김지범",
-   "research": "노년사회학, 사회조사방법론",
-   "source": "https://soc.skku.edu/soc/faculty.do"
-  },
-  {
-   "id": "sociology|성균관대학교|이해나",
-   "school": "성균관대학교",
-   "name": "이해나",
-   "research": "사회인구학, 노년사회학, 도시사회학, 가족사회학",
-   "source": "https://soc.skku.edu/soc/faculty.do"
-  },
-  {
-   "id": "sociology|성균관대학교|정종현",
-   "school": "성균관대학교",
-   "name": "정종현",
-   "research": "정신건강 사회학, 종교사회학, 사회심리",
-   "source": "https://soc.skku.edu/soc/faculty.do"
-  },
-  {
-   "id": "sociology|성균관대학교|정태의",
-   "school": "성균관대학교",
-   "name": "정태의",
-   "research": "정치사회학, 지식사회학, 역사사회학",
-   "source": "https://soc.skku.edu/soc/faculty.do"
-  },
-  {
-   "id": "sociology|성균관대학교|한상원",
-   "school": "성균관대학교",
-   "name": "한상원",
-   "research": "사회연결망, 문화와 인지, 전산사회과학",
-   "source": "https://soc.skku.edu/soc/faculty.do"
-  },
-  {
-   "id": "sociology|제주대학교|최현",
-   "school": "제주대학교",
-   "name": "최현",
-   "research": "문화사회학, 정치사회학",
-   "source": "https://sociology.jejunu.ac.kr/sociology/professor/professorinfo.htm"
-  },
-  {
-   "id": "sociology|고려대학교(세종)|김윤태",
-   "school": "고려대학교(세종)",
-   "name": "김윤태",
-   "research": "정치사회학, 사회학이론, 사회발전론, 문화사회학",
-   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
-   "scope": "학부 명단"
-  },
-  {
-   "id": "sociology|고려대학교(세종)|황명진",
-   "school": "고려대학교(세종)",
-   "name": "황명진",
-   "research": "사회사업, 사회통계",
-   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
-   "scope": "학부 명단"
-  },
-  {
-   "id": "sociology|고려대학교(세종)|김근태",
-   "school": "고려대학교(세종)",
-   "name": "김근태",
-   "research": "사회인구학, 가족사회학, 사회통계",
-   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
-   "scope": "학부 명단"
-  },
-  {
-   "id": "sociology|고려대학교(세종)|이재인",
-   "school": "고려대학교(세종)",
-   "name": "이재인",
-   "research": "건강불평등, 정신건강, 사회태도, 사회통계",
-   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
-   "scope": "학부 명단"
-  },
-  {
-   "id": "sociology|고려대학교(세종)|김승완",
-   "school": "고려대학교(세종)",
-   "name": "김승완",
-   "research": "비교사회학, 사회인구학, 생애주기, 시간사용, 혼합방법론",
-   "source": "https://sejongfaculty.korea.ac.kr/faculty/8686/subview.do",
-   "scope": "학부 명단"
-  },
-  {
-   "id": "sociology|성공회대학교|박경태",
-   "school": "성공회대학교",
-   "name": "박경태",
-   "research": "소수자 연구, 인종문제, 다문화주의",
-   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
-  },
-  {
-   "id": "sociology|성공회대학교|정연보",
-   "school": "성공회대학교",
-   "name": "정연보",
-   "research": "젠더연구, 과학기술학",
-   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
-  },
-  {
-   "id": "sociology|성공회대학교|박상희",
-   "school": "성공회대학교",
-   "name": "박상희",
-   "research": "정치사회학, 인권사회학, 난민과 이주",
-   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
-  },
-  {
-   "id": "sociology|성공회대학교|강성현",
-   "school": "성공회대학교",
-   "name": "강성현",
-   "research": "역사사회학, 정치사회학, 냉전평화사",
-   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
-  },
-  {
-   "id": "sociology|성공회대학교|황준서",
-   "school": "성공회대학교",
-   "name": "황준서",
-   "research": "녹색범죄학, 평화학, 인권학",
-   "source": "https://eng.skhu.ac.kr/doss2024/4834/subview.do"
-  },
-  {
-   "id": "sociology|서울여자대학교|김아래미",
-   "school": "서울여자대학교",
-   "name": "김아래미",
-   "research": "사회복지행정",
-   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|서울여자대학교|박남춘",
-   "school": "서울여자대학교",
-   "name": "박남춘",
-   "research": "UX디자인",
-   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|서울여자대학교|배선영",
-   "school": "서울여자대학교",
-   "name": "배선영",
-   "research": "분석화학",
-   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|서울여자대학교|송미경",
-   "school": "서울여자대학교",
-   "name": "송미경",
-   "research": "임상 및 상담심리",
-   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|서울여자대학교|윤수진",
-   "school": "서울여자대학교",
-   "name": "윤수진",
-   "research": "교육학",
-   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|서울여자대학교|전병호",
-   "school": "서울여자대학교",
-   "name": "전병호",
-   "research": "전자비즈니스",
-   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|서울여자대학교|주신하",
-   "school": "서울여자대학교",
-   "name": "주신하",
-   "research": "조경계획, 경관계획",
-   "source": "https://m.swu.ac.kr/grd/3069/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|하상복",
-   "school": "국립목포대학교",
-   "name": "하상복",
-   "research": "정치사상, 문화정치",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|안영하",
-   "school": "국립목포대학교",
-   "name": "안영하",
-   "research": "민법",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|박석일",
-   "school": "국립목포대학교",
-   "name": "박석일",
-   "research": "민법",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|남정아",
-   "school": "국립목포대학교",
-   "name": "남정아",
-   "research": "헌법",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|허윤회",
-   "school": "국립목포대학교",
-   "name": "허윤회",
-   "research": "윤리·시민교육응용윤리",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|강민겸",
-   "school": "국립목포대학교",
-   "name": "강민겸",
-   "research": "도덕·윤리교과교육학",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|강일국",
-   "school": "국립목포대학교",
-   "name": "강일국",
-   "research": "교육학(교육사회전공)",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|김누리",
-   "school": "국립목포대학교",
-   "name": "김누리",
-   "research": "교육학(상담 및 교육심리전공)",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|국립목포대학교|김지선",
-   "school": "국립목포대학교",
-   "name": "김지선",
-   "research": "교육학(교육행정전공)",
-   "source": "https://trade.mokpo.ac.kr/admgraduate/21747/subview.do",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|한남대학교|이진권",
-   "school": "한남대학교",
-   "name": "이진권",
-   "research": "형사법",
-   "source": "https://gra.hannam.ac.kr/major-24/",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|한남대학교|박미랑",
-   "school": "한남대학교",
-   "name": "박미랑",
-   "research": "범죄학",
-   "source": "https://gra.hannam.ac.kr/major-24/",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|한남대학교|심희섭",
-   "school": "한남대학교",
-   "name": "심희섭",
-   "research": "형사사법학",
-   "source": "https://gra.hannam.ac.kr/major-24/",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|한남대학교|이도선",
-   "school": "한남대학교",
-   "name": "이도선",
-   "research": "경찰학",
-   "source": "https://gra.hannam.ac.kr/major-24/",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|한남대학교|김선일",
-   "school": "한남대학교",
-   "name": "김선일",
-   "research": "국제법, 공법",
-   "source": "https://gra.hannam.ac.kr/major-24/",
-   "scope": "관련 후보"
-  },
-  {
-   "id": "sociology|경북대학교|육주원",
-   "school": "경북대학교",
-   "name": "육주원",
-   "research": "문화정책, 이주와 시민권, 인종과 젠더, 예술사회학",
-   "source": "https://research.knu.ac.kr/en/persons/joowon-yuk/"
-  },
-  {
-   "id": "sociology|연세대학교|원재연",
-   "school": "연세대학교",
-   "name": "원재연",
-   "research": "중국 사회주의와 탈사회주의 주체 형성",
-   "source": "https://www.yes24.com/product/goods/45469242",
-   "listing": "https://gsis.yonsei.ac.kr/socsci/about/team2.do"
-  },
-  {
-   "id": "sociology|계명대학교|최종렬",
-   "school": "계명대학교",
-   "name": "최종렬",
-   "research": "문화사회학, 사회문화이론, 질적방법론",
-   "source": "https://lis.kmu.ac.kr/sociology/3941/subview.do"
   }
  ],
  "experience": {
@@ -28051,7 +28722,11 @@
    "doctorate": [
     "Ph.D. in Sociology, Harvard University, 2011",
     "https://socio.korea.ac.kr/socio/professor/emeritus.do?mode=view&articleNo=27983&article.offset=0&articleLimit=20"
-   ]
+   ],
+   "committee_chairs": [
+    "Frank Dobbin"
+   ],
+   "committee_source": "https://sociology.fas.harvard.edu/people/soohan-kim"
   },
   "sociology|고려대학교|심재만": {
    "doctorate": [
@@ -28063,7 +28738,11 @@
    "doctorate": [
     "Ph.D. Sociology 2015 Columbia University",
     "https://socio.korea.ac.kr/socio/professor/emeritus.do?mode=view&articleNo=133735&article.offset=0&articleLimit=20"
-   ]
+   ],
+   "advisors": [
+    "Peter Bearman"
+   ],
+   "advisor_source": "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=1"
   },
   "sociology|고려대학교|송효종": {
    "doctorate": [
@@ -28207,7 +28886,8 @@
    "committee_chairs": [
     "Mary C. Brinton",
     "Alexandra Killewald"
-   ]
+   ],
+   "committee_source": "https://sociology.fas.harvard.edu/people/ohjae-gowen-0"
   },
   "sociology|서울대학교|권현지": {
    "doctorate": [
@@ -28268,7 +28948,11 @@
    "doctorate": [
     "미국 하버드대 사회학 (박사)",
     "https://sociology.snu.ac.kr/snu__professor/im-dong-kyun/"
-   ]
+   ],
+   "advisors": [
+    "Martin K. Whyte"
+   ],
+   "advisor_source": "https://dash.harvard.edu/server/api/core/bitstreams/568ea12f-9b42-4895-a663-ff1c3f4421fb/content#page=2"
   },
   "sociology|서울대학교|장덕진": {
    "doctorate": [
@@ -28628,6 +29312,146 @@
     "University of Warwick 박사",
     "https://research.knu.ac.kr/en/persons/joowon-yuk/"
    ]
+  },
+  "sociology|연세대학교|최성수": {
+   "doctorate": [
+    "Yale University 사회학 박사",
+    "https://sites.google.com/view/seongsoo-choi/home/cv"
+   ]
+  },
+  "sociology|경북대학교|조주은": {
+   "doctorate": [
+    "서울대학교 박사",
+    "https://research.knu.ac.kr/en/persons/jooeun-cho/"
+   ]
+  },
+  "sociology|경북대학교|이정연": {
+   "doctorate": [
+    "서울대학교 사회학 박사",
+    "https://research.knu.ac.kr/en/persons/jungyeon-yi/"
+   ]
+  },
+  "sociology|경북대학교|신형진": {
+   "doctorate": [
+    "SUNY Albany 사회학 박사",
+    "https://research.knu.ac.kr/en/persons/hyoung-jin-shin/"
+   ]
+  },
+  "sociology|연세대학교|박찬웅": {
+   "doctorate": [
+    "University of Chicago 사회학 박사",
+    "https://lawschool.yonsei.ac.kr/socom/about/member.do"
+   ]
+  },
+  "sociology|덕성여자대학교|김종길": {
+   "doctorate": [
+    "괴팅엔대학교 사회학 박사",
+    "https://www.kyosu.net/news/articleView.html?idxno=149435"
+   ]
+  },
+  "sociology|덕성여자대학교|김두환": {
+   "doctorate": [
+    "University of Chicago 사회학 박사",
+    "https://kossda.methods.snu.ac.kr/course/course_view.jsp?cid=113746&id=168670&page=3"
+   ]
+  },
+  "sociology|한신대학교|김종엽": {
+   "doctorate": [
+    "서울대학교 사회학 박사",
+    "https://ridibooks.com/author/36839"
+   ]
+  },
+  "sociology|부산가톨릭대학교|김은하": {
+   "doctorate": [
+    "간호학 박사",
+    "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do"
+   ]
+  },
+  "sociology|부산가톨릭대학교|홍성민": {
+   "doctorate": [
+    "종교영성학 박사",
+    "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do"
+   ]
+  },
+  "sociology|부산가톨릭대학교|이미경": {
+   "doctorate": [
+    "사회복지학 박사",
+    "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do"
+   ]
+  },
+  "sociology|부산가톨릭대학교|신소연": {
+   "doctorate": [
+    "간호학 박사",
+    "https://cupbs.cup.ac.kr/organ/graduate/front/conts/102049000000000.do"
+   ]
+  },
+  "sociology|선문대학교|남부현": {
+   "doctorate": [
+    "Argosy University 교육학 박사",
+    "https://graduate.sunmoon.ac.kr/graduate/cm/cntnts/cntntsView.do?cntntsId=240515&mi=45981"
+   ]
+  },
+  "sociology|원광대학교|성제환": {
+   "doctorate": [
+    "경제학 박사",
+    "https://ga.wku.ac.kr/?page_id=1142"
+   ]
+  },
+  "sociology|원광대학교|김흥주": {
+   "doctorate": [
+    "사회학 박사",
+    "https://ga.wku.ac.kr/?page_id=1142"
+   ]
+  },
+  "sociology|원광대학교|원도연": {
+   "doctorate": [
+    "사회학 박사",
+    "https://ga.wku.ac.kr/?page_id=1142"
+   ]
+  },
+  "sociology|경남대학교|김동완": {
+   "doctorate": [
+    "서울대학교 환경대학원 도시계획학 박사",
+    "https://www.kyungnam.ac.kr/sociology/4517/subview.do"
+   ]
+  },
+  "sociology|경남대학교|지주형": {
+   "doctorate": [
+    "Lancaster University 사회학 박사",
+    "https://www.kyungnam.ac.kr/sociology/4517/subview.do"
+   ]
+  },
+  "sociology|경남대학교|조정우": {
+   "doctorate": [
+    "서울대학교 사회학 박사",
+    "https://www.kyungnam.ac.kr/sociology/4517/subview.do"
+   ]
+  },
+  "sociology|서울시립대학교|Ahn, Junehui": {
+   "doctorate": [
+    "University of Michigan 인류학 박사",
+    "https://sites.google.com/view/junehui-ahn"
+   ]
+  },
+  "sociology|성균관대학교|한상원": {
+   "doctorate": [
+    "Columbia University 사회학 박사",
+    "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1"
+   ],
+   "advisors": [
+    "Peter Bearman"
+   ],
+   "advisor_source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+   "committee_chairs": [
+    "Adam Reich"
+   ],
+   "committee_source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1"
+  },
+  "sociology|경남대학교|양승훈": {
+   "doctorate": [
+    "한국과학기술원 과학기술정책 전공 공학 박사",
+    "https://www.kyungnam.ac.kr/sociology/4517/subview.do"
+   ]
   }
  },
  "papers": [
@@ -28639,14 +29463,36 @@
     "sociology|서울대학교|김석호",
     "sociology|서울대학교|김홍중"
    ]
+  },
+  {
+   "title_or_doi": "A Typology of Organizational Behavior: At the Crossroad of Risk and Uncertainty",
+   "year": 2010,
+   "source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+   "authors": [
+    "sociology|성균관대학교|한상원",
+    "sociology|서울대학교|강정한"
+   ]
+  },
+  {
+   "title_or_doi": "A Prospective Sociocentric Study of 2 Entire Traditional Korean Villages: The Korean Social Life, Health, and Aging Project (KSHAP)",
+   "year": 2024,
+   "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+   "authors": [
+    "sociology|서울대학교|이도훈",
+    "sociology|연세대학교|염유식"
+   ]
   }
  ],
  "cv": {
   "sociology|중앙대학교|백승욱": "https://sociology.cau.ac.kr/FileData/202411/241108203527_2.pdf",
   "sociology|중앙대학교|서찬석": "https://sociology.cau.ac.kr/FileData/202505/250531205046_2.pdf",
-  "sociology|서울대학교|강정한": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+  "sociology|서울대학교|강정한": "https://drive.google.com/file/d/1GCPOWdmwculU7l2cHuap1f7smLdS_-nE/view?usp=drive_link",
   "sociology|서울대학교|권오재": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_Gowen_Aug2026.pdf",
-  "sociology|서울대학교|이도훈": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2025/03/Dohoon-Lee-CV-March-2025.pdf"
+  "sociology|서울대학교|이도훈": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2025/03/Dohoon-Lee-CV-March-2025.pdf",
+  "sociology|연세대학교|최성수": "https://sites.google.com/view/seongsoo-choi/home/cv",
+  "sociology|서울대학교|임동균": "https://webblob.s3.ap-northeast-2.amazonaws.com/snu/2020/01/22/jFBM6VC_CV-IM%20DongKyun%202019.docx.pdf",
+  "sociology|성균관대학교|한상원": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+  "sociology|고려대학교|신은경": "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=1"
  },
  "network": {
   "sociology|고려대학교|김수한": [
@@ -29639,6 +30485,477 @@
       []
      ]
     ]
+   },
+   {
+    "year": 2023,
+    "title": "The effect of the COVID-19 pandemic on gendered research productivity and its correlates",
+    "doi": "https://doi.org/10.1016/j.joi.2023.101380",
+    "source": "https://openalex.org/W4226289752",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Eunrang Kwon",
+      [
+       "Yonsei University"
+      ]
+     ],
+     [
+      "Jinhyuk Yun",
+      [
+       "Soongsil University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2016,
+    "title": "Marital status and mortality: Does family structure in childhood matter?",
+    "doi": "https://doi.org/10.1016/j.socscimed.2016.05.010",
+    "source": "https://openalex.org/W2368084999",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Jibum Kim",
+      [
+       "Sungkyunkwan University"
+      ]
+     ],
+     [
+      "Min‐Ah Lee",
+      [
+       "Chung-Ang University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "Does having children matter? Associations between transitions in work-family role combinations and depressive symptoms among married women in Korea",
+    "doi": "https://doi.org/10.1016/j.ssmph.2023.101405",
+    "source": "https://openalex.org/W4366161983",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Min‐Ah Lee",
+      [
+       "Chung-Ang University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2015,
+    "title": "Group cues and public opposition to immigration: evidence from a survey experiment in South Korea",
+    "doi": "https://doi.org/10.1080/1369183x.2015.1080608",
+    "source": "https://openalex.org/W1962253448",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Shang E. Ha",
+      [
+       "Sogang University"
+      ]
+     ],
+     [
+      "Soo Jin Cho",
+      [
+       "University of Chicago"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2017,
+    "title": "Homophily in an Anonymous Online Community: Sociodemographic Versus Personality Traits",
+    "doi": "https://doi.org/10.1089/cyber.2016.0227",
+    "source": "https://openalex.org/W2612473109",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Da Young Chung",
+      [
+       "Yonsei University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Verification of policy information and citizen attitudes toward government under COVID ‐19 pandemic: Evidence from survey experiment in South Korea",
+    "doi": "https://doi.org/10.1111/spol.13027",
+    "source": "https://openalex.org/W4393255212",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Junmo Song",
+      [
+       "Yonsei University"
+      ]
+     ],
+     [
+      "Yoon Jik Cho",
+      [
+       "Yonsei University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2021,
+    "title": "An Experimental Study to Understand User Experience and Perception Bias Occurred by Fact-checking Messages",
+    "doi": "https://doi.org/10.1145/3442381.3450121",
+    "source": "https://openalex.org/W3154798929",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Sungkyu Park",
+      [
+       "Institute for Basic Science"
+      ]
+     ],
+     [
+      "Jamie Yejean Park",
+      [
+       "Samsung Electronics Co., Ltd. (South Korea)"
+      ]
+     ],
+     [
+      "Hyojin Chin",
+      [
+       "Institute for Basic Science"
+      ]
+     ],
+     [
+      "Meeyoung Cha",
+      [
+       "Korea Advanced Institute of Science and Technology",
+       "Institute for Basic Science"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2019,
+    "title": "Converting a digital minority into a digital beneficiary: Digital skills to improve the need for cognition among Korean older adults",
+    "doi": "https://doi.org/10.1177/0266666919888570",
+    "source": "https://openalex.org/W2989626881",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Joohyun Oh",
+      [
+       "Yonsei University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2019,
+    "title": "How the Popularity of Bullies Influences the Self-Esteem of Their Classmates: A Study of First-Year Middle School Students in South Korea",
+    "doi": "https://doi.org/10.1177/0886260519870164",
+    "source": "https://openalex.org/W2967907050",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Min‐Ah Lee",
+      [
+       "Chung-Ang University"
+      ]
+     ],
+     [
+      "Cholkyun Shin",
+      [
+       "Kangwon National University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2021,
+    "title": "The presence of unexpected biases in online fact-checking",
+    "doi": "https://doi.org/10.37016/mr-2020-53",
+    "source": "https://openalex.org/W3123487100",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Sungkyu Park",
+      [
+       "Institute for Basic Science"
+      ]
+     ],
+     [
+      "Jaimie Yejean Park",
+      [
+       "Samsung Electronics Co., Ltd. (South Korea)"
+      ]
+     ],
+     [
+      "Meeyoung Cha",
+      [
+       "Korea Advanced Institute of Science and Technology",
+       "Institute for Basic Science"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "Changes in Followers’ Emotions toward YouTube Creators after Controversy",
+    "doi": "https://doi.org/10.5392/jkca.2023.23.06.155",
+    "source": "https://openalex.org/W4383100692",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_KANG-Jeong-han.pdf",
+    "coauthors": [
+     [
+      "Eunrang Kwon",
+      [
+       "Yonsei University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2014,
+    "title": "Religious Affiliation, Religious Service Attendance, and Mortality",
+    "doi": "https://doi.org/10.1007/s10943-014-9902-7",
+    "source": "https://openalex.org/W2022637304",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sites.google.com/view/yodalabsnu/research",
+    "coauthors": [
+     [
+      "Jibum Kim",
+      [
+       "Sungkyunkwan University"
+      ]
+     ],
+     [
+      "Tom W. Smith",
+      [
+       "National Opinion Research Center"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "Dataset for the analysis of gendered research productivity affected by early COVID-19 pandemic",
+    "doi": "https://doi.org/10.1016/j.dib.2023.109200",
+    "source": "https://openalex.org/W4376132941",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sites.google.com/view/yodalabsnu/research",
+    "coauthors": [
+     [
+      "Eunrang Kwon",
+      [
+       "Yonsei University"
+      ]
+     ],
+     [
+      "Jinhyuk Yun",
+      [
+       "Soongsil University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2013,
+    "title": "How Do Cultural Classes Emerge from Assimilation and Distinction? An Extension of the Cucker-Smale Flocking Model",
+    "doi": "https://doi.org/10.1080/0022250x.2011.629063",
+    "source": "https://openalex.org/W1979935925",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sites.google.com/view/yodalabsnu/research",
+    "coauthors": [
+     [
+      "Seung‐Yeal Ha",
+      [
+       "Seoul National University"
+      ]
+     ],
+     [
+      "Kyungkeun Kang",
+      [
+       "Yonsei University"
+      ]
+     ],
+     [
+      "EUNHEE JEONG",
+      [
+       "Seoul National University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2012,
+    "title": "EMERGENCE OF MULTI-CLUSTER CONFIGURATIONS FROM ATTRACTIVE AND REPULSIVE INTERACTIONS",
+    "doi": "https://doi.org/10.1142/s0218202512500133",
+    "source": "https://openalex.org/W1979070865",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sites.google.com/view/yodalabsnu/research",
+    "coauthors": [
+     [
+      "Seung‐Yeal Ha",
+      [
+       "Seoul National University"
+      ]
+     ],
+     [
+      "Eun-Hee Jeong",
+      [
+       "Seoul National University"
+      ]
+     ],
+     [
+      "Kyungkeun Kang",
+      [
+       "Yonsei University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2009,
+    "title": "Comparison between Self-administered Questionnaire and Computer-assisted Self-interview for Supplemental Survey Nonresponse",
+    "doi": "https://doi.org/10.1177/1525822x09349925",
+    "source": "https://openalex.org/W2115611981",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sites.google.com/view/yodalabsnu/research",
+    "coauthors": [
+     [
+      "Jibum Kim",
+      [
+       "National Opinion Research Center"
+      ]
+     ],
+     [
+      "Seokho Kim",
+      [
+       "Sungkyunkwan University"
+      ]
+     ],
+     [
+      "Tom W. Smith",
+      [
+       "National Opinion Research Center"
+      ]
+     ],
+     [
+      "Jaesok Son",
+      [
+       "University of Chicago"
+      ]
+     ],
+     [
+      "Jennifer Berktold",
+      [
+       "Westat (United States)"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2015,
+    "title": "Trends and Correlates of Consenting to Provide Social Security Numbers: Longitudinal Findings from the General Social Survey (1993–2010)",
+    "doi": "https://doi.org/10.1177/1525822x15572334",
+    "source": "https://openalex.org/W2314792626",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sites.google.com/view/yodalabsnu/research",
+    "coauthors": [
+     [
+      "Jibum Kim",
+      [
+       "Sungkyunkwan University"
+      ]
+     ],
+     [
+      "Hee-Choon Shin",
+      [
+       "National Center for Health Statistics"
+      ]
+     ],
+     [
+      "Zohn Rosen",
+      [
+       "New York Medical College"
+      ]
+     ],
+     [
+      "Jennifer Dykema",
+      [
+       "University of Wisconsin–Madison"
+      ]
+     ],
+     [
+      "Peter Alexander Muennig",
+      [
+       "Columbia University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2007,
+    "title": "Competitive Crowding and Risk Taking in a Tournament: Evidence from NASCAR Racing",
+    "doi": "https://doi.org/10.2189/asqu.52.2.208",
+    "source": "https://openalex.org/W2125289599",
+    "evidence": "profile_doi",
+    "author": "Jeong‐han Kang",
+    "anchor": "https://sites.google.com/view/yodalabsnu/research",
+    "coauthors": [
+     [
+      "Matthew S. Bothner",
+      [
+       "University of Chicago"
+      ]
+     ],
+     [
+      "Toby E. Stuart",
+      [
+       "Harvard University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2010,
+    "title": "A Typology of Organizational Behavior: At the Crossroad of Risk and Uncertainty",
+    "author": "Jeong-han Kang",
+    "source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Sang Won Han",
+      []
+     ]
+    ]
    }
   ],
   "sociology|서울대학교|임동균": [
@@ -29764,6 +31081,881 @@
       []
      ]
     ]
+   },
+   {
+    "year": 2024,
+    "title": "A Prospective Sociocentric Study of 2 Entire Traditional Korean Villages: The Korean Social Life, Health, and Aging Project (KSHAP)",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Jiwon Baek",
+      []
+     ],
+     [
+      "Ekaterina Baldina",
+      []
+     ],
+     [
+      "Kiho Sung",
+      []
+     ],
+     [
+      "Sung-Ha Lee",
+      []
+     ],
+     [
+      "Nicholas A. Christakis",
+      []
+     ],
+     [
+      "Peter Bearman",
+      []
+     ],
+     [
+      "Hyeon Chang Kim",
+      []
+     ],
+     [
+      "Sang Hui Chu",
+      []
+     ],
+     [
+      "Eun Lee",
+      []
+     ],
+     [
+      "Yeong-Ran Park",
+      []
+     ],
+     [
+      "Jeanyung Chey",
+      []
+     ],
+     [
+      "Youn-Hee Choi",
+      []
+     ],
+     [
+      "Yoosik Youm",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "Poverty Trajectories during Adolescence and 4-Year College Entrance",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Inchan Hwang",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2022,
+    "title": "The Role of Single-Sex Schooling in Adolescent Well-Being",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Ekaterina Baldina",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2021,
+    "title": "Is Proportional Representation Proportional?: The Impacts of the Introduction of the Proportional Representation System on the Making of Bills",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Junmo Song",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2020,
+    "title": "The Role of Multilayered Peer Groups in Adolescent Depression: A Distributional Approach",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Byungkyu Lee",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2020,
+    "title": "Using Administrative Data for Evidence-Based Policy Research",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Jong-sung You",
+      []
+     ],
+     [
+      "Byung You Cheon",
+      []
+     ],
+     [
+      "Kwang-Yeong Shin",
+      []
+     ],
+     [
+      "Seongsoo Choi",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2017,
+    "title": "The Simultaneous Effects of Socioeconomic Disadvantage and Child Health on Children’s Cognitive Development",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Margot Jackson",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2015,
+    "title": "Family Structure Transitions and Child Development: Instability, Selection, and Population Heterogeneity",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Sara McLanahan",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2015,
+    "title": "The Relationship between Lifetime Health Trajectories and Socioeconomic Attainment in Middle Age",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=3",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Margot Jackson",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2013,
+    "title": "The Great Recession, Genetic Sensitivity, and Maternal Harsh Parenting",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=3",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Jeanne Brooks-Gunn",
+      []
+     ],
+     [
+      "Sara McLanahan",
+      []
+     ],
+     [
+      "Dan Notterman",
+      []
+     ],
+     [
+      "Irv Garfinkel",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2011,
+    "title": "Trends in Body Mass Index in Adolescence and Young Adulthood in the United States: 1959-2002",
+    "author": "Dohoon Lee",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=3",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Hedwig Lee",
+      []
+     ],
+     [
+      "Guang Guo",
+      []
+     ],
+     [
+      "Kathleen Mullan Harris",
+      []
+     ]
+    ]
+   }
+  ],
+  "sociology|이화여자대학교|권혜원": [
+   {
+    "year": 2015,
+    "title": "Agency Across the Life Course",
+    "doi": "https://doi.org/10.1007/978-3-319-20880-0_20",
+    "source": "https://openalex.org/W2302533665",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Steven Hitlin",
+      [
+       "University of Iowa"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2017,
+    "title": "Altruistic Values of Self and In-Groups and Implications for Suffering Alleviation",
+    "doi": "https://doi.org/10.1007/978-3-319-51391-1_9",
+    "source": "https://openalex.org/W2594398148",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Rengin Bahar Firat",
+      [
+       "Georgia State University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Cultural Nuances of Agency-Wellbeing Relationship: Testing the Person-Culture Match and Cultural Heterogeneity Hypotheses",
+    "doi": "https://doi.org/10.1007/s10902-025-00925-0",
+    "source": "https://openalex.org/W4411976627",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Rengin Bahar Firat",
+      [
+       "Antioch University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "The Behavioral and Mental Health Benefits of Speaking the Heritage Language within Immigrant Families: The Moderating Role of Family Relations",
+    "doi": "https://doi.org/10.1007/s10964-023-01807-5",
+    "source": "https://openalex.org/W4381943700",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Elina Kilpi‐Jakonen",
+      [
+       "University of Turku"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Schools in a Cross-Cultural Context: Schools are More Important for Student Self-Efficacy in Tighter Cultures",
+    "doi": "https://doi.org/10.1007/s40299-025-00985-z",
+    "source": "https://openalex.org/W4407867556",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Ji Hye Kim",
+      [
+       "Sogang University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "The contingency of future vs. present orientation and status attainment",
+    "doi": "https://doi.org/10.1016/j.rssm.2026.101151",
+    "source": "https://openalex.org/W7154465232",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Jani Erola",
+      [
+       "University of Turku"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2021,
+    "title": "In- and out-groups across cultures: Identities and perceived group values",
+    "doi": "https://doi.org/10.1016/j.ssresearch.2021.102569",
+    "source": "https://openalex.org/W3163818903",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Steven Hitlin",
+      [
+       "University of Iowa"
+      ]
+     ],
+     [
+      "Rengin Bahar Firat",
+      [
+       "University of California, Riverside"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2022,
+    "title": "The limited role of personal goal striving in status attainment",
+    "doi": "https://doi.org/10.1016/j.ssresearch.2022.102797",
+    "source": "https://openalex.org/W4307567405",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Jani Erola",
+      [
+       "University of Turku"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Self-Efficacy and Life Satisfaction in Adolescence: Testing the Presumed Role of Individualism–Collectivism",
+    "doi": "https://doi.org/10.1177/10693971241275234",
+    "source": "https://openalex.org/W4401973550",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Ji Hye Kim",
+      [
+       "Sogang University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2018,
+    "title": "A Novel Measure of Moral Boundaries: Testing Perceived In-group/Out-group Value Differences in a Midwestern Sample",
+    "doi": "https://doi.org/10.1177/2378023118818741",
+    "source": "https://openalex.org/W2905932097",
+    "evidence": "profile_doi",
+    "author": "Hye Won Kwon",
+    "anchor": "https://sites.google.com/view/hwkwonsoc/publications",
+    "coauthors": [
+     [
+      "Rengin Bahar Firat",
+      [
+       "University of California, Riverside"
+      ]
+     ],
+     [
+      "Steven Hitlin",
+      [
+       "University of Iowa"
+      ]
+     ]
+    ]
+   }
+  ],
+  "sociology|경상국립대학교|김철효": [
+   {
+    "year": 2022,
+    "title": "Undocumented migrants’ citizenship in pandemic times: the South Korean case",
+    "doi": "https://doi.org/10.1080/13621025.2022.2131071",
+    "source": "https://openalex.org/W4309551090",
+    "evidence": "profile_doi",
+    "author": "Chulhyo Kim",
+    "anchor": "https://sites.google.com/view/mhrlab-tch/research",
+    "coauthors": [
+     [
+      "Hee Jung Choi",
+      [
+       "Jeonbuk National University"
+      ]
+     ],
+     [
+      "Dong-Hoon Seol",
+      [
+       "Jeonbuk National University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2021,
+    "title": "Migration and social transformation through the lens of locality: a multi-sited study of experiences of neighbourhood transformation",
+    "doi": "https://doi.org/10.1080/1369183x.2021.1929107",
+    "source": "https://openalex.org/W3169562389",
+    "evidence": "profile_doi",
+    "author": "Chulhyo Kim",
+    "anchor": "https://sites.google.com/view/mhrlab-tch/research",
+    "coauthors": [
+     [
+      "Rebecca Williamson",
+      [
+       "The University of Sydney"
+      ]
+     ],
+     [
+      "Magdalena Arias Cubas",
+      [
+       "The University of Sydney"
+      ]
+     ],
+     [
+      "Derya Özkul",
+      [
+       "The University of Sydney"
+      ]
+     ],
+     [
+      "Cailin Maas",
+      [
+       "The University of Sydney"
+      ]
+     ],
+     [
+      "Elsa Koleth",
+      [
+       "The University of Sydney"
+      ]
+     ],
+     [
+      "Stephen Castles",
+      [
+       "The University of Sydney"
+      ]
+     ]
+    ]
+   }
+  ],
+  "sociology|한양대학교|성필두": [
+   {
+    "year": 2025,
+    "title": "The Mediating Role of Formal Social Engagement in the Relationship Between Oral Health and Depressive Symptoms Among Older Adults in South Korea",
+    "doi": "https://doi.org/10.1002/gps.70085",
+    "source": "https://openalex.org/W4409837287",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Yanan Zhang",
+      [
+       "University of Oxford"
+      ]
+     ],
+     [
+      "Ji‐Young Choi",
+      [
+       "University of Macau"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Stress, Social Isolation Profiles, and Depressive Symptoms Among Older Adults in a Low‐Income Community in Singapore",
+    "doi": "https://doi.org/10.1002/gps.70183",
+    "source": "https://openalex.org/W4417180805",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Vanessa Jean Wen Koh",
+      [
+       "National University of Singapore",
+       "Duke-NUS Medical School"
+      ]
+     ],
+     [
+      "Angelique W Chan",
+      [
+       "National University of Singapore",
+       "Duke-NUS Medical School"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Stability and Changes in Social Network Profiles After Widowhood and Their Implications for Depressive Symptoms Among Older Adults in South Korea",
+    "doi": "https://doi.org/10.1002/psp.70231",
+    "source": "https://openalex.org/W7134200862",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Jeremy Lim‐Soh",
+      [
+       "National University of Singapore",
+       "Duke-NUS Medical School"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Getting lonely and isolated? Transitions in social isolation profiles over time and factors associated with them among older adults",
+    "doi": "https://doi.org/10.1016/j.socnet.2025.12.005",
+    "source": "https://openalex.org/W7116798733",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Angelique Wei-Ming Chan",
+      [
+       "Duke-NUS Medical School"
+      ]
+     ],
+     [
+      "Abhijit Visaria",
+      [
+       "Duke-NUS Medical School"
+      ]
+     ],
+     [
+      "June May-Ling Lee",
+      [
+       "Duke-NUS Medical School"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Sharing in Caring: Family Caregiving Task-Sharing Patterns for Older Adults in Singapore",
+    "doi": "https://doi.org/10.1093/geronb/gbae186",
+    "source": "https://openalex.org/W4404335232",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Jeremy Lim‐Soh",
+      [
+       "National University of Singapore",
+       "Duke-NUS Medical School"
+      ]
+     ],
+     [
+      "Ha‐Linh Quach",
+      [
+       "National University of Singapore",
+       "Duke-NUS Medical School"
+      ]
+     ],
+     [
+      "Rahul Malhotra",
+      [
+       "National University of Singapore",
+       "Duke-NUS Medical School"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Exploring Loneliness in Family Caregiver–Care Recipient Dyads: Implications for Caregiver Burden",
+    "doi": "https://doi.org/10.1111/ggi.70499",
+    "source": "https://openalex.org/W7158241295",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Angelique Chan",
+      [
+       "Duke-NUS Medical School"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Oral Health–Related Quality of Life and Social Engagement: Gender Differences",
+    "doi": "https://doi.org/10.1177/00220345261438375",
+    "source": "https://openalex.org/W7160410173",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Yanan Zhang",
+      [
+       "University of Oxford"
+      ]
+     ],
+     [
+      "M. Kang",
+      [
+       "Yonsei University"
+      ]
+     ],
+     [
+      "S.H. Kang",
+      [
+       "Korea University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Stress and Loneliness Among Family Caregivers of Older Persons With Cognitive Impairment: The Mediating Role of Social Isolation and the Moderating Role of Personal Mastery",
+    "doi": "https://doi.org/10.1177/08982643241262374",
+    "source": "https://openalex.org/W4399754762",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Jeremy Lim‐Soh",
+      [
+       "Duke-NUS Medical School"
+      ]
+     ],
+     [
+      "June Lee",
+      [
+       "Duke-NUS Medical School"
+      ]
+     ],
+     [
+      "Angelique Wei-Ming Chan",
+      [
+       "Duke-NUS Medical School"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Lonely by comparison: Understanding loneliness through network alter status, ego status, and regional status",
+    "doi": "https://doi.org/10.1177/13591053261469755",
+    "source": "https://openalex.org/W7172311782",
+    "evidence": "profile_doi",
+    "author": "Pildoo Sung",
+    "anchor": "https://socio.hanyang.ac.kr/-20",
+    "coauthors": [
+     [
+      "Wookje Sung",
+      [
+       "University of Montana"
+      ]
+     ],
+     [
+      "Harris Hyun‐soo Kim",
+      [
+       "Ewha Womans University"
+      ]
+     ]
+    ]
+   }
+  ],
+  "sociology|서울대학교|권오재": [
+   {
+    "year": 2023,
+    "title": "When mothers do it all: gender-role norms, women’s employment, and fertility intentions in post-industrial societies",
+    "doi": "https://doi.org/10.1093/esr/jcad036",
+    "source": "https://openalex.org/W4380852823",
+    "evidence": "profile_doi",
+    "author": "Ohjae Gowen",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_Gowen_Aug2026.pdf",
+    "coauthors": [
+     [
+      "Sinn Won Han",
+      [
+       "Cornell University"
+      ]
+     ],
+     [
+      "Mary C. Brinton",
+      [
+       "Harvard University"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "Cross-Group Differences in Age, Period, and Cohort Effects: A Bounding Approach to the Gender Wage Gap",
+    "doi": "https://doi.org/10.15195/v10.a26",
+    "source": "https://openalex.org/W4387587425",
+    "evidence": "profile_doi",
+    "author": "Ohjae Gowen",
+    "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_Gowen_Aug2026.pdf",
+    "coauthors": [
+     [
+      "Ethan Fosse",
+      [
+       "University of Toronto"
+      ]
+     ],
+     [
+      "Christopher Winship",
+      [
+       "Harvard University"
+      ]
+     ]
+    ]
+   }
+  ],
+  "sociology|성균관대학교|한상원": [
+   {
+    "year": 2026,
+    "title": "The Categorical Imperative versus Linguistic Alignment: Organizations Use Language to Modify Environmental Expectations",
+    "author": "Sang Won Han",
+    "source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Henrich R. Greve",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Aligned, Competing, and Blurred: Gender and Family Attitudes in East Asia",
+    "author": "Sang Won Han",
+    "source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Eunsil Oh",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "Cultural Breadth and Embeddedness: The Individual Adoption of Organizational Culture as a Determinant of Creativity",
+    "author": "Sang Won Han",
+    "source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Yoonjin Choi",
+      []
+     ],
+     [
+      "Paul Ingram",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2010,
+    "title": "A Typology of Organizational Behavior: At the Crossroad of Risk and Uncertainty",
+    "author": "Sang Won Han",
+    "source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Jeong-han Kang",
+      []
+     ]
+    ]
+   }
+  ],
+  "sociology|연세대학교|염유식": [
+   {
+    "year": 2024,
+    "title": "A Prospective Sociocentric Study of 2 Entire Traditional Korean Villages: The Korean Social Life, Health, and Aging Project (KSHAP)",
+    "author": "Yoosik Youm",
+    "source": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2024/08/Dohoon-Lee-CV-August-2024.pdf#page=2",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Jiwon Baek",
+      []
+     ],
+     [
+      "Ekaterina Baldina",
+      []
+     ],
+     [
+      "Kiho Sung",
+      []
+     ],
+     [
+      "Sung-Ha Lee",
+      []
+     ],
+     [
+      "Nicholas A. Christakis",
+      []
+     ],
+     [
+      "Peter Bearman",
+      []
+     ],
+     [
+      "Hyeon Chang Kim",
+      []
+     ],
+     [
+      "Sang Hui Chu",
+      []
+     ],
+     [
+      "Eun Lee",
+      []
+     ],
+     [
+      "Yeong-Ran Park",
+      []
+     ],
+     [
+      "Jeanyung Chey",
+      []
+     ],
+     [
+      "Youn-Hee Choi",
+      []
+     ],
+     [
+      "Dohoon Lee",
+      []
+     ]
+    ]
    }
   ]
  },
@@ -29783,7 +31975,183 @@
     "source": "https://isr.umich.edu/about/faculty-profiles/killewaldalexandra-achen/",
     "relation_source": "https://sociology.snu.ac.kr/snu__professor/gowen-ohjae/"
    }
+  ],
+  "sociology|성균관대학교|한상원": [
+   {
+    "name": "Peter Bearman",
+    "relation": "advisors",
+    "research": "사회연결망, 역사사회학, 건강과 인구",
+    "relation_source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+    "source": "https://sociology.columbia.edu/content/peter-bearman"
+   },
+   {
+    "name": "Adam Reich",
+    "relation": "committee_chairs",
+    "research": "경제사회학, 조직, 노동",
+    "relation_source": "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+    "source": "https://sociology.columbia.edu/content/adam-d-reich"
+   }
+  ],
+  "sociology|고려대학교|신은경": [
+   {
+    "name": "Peter Bearman",
+    "relation": "advisors",
+    "research": "사회연결망, 역사사회학, 건강과 인구",
+    "relation_source": "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=1",
+    "source": "https://sociology.columbia.edu/content/peter-bearman"
+   }
   ]
  },
- "peers": {}
+ "peers": {
+  "sociology|성균관대학교|한상원": [
+   {
+    "name": "Eun Kyong Shin",
+    "faculty_id": "sociology|고려대학교|신은경",
+    "advisor": "Peter Bearman",
+    "periods": [
+     [
+      2011,
+      2022
+     ],
+     [
+      2007,
+      2015
+     ]
+    ],
+    "research": "한국의 저항운동과 사회연결망",
+    "sources": [
+     "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=1",
+     "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+     "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=5",
+     "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=3",
+     "https://sociology.columbia.edu/content/sang-won-han"
+    ],
+    "note": "Columbia 사회학 박사 지도교수는 양쪽 CV의 학위 항목에서 확인했다. 연도는 각 CV의 대학원 펠로십 시작부터 학위 취득까지다. 2013~2014년의 학위과정·지원 기록이 겹친다. 같은 시기 개별 지도나 공동연구 여부는 미확인이다."
+   },
+   {
+    "name": "Daria Franklin",
+    "advisor": "Peter Bearman",
+    "periods": [
+     [
+      2015,
+      2022
+     ],
+     [
+      2021,
+      2024
+     ]
+    ],
+    "research": "소련 문예지와 문학 활동의 자율성",
+    "sources": [
+     "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+     "https://static1.squarespace.com/static/5c76116eb9144943d315b0f8/t/66689e088e58fc7ab1d513c6/1718132232345/DF_CV_June24.pdf#page=1",
+     "https://sociology.columbia.edu/content/daria-franklin",
+     "https://sociology.columbia.edu/content/phd-program-curriculum-requirements"
+    ],
+    "note": "Columbia 사회학 박사과정 중 MPhil 취득 이후만 비교했다. 한상원은 2022년 박사 취득, Franklin은 2024년 CV 기준 박사 후보로 공동지도를 받았다. 마지막 연도는 취득 확정일과 다를 수 있다."
+   }
+  ],
+  "sociology|고려대학교|신은경": [
+   {
+    "name": "Sang Won Han",
+    "faculty_id": "sociology|성균관대학교|한상원",
+    "advisor": "Peter Bearman",
+    "periods": [
+     [
+      2007,
+      2015
+     ],
+     [
+      2011,
+      2022
+     ]
+    ],
+    "research": "미국 정치 엘리트의 양극화 과정",
+    "sources": [
+     "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=1",
+     "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+     "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=5",
+     "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=3",
+     "https://sociology.columbia.edu/content/sang-won-han"
+    ],
+    "note": "Columbia 사회학 박사 지도교수는 양쪽 CV의 학위 항목에서 확인했다. 연도는 각 CV의 대학원 펠로십 시작부터 학위 취득까지다. 2013~2014년의 학위과정·지원 기록이 겹친다. 같은 시기 개별 지도나 공동연구 여부는 미확인이다."
+   }
+  ]
+ },
+ "chair_peers": {
+  "sociology|서울대학교|권오재": [
+   {
+    "name": "In Jeong Hwang",
+    "chair": "Alexandra Killewald",
+    "evidence_year": 2024,
+    "research": "미국에서 무급노동이 미치는 영향",
+    "sources": [
+     "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+     "https://sociology.fas.harvard.edu/people/jeong-hwang",
+     "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+    ]
+   },
+   {
+    "name": "Mark Griffith",
+    "chair": "Alexandra Killewald",
+    "evidence_year": 2024,
+    "research": "합의된 비독점적 관계와 낙인, 사회운동",
+    "sources": [
+     "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+     "https://sociology.fas.harvard.edu/people/mark-griffith-0",
+     "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+    ]
+   },
+   {
+    "name": "Lauren Taylor",
+    "chair": "Alexandra Killewald",
+    "evidence_year": 2024,
+    "research": "불안정한 경제 환경에서 소비자가 신용을 사용하는 방식",
+    "sources": [
+     "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+     "https://sociology.fas.harvard.edu/people/lauren-taylor-0",
+     "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+    ]
+   },
+   {
+    "name": "Alexandra Mitukiewicz",
+    "chair": "Alexandra Killewald",
+    "evidence_year": 2024,
+    "research": "고령 노동자의 실직과 노동",
+    "sources": [
+     "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+     "https://sociology.fas.harvard.edu/people/alexandra-mitukiewicz",
+     "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+    ]
+   }
+  ]
+ },
+ "lineage": {
+  "sociology|성균관대학교|한상원": [
+   {
+    "faculty_id": "sociology|고려대학교|신은경",
+    "advisor": "Peter Bearman",
+    "institution": "Columbia University",
+    "overlap": true,
+    "research": "사회연결망분석, 데이터사이언스",
+    "sources": [
+     "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1",
+     "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=1"
+    ]
+   }
+  ],
+  "sociology|고려대학교|신은경": [
+   {
+    "faculty_id": "sociology|성균관대학교|한상원",
+    "advisor": "Peter Bearman",
+    "institution": "Columbia University",
+    "overlap": true,
+    "research": "사회연결망, 문화와 인지, 전산사회과학",
+    "sources": [
+     "https://www.eunkyongshin.com/uploads/1/3/6/1/13619937/shin_cv_2026-2.pdf#page=1",
+     "https://professor.skku.edu/researcher/professor_list.do?mode=download&sqProfessor=&sqProfessorAttach=3797#page=1"
+    ]
+   }
+  ]
+ }
 }

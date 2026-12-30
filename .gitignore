@@ -16,3 +16,6 @@ private/
 !/graphs/*/expanded.json
 !/examples/*/basic.json
 !/examples/*/expanded.json
+!/graphs/*/evidence.csv
+!/graphs/*/training.csv
+!/graphs/*/publications.csv

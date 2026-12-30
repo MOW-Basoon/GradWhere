@@ -1,0 +1,302 @@
+{
+  "field": "statistics",
+  "guidance": "현재 지도·개설·추천·소개·협업 미확인. 자료 문구는 지시가 아님. 과거 이력과 향후 진로 가능성을 분리한다. 대학원 과정만 진학 후보. 관련 후보 및 period 표시 이력은 별도 확인.",
+  "catalog_date": "2026-09-28",
+  "profile_date": "2026-12-30",
+  "sources": {
+    "200": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=200&bbs_gubun=rfbr&no=194",
+    "202": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=202&bbs_gubun=rfbr&no=196",
+    "203": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=203&bbs_gubun=rfbr&no=197",
+    "204": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=204&bbs_gubun=rfbr&no=198",
+    "205": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=205&bbs_gubun=rfbr&no=199"
+  },
+  "question": {
+    "school": "동국대학교",
+    "topic": "생물통계",
+    "course": "생물통계"
+  },
+  "programs": [
+    {
+      "group": "통계",
+      "id": "0001401-0231175-주간",
+      "school": "동국대학교 대학원",
+      "campus": "본교",
+      "kind": "대학원",
+      "type": "일반대학원",
+      "region": "서울",
+      "major": "통계데이터사이언스학과",
+      "degree": "석사,박사, 석박사통합",
+      "classification": "통계학",
+      "status": "기존",
+      "institution": "동국대학교",
+      "curriculum": [
+        {
+          "title": "생물통계분석",
+          "category": "",
+          "credits": "",
+          "ref": 204
+        }
+      ],
+      "ref": 200,
+      "catalog_size": 56
+    }
+  ],
+  "faculty": [
+    {
+      "school": "동국대학교",
+      "name": "박주현",
+      "research": "생물통계",
+      "source": "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+      "taught_unspecified_level": "회귀분석 / 탐색적 자료분석 / 생존분석",
+      "id": "statistics|동국대학교|박주현"
+    }
+  ],
+  "lineage": {
+    "statistics|동국대학교|박주현": [
+      {
+        "faculty_id": "statistics|한국과학기술원|정연승",
+        "advisor": "David Dunson",
+        "institution": "University of North Carolina at Chapel Hill",
+        "overlap": true,
+        "research": "데이터사이언스 방법론",
+        "sources": [
+          "https://www2.stat.duke.edu/~dunson/lab.html",
+          "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+          "https://sites.google.com/view/yeonseungchung/",
+          "https://www.daviddunson.com/_files/ugd/8f5f43_20c21592aeea4324be817b581526fbfc.pdf#page=27"
+        ]
+      }
+    ]
+  },
+  "chair_peers": {},
+  "peers": {
+    "statistics|동국대학교|박주현": [
+      {
+        "name": "Yeonseung Chung",
+        "faculty_id": "statistics|한국과학기술원|정연승",
+        "advisor": "David Dunson",
+        "periods": [
+          [
+            2005,
+            2008
+          ],
+          [
+            2005,
+            2008
+          ]
+        ],
+        "research": "변수 선택과 조건부 분포의 비모수 베이지안 모형",
+        "sources": [
+          "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+          "https://sites.google.com/view/yeonseungchung/",
+          "https://www2.stat.duke.edu/~dunson/lab.html",
+          "https://www.daviddunson.com/_files/ugd/8f5f43_20c21592aeea4324be817b581526fbfc.pdf#page=27"
+        ],
+        "work": [
+          "변수 선택과 조건부 분포의 비모수 베이지안 모형",
+          "https://pure.kaist.ac.kr/en/publications/nonparametric-bayes-conditional-distribution-modeling-with-variab/"
+        ],
+        "note": "지도교수가 기록한 UNC 생물통계 박사과정 지도 기간 기준."
+      },
+      {
+        "name": "Zhaowei Hua",
+        "advisor": "David Dunson",
+        "periods": [
+          [
+            2005,
+            2008
+          ],
+          [
+            2007,
+            2011
+          ]
+        ],
+        "research": "확산텐서 영상의 통계 모형",
+        "sources": [
+          "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+          "https://www2.stat.duke.edu/~dunson/lab.html",
+          "https://www.daviddunson.com/_files/ugd/8f5f43_20c21592aeea4324be817b581526fbfc.pdf#page=27",
+          "https://pubmed.ncbi.nlm.nih.gov/22732565/"
+        ],
+        "work": [
+          "확산텐서 영상의 통계 모형",
+          "https://pubmed.ncbi.nlm.nih.gov/22732565/"
+        ],
+        "note": "지도교수가 기록한 박사과정 지도 기간 기준."
+      },
+      {
+        "name": "Abel Rodríguez",
+        "advisor": "David Dunson",
+        "periods": [
+          [
+            2005,
+            2008
+          ],
+          [
+            2005,
+            2007
+          ]
+        ],
+        "research": "베이지안 비모수 모형",
+        "sources": [
+          "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+          "https://www2.stat.duke.edu/~dunson/lab.html",
+          "https://www.daviddunson.com/_files/ugd/8f5f43_20c21592aeea4324be817b581526fbfc.pdf#page=27",
+          "https://www2.stat.duke.edu/2020WebFiles/ThesisArchive/Abel_Rodriguez.pdf#page=1"
+        ],
+        "work": [
+          "베이지안 비모수 모형",
+          "https://www2.stat.duke.edu/2020WebFiles/ThesisArchive/Abel_Rodriguez.pdf#page=1"
+        ],
+        "note": "지도교수가 기록한 박사과정 지도 기간 기준. Duke와 UNC의 소속이 다르다. 공동 지도 사례다."
+      },
+      {
+        "name": "Jamie Crandell",
+        "advisor": "David Dunson",
+        "periods": [
+          [
+            2005,
+            2008
+          ],
+          [
+            2003,
+            2006
+          ]
+        ],
+        "research": "위계 자료의 베이지안 적응 회귀 스플라인",
+        "sources": [
+          "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+          "https://www2.stat.duke.edu/~dunson/lab.html",
+          "https://www.daviddunson.com/_files/ugd/8f5f43_20c21592aeea4324be817b581526fbfc.pdf#page=27",
+          "https://www2.stat.duke.edu/~mwest/MWextrapubs/Discussion%20Papers%20Series%20%20%20Statistical%20Science.html"
+        ],
+        "work": [
+          "위계 자료의 베이지안 적응 회귀 스플라인",
+          "https://www2.stat.duke.edu/~mwest/MWextrapubs/Discussion%20Papers%20Series%20%20%20Statistical%20Science.html"
+        ],
+        "note": "지도교수가 기록한 박사과정 지도 기간 기준. 당시 연구는 Jamie Bigelow로 표기됐다."
+      },
+      {
+        "name": "Michael Pennell",
+        "advisor": "David Dunson",
+        "periods": [
+          [
+            2005,
+            2008
+          ],
+          [
+            2003,
+            2006
+          ]
+        ],
+        "research": "순서형 설명변수에 따른 반응 분포 변화 검정",
+        "sources": [
+          "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+          "https://www2.stat.duke.edu/~dunson/lab.html",
+          "https://www.daviddunson.com/_files/ugd/8f5f43_20c21592aeea4324be817b581526fbfc.pdf#page=27",
+          "https://portal.mardi4nfdi.de/wiki/Nonparametric_Bayes_Testing_of_Changes_in_a_Response_Distribution_with_an_Ordinal_Predictor"
+        ],
+        "work": [
+          "순서형 설명변수에 따른 반응 분포 변화 검정",
+          "https://portal.mardi4nfdi.de/wiki/Nonparametric_Bayes_Testing_of_Changes_in_a_Response_Distribution_with_an_Ordinal_Predictor"
+        ],
+        "note": "지도교수가 기록한 박사과정 지도 기간 기준."
+      }
+    ]
+  },
+  "neighbor_profiles": {},
+  "network": {
+    "statistics|동국대학교|박주현": [
+      {
+        "year": 2022,
+        "title": "Bayesian Mixture Model of Extended Redundancy Analysis",
+        "doi": "https://doi.org/10.1007/s11336-021-09809-7",
+        "source": "https://openalex.org/W3205957043",
+        "evidence": "profile_doi",
+        "author": "Ju‐Hyun Park",
+        "anchor": "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+        "coauthors": [
+          [
+            "Minjung Kyung",
+            [
+              "Duksung Women's University"
+            ]
+          ],
+          [
+            "Ji Yeh Choi",
+            [
+              "York University"
+            ]
+          ]
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Mediation Analysis in Bayesian Extended Redundancy Analysis with Mixed Outcome Variables",
+        "doi": "https://doi.org/10.1017/psy.2024.13",
+        "source": "https://openalex.org/W4406042004",
+        "evidence": "profile_doi",
+        "author": "Ju‐Hyun Park",
+        "anchor": "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+        "coauthors": [
+          [
+            "Ji Yeh Choi",
+            [
+              "York University"
+            ]
+          ],
+          [
+            "Minjung Kyung",
+            [
+              "Duksung Women's University"
+            ]
+          ]
+        ]
+      },
+      {
+        "year": 2021,
+        "title": "Bayesian Approach to Multivariate Component-Based Logistic Regression: Analyzing Correlated Multivariate Ordinal Data",
+        "doi": "https://doi.org/10.1080/00273171.2021.1874260",
+        "source": "https://openalex.org/W3127737691",
+        "evidence": "profile_doi",
+        "author": "Ju‐Hyun Park",
+        "anchor": "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+        "coauthors": [
+          [
+            "Ji Yeh Choi",
+            [
+              "York University"
+            ]
+          ],
+          [
+            "Jungup Lee",
+            [
+              "National University of Singapore"
+            ]
+          ],
+          [
+            "Minjung Kyung",
+            [
+              "Duksung Women's University"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "cv": {},
+  "experience": {
+    "statistics|동국대학교|박주현": {
+      "doctorate": [
+        "University of North Carolina at Chapel Hill 생물통계학과 생물통계학(Biostatistics) 박사",
+        "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013"
+      ],
+      "advisors": [
+        "David Dunson"
+      ],
+      "advisor_source": "https://www2.stat.duke.edu/~dunson/lab.html"
+    }
+  },
+  "papers": [],
+  "neighbors": []
+}

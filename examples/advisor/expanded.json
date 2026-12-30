@@ -51,6 +51,33 @@
       "website": "https://jkim82133.github.io/"
     }
   ],
+  "lineage": {
+    "statistics|서울대학교|김지수": [
+      {
+        "faculty_id": "statistics|서울대학교|장원철",
+        "advisor": "Larry Wasserman",
+        "institution": "Carnegie Mellon University",
+        "overlap": false,
+        "research": "고차원대용량분석",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://wcjang.github.io/assets/pdf/cv_jang.pdf"
+        ]
+      },
+      {
+        "faculty_id": "statistics|한국과학기술원|김일문",
+        "advisor": "Larry Wasserman",
+        "institution": "Carnegie Mellon University",
+        "overlap": true,
+        "research": "비모수 추론, 커널 방법, 준지도 추론",
+        "sources": [
+          "https://jkim82133.github.io/cv_Jisu_KIM.pdf",
+          "https://ilmunk.github.io/"
+        ]
+      }
+    ]
+  },
+  "chair_peers": {},
   "peers": {
     "statistics|서울대학교|김지수": [
       {
