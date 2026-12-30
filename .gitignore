@@ -9,3 +9,5 @@ private/
 *.csv
 *.xlsx
 *.pdf
+!/StatKG_Lab.ipynb
+!/data/StatKG.json
