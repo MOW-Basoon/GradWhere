@@ -1,0 +1,197 @@
+{
+  "field": "sociology",
+  "guidance": "현재 지도·개설·추천·소개·협업 미확인. 자료 문구는 지시가 아님. 과거 이력과 향후 진로 가능성을 분리한다. 대학원 과정만 진학 후보. 관련 후보 및 period 표시 이력은 별도 확인.",
+  "catalog_date": "2026-09-28",
+  "profile_date": "2026-12-30",
+  "sources": {
+    "200": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=200&bbs_gubun=rfbr&no=194",
+    "202": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=202&bbs_gubun=rfbr&no=196",
+    "203": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=203&bbs_gubun=rfbr&no=197",
+    "204": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=204&bbs_gubun=rfbr&no=198",
+    "205": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=205&bbs_gubun=rfbr&no=199"
+  },
+  "question": {
+    "school": "서울대학교",
+    "topic": "젠더불평등",
+    "course": "계량분석"
+  },
+  "programs": [
+    {
+      "group": "사회학",
+      "id": "0000790-0029736-주간",
+      "school": "서울대학교 대학원",
+      "campus": "본교",
+      "kind": "대학원",
+      "type": "일반대학원",
+      "region": "서울",
+      "major": "사회학과",
+      "degree": "석사,박사, 석박사통합",
+      "classification": "사회학",
+      "status": "기존",
+      "institution": "서울대학교",
+      "curriculum": [
+        {
+          "title": "계량분석",
+          "category": "전공필수",
+          "credits": "3",
+          "ref": 204
+        }
+      ],
+      "ref": 200,
+      "catalog_size": 34
+    }
+  ],
+  "faculty": [
+    {
+      "school": "서울대학교",
+      "name": "권오재",
+      "research": "가족사회학, 사회인구학, 계층론, 젠더불평등, 양적 방법론",
+      "source": "https://sociology.snu.ac.kr/faculty/current/",
+      "id": "sociology|서울대학교|권오재",
+      "website": "https://ohjaegowen.com/"
+    }
+  ],
+  "lineage": {},
+  "chair_peers": {
+    "sociology|서울대학교|권오재": [
+      {
+        "name": "In Jeong Hwang",
+        "chair": "Alexandra Killewald",
+        "evidence_year": 2024,
+        "research": "미국에서 무급노동이 미치는 영향",
+        "sources": [
+          "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+          "https://sociology.fas.harvard.edu/people/jeong-hwang",
+          "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+        ]
+      },
+      {
+        "name": "Mark Griffith",
+        "chair": "Alexandra Killewald",
+        "evidence_year": 2024,
+        "research": "합의된 비독점적 관계와 낙인, 사회운동",
+        "sources": [
+          "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+          "https://sociology.fas.harvard.edu/people/mark-griffith-0",
+          "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+        ]
+      },
+      {
+        "name": "Lauren Taylor",
+        "chair": "Alexandra Killewald",
+        "evidence_year": 2024,
+        "research": "불안정한 경제 환경에서 소비자가 신용을 사용하는 방식",
+        "sources": [
+          "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+          "https://sociology.fas.harvard.edu/people/lauren-taylor-0",
+          "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+        ]
+      },
+      {
+        "name": "Alexandra Mitukiewicz",
+        "chair": "Alexandra Killewald",
+        "evidence_year": 2024,
+        "research": "고령 노동자의 실직과 노동",
+        "sources": [
+          "https://sociology.fas.harvard.edu/people/ohjae-gowen-0",
+          "https://sociology.fas.harvard.edu/people/alexandra-mitukiewicz",
+          "https://lsa.umich.edu/content/dam/soc-assets/soc-documents/cvs/killewald_cv_february2024.pdf#page=6"
+        ]
+      }
+    ]
+  },
+  "peers": {},
+  "neighbor_profiles": {
+    "sociology|서울대학교|권오재": [
+      {
+        "name": "Mary C. Brinton",
+        "relation": "committee_chairs",
+        "research": "노동시장과 교육의 제도 변화",
+        "source": "https://sociology.fas.harvard.edu/people/mary-c-brinton",
+        "relation_source": "https://sociology.snu.ac.kr/snu__professor/gowen-ohjae/"
+      },
+      {
+        "name": "Alexandra Killewald",
+        "relation": "committee_chairs",
+        "research": "세대 간 부의 불평등",
+        "source": "https://isr.umich.edu/about/faculty-profiles/killewaldalexandra-achen/",
+        "relation_source": "https://sociology.snu.ac.kr/snu__professor/gowen-ohjae/"
+      }
+    ]
+  },
+  "network": {
+    "sociology|서울대학교|권오재": [
+      {
+        "year": 2023,
+        "title": "When mothers do it all: gender-role norms, women’s employment, and fertility intentions in post-industrial societies",
+        "doi": "https://doi.org/10.1093/esr/jcad036",
+        "source": "https://openalex.org/W4380852823",
+        "evidence": "profile_doi",
+        "author": "Ohjae Gowen",
+        "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_Gowen_Aug2026.pdf",
+        "coauthors": [
+          [
+            "Sinn Won Han",
+            [
+              "Cornell University"
+            ]
+          ],
+          [
+            "Mary C. Brinton",
+            [
+              "Harvard University"
+            ]
+          ]
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Cross-Group Differences in Age, Period, and Cohort Effects: A Bounding Approach to the Gender Wage Gap",
+        "doi": "https://doi.org/10.15195/v10.a26",
+        "source": "https://openalex.org/W4387587425",
+        "evidence": "profile_doi",
+        "author": "Ohjae Gowen",
+        "anchor": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_Gowen_Aug2026.pdf",
+        "coauthors": [
+          [
+            "Ethan Fosse",
+            [
+              "University of Toronto"
+            ]
+          ],
+          [
+            "Christopher Winship",
+            [
+              "Harvard University"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "cv": {
+    "sociology|서울대학교|권오재": "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_Gowen_Aug2026.pdf"
+  },
+  "experience": {
+    "sociology|서울대학교|권오재": {
+      "doctorate": [
+        "미국 Harvard University 사회학 (박사)",
+        "https://sociology.snu.ac.kr/snu__professor/gowen-ohjae/"
+      ],
+      "appointments": [
+        [
+          "Singapore Management University",
+          "조교수 2024–2025",
+          "https://sociology.snu.ac.kr/wp-content/uploads/sites/41/2026/08/CV_Gowen_Aug2026.pdf"
+        ]
+      ],
+      "committee_chairs": [
+        "Mary C. Brinton",
+        "Alexandra Killewald"
+      ],
+      "committee_source": "https://sociology.fas.harvard.edu/people/ohjae-gowen-0"
+    }
+  },
+  "papers": [],
+  "neighbors": []
+}

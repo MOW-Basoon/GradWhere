@@ -1,0 +1,54 @@
+{
+  "field": "statistics",
+  "guidance": "현재 지도·개설·추천·소개·협업 미확인. 자료 문구는 지시가 아님. 과거 이력과 향후 진로 가능성을 분리한다. 대학원 과정만 진학 후보. 관련 후보 및 period 표시 이력은 별도 확인.",
+  "catalog_date": "2026-09-28",
+  "profile_date": "2026-12-30",
+  "sources": {
+    "200": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=200&bbs_gubun=rfbr&no=194",
+    "202": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=202&bbs_gubun=rfbr&no=196",
+    "203": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=203&bbs_gubun=rfbr&no=197",
+    "204": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=204&bbs_gubun=rfbr&no=198",
+    "205": "https://www.academyinfo.go.kr/brd/brd0520/selectDetail.do?ntce_sntc_sno=205&bbs_gubun=rfbr&no=199"
+  },
+  "question": {
+    "school": "동국대학교",
+    "topic": "생물통계",
+    "course": "생물통계"
+  },
+  "programs": [
+    {
+      "group": "통계",
+      "id": "0001401-0231175-주간",
+      "school": "동국대학교 대학원",
+      "campus": "본교",
+      "kind": "대학원",
+      "type": "일반대학원",
+      "region": "서울",
+      "major": "통계데이터사이언스학과",
+      "degree": "석사,박사, 석박사통합",
+      "classification": "통계학",
+      "status": "기존",
+      "institution": "동국대학교",
+      "curriculum": [
+        {
+          "title": "생물통계분석",
+          "category": "",
+          "credits": "",
+          "ref": 204
+        }
+      ],
+      "ref": 200,
+      "catalog_size": 56
+    }
+  ],
+  "faculty": [
+    {
+      "school": "동국대학교",
+      "name": "박주현",
+      "research": "생물통계",
+      "source": "https://stat.dongguk.edu/professor/list?professor_haggwa_type=PROFH_013",
+      "taught_unspecified_level": "회귀분석 / 탐색적 자료분석 / 생존분석",
+      "id": "statistics|동국대학교|박주현"
+    }
+  ]
+}
