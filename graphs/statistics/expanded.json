@@ -7,7 +7,7 @@
   "programs": "학과 과정 → institution 학교, curriculum 교육과정 목록. 각 ref는 sources 참조",
   "faculty": "교수 → school 학교, research 공개 연구 분야, taught_unspecified_level 담당 이력(수준 미확인), lab [연구실 명칭, 근거, 홈페이지]. 연구실 연결은 지도 가능성 미확인. listing은 별도 명단 출처. scope는 관련 과정·학부·연구소 명단에서 확인한 범위이며 해당 과정의 대학원 지도 자격은 미확인.",
   "experience": "교수 ID → doctorate [박사 이력, 근거], advisors 당시 지도자. papers.authors는 확인한 공저자 ID 일부. 현재 협력 여부 미확인. appointments [기관, 역할, 출처] 및 postdoc_mentors는 박사후 경력. cv는 이력서 링크. committee_chairs는 논문 위원회 공동위원장이다. advisor_source는 별도 박사 지도 출처, committee_source는 위원장 확인 근거다.",
-  "network": "교수 ID → 논문 → coauthors [이름, 논문에 기재된 소속 목록]. 소속은 현재 근무지로 해석하지 않는다. profile_doi는 연구자 페이지와 DOI 대조, profile_citation은 교수의 공개 서지. 동명이인 가능성에 유의한다.",
+  "network": "교수 ID → 논문 → coauthors [이름, 논문에 기재된 소속 목록]. 소속은 현재 근무지로 해석하지 않는다. profile_doi는 연구자 페이지와 DOI 대조, profile_citation은 교수의 공개 서지. KCI 기반 추가분은 학과, 대학의 공동연구자 기록 또는 연구자별 논문 제목을 추가 확인했다. 동명이인 가능성에 유의한다.",
   "neighbor_profiles": "교수 ID → 직접 연결된 연구자. advisors 박사 지도교수, postdoc_mentors 박사후 멘토, committee_chairs 논문위원회 위원장. relation_source는 관계, source는 연구 주제 근거. 소개 여부는 미확인.",
   "peers": "교수 ID → 같은 지도교수 아래 박사과정 기간이 겹친 연구자. periods는 출발 교수와 상대의 재학 또는 지도 연도 범위다. sources는 학위·지도·기간 관련 근거다. 공동 활동은 activity에 별도로 기록한다. 친분·소개·연구실 문화는 미확인.",
   "chair_peers": "교수 ID → 동일 시점에 같은 학위논문위원장 또는 공동위원장을 둔 박사과정 연구자. evidence_year의 공동 명단과 양쪽 학위 기록을 확인한다. 직접 지도·사적 교류 여부는 미확인.",
@@ -76022,7 +76022,25 @@
    "school": "원광대학교",
    "source": "https://bigdata-finstats.wku.ac.kr/?page_id=881#popup_16483",
    "research": "확률변수의 가중합과 완전수렴",
-   "scope": "학부 명단"
+   "listing": "https://wgs.wku.ac.kr/?page_id=790"
+  },
+  {
+   "id": "statistics|원광대학교|김혁주",
+   "school": "원광대학교",
+   "name": "김혁주",
+   "research": "",
+   "source": "https://wgs.wku.ac.kr/?page_id=790",
+   "scope": "학과대학원 위원회 명단. 현직 여부 미확인",
+   "listing": "https://bigdata-finstats.wku.ac.kr/?p=2076"
+  },
+  {
+   "id": "statistics|원광대학교|백종일",
+   "school": "원광대학교",
+   "name": "백종일",
+   "research": "확률과정의 종속성",
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001845950",
+   "scope": "학과대학원 위원회 명단. 현직 여부 미확인",
+   "listing": "https://wgs.wku.ac.kr/?page_id=790"
   },
   {
    "id": "statistics|을지대학교|강민수",
@@ -80204,6 +80222,52 @@
    "authors": [
     "statistics|경북대학교|김병원",
     "statistics|서울대학교|장원철"
+   ]
+  },
+  {
+   "title_or_doi": "10.37727/jkdas.2022.24.3.971",
+   "year": 2022,
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002850843",
+   "authors": [
+    "statistics|부산대학교|이동혁",
+    "statistics|부산대학교|양호진"
+   ]
+  },
+  {
+   "title_or_doi": "10.37727/jkdas.2026.28.2.603",
+   "year": 2026,
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003331612",
+   "authors": [
+    "statistics|부산대학교|이동혁",
+    "statistics|부산대학교|김민우"
+   ]
+  },
+  {
+   "title_or_doi": "Constructing Simultaneous Confidence Intervals for the Difference of Proportions from Multivariate Binomial Distributions",
+   "year": 2009,
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001321205",
+   "authors": [
+    "statistics|대구가톨릭대학교|김대학",
+    "statistics|수원대학교|정형철"
+   ]
+  },
+  {
+   "title_or_doi": "Measurement Error Model with Skewed Normal Distribution",
+   "year": 2013,
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001839995",
+   "authors": [
+    "statistics|성신여자대학교|박만식",
+    "statistics|충북대학교|허태영",
+    "statistics|한양대학교|최정순"
+   ]
+  },
+  {
+   "title_or_doi": "Understanding the semantic change of Hangeul using word embedding",
+   "year": 2021,
+   "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002732570",
+   "authors": [
+    "statistics|동국대학교|이영섭",
+    "statistics|중앙대학교|임창원"
    ]
   }
  ],
@@ -115387,6 +115451,740 @@
      ]
     ]
    }
+  ],
+  "statistics|원광대학교|백종일": [
+   {
+    "year": 2009,
+    "title": "On the strong law of large numbers for weighted sums of arrays of rowwise negatively dependent random variables",
+    "author": "백종일",
+    "source": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001356144",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "서혜영",
+      []
+     ],
+     [
+      "Gil-Hwan Lee",
+      []
+     ],
+     [
+      "최정열",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2014,
+    "title": "THEORETICAL DEPENDENCE CONCEPTS FOR STOCHASTIC PROCESSES",
+    "author": "백종일",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001845950",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "Kim So Youn",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2017,
+    "title": "ON THE ORDERING OF ASYMPTOTIC PAIRWISE NEGATIVELY DEPENDENT STRUCTURE OF STOCHASTIC PROCESSES",
+    "author": "백종일",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002263516",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "SO YOUN KIM",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2016,
+    "title": "On Logistic Regression Analysis Using Propensity Score Matching",
+    "author": "백종일",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002180141",
+    "evidence": "profile_citation",
+    "coauthors": [
+     [
+      "SO YOUN KIM",
+      []
+     ]
+    ]
+   }
+  ],
+  "statistics|부산대학교|이동혁": [
+   {
+    "year": 2022,
+    "title": "Logistic regression model and Application using Functional Data Method",
+    "author": "이동혁",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002850843",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.pusan.ac.kr/stat/4796/subview.do",
+    "affiliation": "부산대학교 통계학과",
+    "coauthors": [
+     [
+      "강경준",
+      [
+       "부산대학교 통계학과"
+      ]
+     ],
+     [
+      "양호진",
+      [
+       "부산대학교"
+      ]
+     ]
+    ],
+    "basis": "collaboration",
+    "doi": "https://doi.org/10.37727/jkdas.2022.24.3.971",
+    "collaboration_source": "https://scholar2.pusan.ac.kr/researchers/01a1906d-3c14-7327-8d2b-c8f7a5e764ea"
+   },
+   {
+    "year": 2026,
+    "title": "Effects of Distributional Assumptions in Stochastic Frontier Models on Efficiency-Based Unit Targeting",
+    "author": "이동혁",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003331612",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.pusan.ac.kr/stat/4796/subview.do",
+    "affiliation": "부산대학교",
+    "coauthors": [
+     [
+      "김민우",
+      [
+       "부산대학교"
+      ]
+     ]
+    ],
+    "basis": "collaboration",
+    "doi": "https://doi.org/10.37727/jkdas.2026.28.2.603",
+    "collaboration_source": "https://scholar2.pusan.ac.kr/researchers/01a1906d-3c14-7327-8d2b-c8f7a5e764ea"
+   }
+  ],
+  "statistics|부산대학교|양호진": [
+   {
+    "year": 2022,
+    "title": "Logistic regression model and Application using Functional Data Method",
+    "author": "양호진",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002850843",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.pusan.ac.kr/stat/4796/subview.do",
+    "affiliation": "부산대학교",
+    "coauthors": [
+     [
+      "이동혁",
+      [
+       "부산대학교 통계학과"
+      ]
+     ],
+     [
+      "강경준",
+      [
+       "부산대학교 통계학과"
+      ]
+     ]
+    ],
+    "basis": "collaboration",
+    "doi": "https://doi.org/10.37727/jkdas.2022.24.3.971",
+    "collaboration_source": "https://scholar2.pusan.ac.kr/researchers/01a1906a-eb51-72cf-953b-bd8e5c43d6d9"
+   }
+  ],
+  "statistics|국립부경대학교|최지은": [
+   {
+    "year": 2023,
+    "title": "Simulation for Power Efficiency Optimization of Air Compressor Using Machine Learning Ensemble",
+    "author": "최지은",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003029633",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.pknu.ac.kr/stat/272",
+    "affiliation": "부경대학교 통계·데이터사이언스",
+    "coauthors": [
+     [
+      "김주헌",
+      [
+       "부산대학교  통계학과"
+      ]
+     ],
+     [
+      "장문수",
+      [
+       "부산대학교  통계학과"
+      ]
+     ],
+     [
+      "허요섭",
+      [
+       "한국과학기술정보연구원"
+      ]
+     ],
+     [
+      "정현상",
+      [
+       "한국과학기술정보연구원"
+      ]
+     ],
+     [
+      "박소영",
+      [
+       "부산대학교  통계학과"
+      ]
+     ]
+    ],
+    "basis": "department"
+   }
+  ],
+  "statistics|한양대학교(ERICA)|정혜영": [
+   {
+    "year": 2024,
+    "title": "Uncertainty Quantification from time series image encoding in finance",
+    "author": "정혜영",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003051977",
+    "evidence": "profile_citation",
+    "anchor": "https://mds.hanyang.ac.kr/member/member.php?ptype=list&code=member&category=7&code_page=member",
+    "affiliation": "한양대학교 ERICA 수리데이터사이언스학과",
+    "coauthors": [
+     [
+      "윤영인",
+      [
+       "한양대학교 일반대학원 응용수학과"
+      ]
+     ],
+     [
+      "양준성",
+      [
+       "한양대학교 ERICA 수리데이터사이언스학과"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.5391/JKIIS.2024.34.1.8"
+   }
+  ],
+  "statistics|연세대학교|진익훈": [
+   {
+    "year": 2024,
+    "title": "Development of an AI Model to Determine the Relationship between Cerebrovascular Disease and the Work Environment as well as Analysis of Consistency with Expert Judgment",
+    "author": "진익훈",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003126955",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.yonsei.ac.kr/stat/faculty/f_current.do",
+    "affiliation": "연세대학교 응용통계학과",
+    "coauthors": [
+     [
+      "오주연",
+      [
+       "연세대학교 일반대학원 보건학과"
+      ]
+     ],
+     [
+      "유기봉",
+      [
+       "연세대학교 보건행정학부"
+      ]
+     ],
+     [
+      "윤병윤",
+      [
+       "연세대학교 의과대학 예방의학교실"
+      ]
+     ],
+     [
+      "심주호",
+      [
+       "연세대학교 의과대학 예방의학교실"
+      ]
+     ],
+     [
+      "박희주",
+      [
+       "연세대학교 일반대학원 보건학과"
+      ]
+     ],
+     [
+      "이종민",
+      [
+       "연세대학교 보건대학원 산업보건전공"
+      ]
+     ],
+     [
+      "이지안",
+      [
+       "연세대학교 일반대학원 보건학과"
+      ]
+     ],
+     [
+      "윤진하",
+      [
+       "연세대학교 의과대학 예방의학교실"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.15269/JKSOEH.2024.34.3.202"
+   }
+  ],
+  "statistics|국립부경대학교|엄태웅": [
+   {
+    "year": 2024,
+    "title": "Over-Sampling Comparative Study for Imbalanced Data Classification",
+    "author": "엄태웅",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003146282",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.pknu.ac.kr/stat/272",
+    "affiliation": "부경대학교 정보융합대학 통계 데이터사이언스",
+    "coauthors": [
+     [
+      "정병준",
+      [
+       "국립부경대학교"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.22886/jkos.2024.29.4.101"
+   }
+  ],
+  "statistics|경상국립대학교|김동욱": [
+   {
+    "year": 2025,
+    "title": "Development of a Total Dietary Score Indicator and Its Association with Mental Health Among Korean Adolescents: Based on the 18th-20th (2022-2024) Korea Youth Risk Behavior Survey",
+    "author": "김동욱",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003271338",
+    "evidence": "profile_citation",
+    "anchor": "https://www.gnu.ac.kr/stat/pi/prfsr/selectPrfsrIntrdView.do?mi=4822&ctgrySn=1415",
+    "affiliation": "경상국립대학교 정보통계학과",
+    "coauthors": [
+     [
+      "류성윤",
+      [
+       "경상국립대학교 정보통계학과"
+      ]
+     ],
+     [
+      "최서윤",
+      [
+       "경상국립대학교 정보통계학과"
+      ]
+     ]
+    ],
+    "basis": "department",
+    "doi": "https://doi.org/10.21032/jhis.2025.50.4.382"
+   }
+  ],
+  "statistics|부산대학교|김민우": [
+   {
+    "year": 2026,
+    "title": "Effects of Distributional Assumptions in Stochastic Frontier Models on Efficiency-Based Unit Targeting",
+    "author": "김민우",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003331612",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.pusan.ac.kr/stat/4796/subview.do",
+    "affiliation": "부산대학교",
+    "coauthors": [
+     [
+      "이동혁",
+      [
+       "부산대학교"
+      ]
+     ]
+    ],
+    "basis": "collaboration",
+    "doi": "https://doi.org/10.37727/jkdas.2026.28.2.603",
+    "collaboration_source": "https://scholar2.pusan.ac.kr/researchers/01a1906d-e08d-7990-8d8e-c19d0e650f3c"
+   }
+  ],
+  "statistics|전남대학교|나명환": [
+   {
+    "year": 2026,
+    "title": "Effects of Particulate Air Pollution and Meteorological Factors on Paddy Rice Yield in Korea",
+    "author": "나명환",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003372781",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.jnu.ac.kr/stat/20691/subview.do",
+    "affiliation": "전남대학교 AI융합대학 빅데이터융합학과",
+    "coauthors": [
+     [
+      "강소라",
+      [
+       "전남대학교 수학/통계학과"
+      ]
+     ],
+     [
+      "윤상후",
+      [
+       "전남대학교"
+      ]
+     ]
+    ],
+    "basis": "department"
+   }
+  ],
+  "statistics|서울대학교|이권상": [
+   {
+    "year": 2024,
+    "title": "Analyzing the causal impact of streaming service usage on IPTV viewing",
+    "source": "https://causal.snu.ac.kr/assets/cv/kwonsang-lee-cv.pdf#page=2",
+    "evidence": "profile_citation",
+    "author": "Lee, K.",
+    "coauthors": [
+     [
+      "Jung, D.",
+      []
+     ],
+     [
+      "Yoon, Y.",
+      []
+     ]
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "A nonparametric binomial likelihood approach for causal inference in instrumental variable models",
+    "source": "https://causal.snu.ac.kr/assets/cv/kwonsang-lee-cv.pdf#page=2",
+    "evidence": "profile_citation",
+    "author": "Lee, K.",
+    "coauthors": [
+     [
+      "Bhattacharya, B. B.",
+      []
+     ],
+     [
+      "Qin, J.",
+      []
+     ],
+     [
+      "Small, D. S.",
+      []
+     ]
+    ]
+   }
+  ],
+  "statistics|인하대학교|이경원": [
+   {
+    "year": 2026,
+    "title": "Posterior Contraction for Sparse Neural Networks in Besov Spaces with Intrinsic Dimensionality",
+    "source": "https://kw-lee.github.io/cv.pdf#page=2",
+    "evidence": "profile_citation",
+    "author": "K. Lee",
+    "coauthors": [
+     [
+      "L. Lin",
+      []
+     ],
+     [
+      "J. Park",
+      []
+     ],
+     [
+      "S. Jeong",
+      []
+     ]
+    ]
+   }
+  ],
+  "statistics|성균관대학교|김찬민": [
+   {
+    "year": 2025,
+    "title": "bartcs: Bayesian Additive Regression Trees for Confounder Selection in R",
+    "source": "https://lit777.github.io/CV_ChanminKim.pdf#page=4",
+    "evidence": "profile_citation",
+    "author": "Kim, C.",
+    "coauthors": [
+     [
+      "Yoo, Y.",
+      []
+     ]
+    ]
+   }
+  ],
+  "statistics|숙명여자대학교|여인권": [
+   {
+    "year": 2004,
+    "title": "An estimation of VaR under price limits",
+    "author": "여인권",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001130768",
+    "evidence": "profile_citation",
+    "anchor": "https://sunheon.sookmyung.ac.kr/sunheon/college/professor.do?articleNo=50282&mode=view&title=%EC%97%AC%EC%9D%B8%EA%B6%8C",
+    "affiliation": "숙명여자대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "박윤숙",
+      [
+       "전남통계청"
+      ]
+     ]
+    ]
+   },
+   {
+    "year": 2014,
+    "title": "An Empirical Characteristic Function Approach to Selecting a Transformation to Normality",
+    "author": "여인권",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001878394",
+    "evidence": "profile_citation",
+    "anchor": "https://sunheon.sookmyung.ac.kr/sunheon/college/professor.do?articleNo=50282&mode=view&title=%EC%97%AC%EC%9D%B8%EA%B6%8C",
+    "affiliation": "숙명여자대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "Richard A. Johnson",
+      [
+       "University of Wisconsin-Madison"
+      ]
+     ],
+     [
+      "XinWei Deng",
+      [
+       "Virginia Tech"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|한국외국어대학교|강기훈": [
+   {
+    "year": 2008,
+    "title": "Numerical Comparison of Nonparametric Method and Parametric Method for the Variogram Estimation",
+    "author": "강기훈",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001247093",
+    "evidence": "profile_citation",
+    "anchor": "https://stat.hufs.ac.kr/profl/stat/83/101/artclView.do",
+    "affiliation": "한국외국어대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "한영숙",
+      [
+       "한국외국어대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|수원대학교|정형철": [
+   {
+    "year": 2009,
+    "title": "Constructing Simultaneous Confidence Intervals for the Difference of Proportions from Multivariate Binomial Distributions",
+    "author": "정형철",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001321205",
+    "evidence": "profile_citation",
+    "anchor": "https://suwon.ac.kr/mainHp/prointro/detail.html?eno=1050009",
+    "affiliation": "수원대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "김대학",
+      [
+       "대구가톨릭대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|대구가톨릭대학교|김대학": [
+   {
+    "year": 2009,
+    "title": "Constructing Simultaneous Confidence Intervals for the Difference of Proportions from Multivariate Binomial Distributions",
+    "author": "김대학",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001321205",
+    "evidence": "profile_citation",
+    "anchor": "https://suwon.ac.kr/mainHp/prointro/detail.html?eno=1050009",
+    "affiliation": "대구가톨릭대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "정형철",
+      [
+       "수원대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|충북대학교|허태영": [
+   {
+    "year": 2013,
+    "title": "Measurement Error Model with Skewed Normal Distribution",
+    "author": "허태영",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001839995",
+    "evidence": "profile_citation",
+    "anchor": "https://sites.google.com/hanyang.ac.kr/jschoi/research",
+    "affiliation": "충북대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "최정순",
+      [
+       "한양대학교"
+      ]
+     ],
+     [
+      "박만식",
+      [
+       "성신여자대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|성신여자대학교|박만식": [
+   {
+    "year": 2013,
+    "title": "Measurement Error Model with Skewed Normal Distribution",
+    "author": "박만식",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001839995",
+    "evidence": "profile_citation",
+    "anchor": "https://sites.google.com/hanyang.ac.kr/jschoi/research",
+    "affiliation": "성신여자대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "허태영",
+      [
+       "충북대학교"
+      ]
+     ],
+     [
+      "최정순",
+      [
+       "한양대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|중앙대학교|성병찬": [
+   {
+    "year": 2016,
+    "title": "A study on parsimonious periodic autoregressive model",
+    "author": "성병찬",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002084760",
+    "evidence": "profile_citation",
+    "anchor": "https://sites.google.com/view/bcseong/research",
+    "affiliation": "중앙대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "이지호",
+      [
+       "중앙대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|동국대학교|이영섭": [
+   {
+    "year": 2021,
+    "title": "Understanding the semantic change of Hangeul using word embedding",
+    "author": "이영섭",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002732570",
+    "evidence": "profile_citation",
+    "anchor": "https://sites.google.com/view/cwlim/research/publications",
+    "affiliation": "동국대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "선현석",
+      [
+       "중앙대학교"
+      ]
+     ],
+     [
+      "임창원",
+      [
+       "중앙대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|고려대학교|구자용": [
+   {
+    "year": 2021,
+    "title": "Nonparametric matrix regression function estimation over symmetric positive definite matrices",
+    "author": "구자용",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002762882",
+    "evidence": "profile_citation",
+    "anchor": "https://kybak90.github.io/publications/",
+    "affiliation": "고려대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "박관영",
+      [
+       "고려대학교"
+      ]
+     ],
+     [
+      "김광래",
+      [
+       "SAS Software Korea Ltd."
+      ]
+     ],
+     [
+      "Kim Peter T.",
+      [
+       "University of Guelph"
+      ]
+     ],
+     [
+      "박창이",
+      [
+       "서울시립대학교"
+      ]
+     ],
+     [
+      "Zhu Hongtu",
+      [
+       "University of North Carolina at Chapel Hill"
+      ]
+     ]
+    ],
+    "doi": "https://doi.org/10.1007/s42952-020-00082-5"
+   }
+  ],
+  "statistics|중앙대학교|임예지": [
+   {
+    "year": 2022,
+    "title": "Clustering non-stationary advanced metering infrastructure data",
+    "author": "임예지",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002823068",
+    "evidence": "profile_citation",
+    "anchor": "https://sites.google.com/site/yaejilim/members",
+    "affiliation": "중앙대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "강동현",
+      [
+       "중앙대학교"
+      ]
+     ]
+    ]
+   }
+  ],
+  "statistics|서울사이버대학교|이종원": [
+   {
+    "year": 2025,
+    "title": "A Study on Generative AI Application Guidelines for Cyber University Students",
+    "author": "이종원",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003258725",
+    "evidence": "profile_citation",
+    "anchor": "https://www.iscu.ac.kr/03_aboutschool/67_02_professor_detail.asp?SeqNo=2675&Sust_Cd=111619",
+    "affiliation": "서울사이버대학교",
+    "basis": "publication",
+    "coauthors": [
+     [
+      "이성태",
+      [
+       "서울사이버대학교"
+      ]
+     ]
+    ],
+    "doi": "https://doi.org/10.22987/jifso.2025.16.3.192"
+   }
   ]
  },
  "neighbor_profiles": {
@@ -116461,6 +117259,71 @@
      "https://www.ambujtewari.com/research/trauger24sequence.pdf#page=1"
     ],
     "note": "Michigan 통계학과 졸업생 명단에서 지도교수를, 연구자 프로필에서 홍기혁의 시작 연도를 확인했다. 2023년 대학원 수업조교 기록과 2024년 지도교수와의 공동논문을 통해 재학 시기를 대조했다. 상대의 입학일과 개별 지도 시점은 미확인이다."
+   }
+  ],
+  "statistics|서울대학교|이권상": [
+   {
+    "name": "Edward H. Kennedy",
+    "advisor": "Dylan S. Small",
+    "periods": [
+     [
+      2012,
+      2017
+     ],
+     [
+      2012,
+      2016
+     ]
+    ],
+    "research": "복잡한 모수에 대한 이중강건 인과추론",
+    "sources": [
+     "https://causal.snu.ac.kr/assets/cv/kwonsang-lee-cv.pdf#page=1",
+     "https://www.ehkennedy.com/uploads/5/8/4/5/58450265/cv.pdf#page=1",
+     "https://statistics.wharton.upenn.edu/profile/dsmall/"
+    ],
+    "note": "두 사람의 이력서에서 펜실베이니아대 박사과정 연도와 지도교수를 확인했다. 전공 과정은 서로 다르다."
+   },
+   {
+    "name": "Samuel D. Pimentel",
+    "advisor": "Dylan S. Small",
+    "periods": [
+     [
+      2012,
+      2017
+     ],
+     [
+      2012,
+      2017
+     ]
+    ],
+    "research": "관찰연구의 매칭과 숨은 편향에 대한 민감도 분석",
+    "sources": [
+     "https://causal.snu.ac.kr/assets/cv/kwonsang-lee-cv.pdf#page=1",
+     "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/01/Sam_Pimentel_Resume_web_3.pdf#page=1",
+     "https://stat-www.berkeley.edu/~spi/Sam_Pimentel_CV.pdf#page=1"
+    ],
+    "note": "재학 당시 이력에서 입학 시기와 공동지도교수를 확인하고, 이후 이력서에서 실제 학위 연도를 대조했다."
+   },
+   {
+    "name": "Bikram Karmakar",
+    "advisor": "Dylan S. Small",
+    "periods": [
+     [
+      2012,
+      2017
+     ],
+     [
+      2014,
+      2019
+     ]
+    ],
+    "research": "관찰연구와 사회과학·공공정책 분야의 인과추론",
+    "sources": [
+     "https://causal.snu.ac.kr/assets/cv/kwonsang-lee-cv.pdf#page=1",
+     "https://people.clas.ufl.edu/bkarmakar/files/2023/10/cv11bk_22b.pdf#page=1",
+     "https://pages.stat.wisc.edu/~bkarmakar/cv/Bikram_Karmakar_CV.pdf#page=7"
+    ],
+    "note": "상대의 학위와 지도교수는 본인 이력서에서 확인했다. 시작은 박사과정 중 와튼스쿨 통계학과 조교 이력이 확인되는 2014년으로 잡았다. 실제 입학일과 지도 시작일은 미확인이다."
    }
   ]
  },
