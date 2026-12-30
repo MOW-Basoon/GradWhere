@@ -1,0 +1,11 @@
+[
+  {
+    "from": "U07",
+    "relation": "공저",
+    "to": "U04",
+    "year": 2019,
+    "source": "https://pure.uos.ac.kr/en/publications/regularized-boxplot-via-convex-clustering/",
+    "evidence": "논문 저자 목록에 두 연구자가 함께 있다. 여러 집단의 상자그림과 군집화에 관한 연구다.",
+    "doi": "10.1080/00949655.2019.1576045"
+  }
+]

@@ -1,10 +1,20 @@
 # StatKG · 통계학과 대학원 탐색
 
-**팀 공통본** · [실습 노트북](StatKG_Lab.ipynb) · [공통 데이터](data/StatKG.json)
+**팀 공통본** · [발표용 사례와 분업안](PRESENTATION.md) · [실습 노트북](StatKG_Lab.ipynb) · [공통 데이터](data/StatKG.json) · [연구자 연결 근거](data/links.json)
+
+저장소 전체를 받아 폴더 안에서 실행한다. 터미널에서는 별도 설치 없이 다음 명령으로 비교할 수 있다.
+
+```sh
+python -X utf8 statkg.py --field 생존분석 --course 시계열분석 --term 2026-1
+python -X utf8 statkg.py --field 다단계지식그래프추론 --course 통계계산 --term 2025-2
+python -X utf8 -m unittest -v
+```
+
+첫 예시는 같은 학과 다른 교수의 수업을 찾는다. 둘째는 [공동논문 한 편](https://pure.uos.ac.kr/en/publications/regularized-boxplot-via-convex-clustering/)으로 확인한 두 연구자의 연결을 추가한다. 이웃의 연구 주제 중 원래 후보와 겹치지 않는 주제만 표시한다. 논문에 쓰인 방법과 이웃 개인의 연구 주제는 서로 다르다. 표본 전체를 조사한 공저망은 아니다.
 
 1. VS Code에서 처음에는 ‘Git: Clone’으로 이 저장소를 복제하고 그 폴더를 연다. 이후에는 작업 전에 변경을 저장하고 `main`에서 `git pull --ff-only`를 실행한다.
 2. `StatKG_Lab.ipynb`를 열고 Python 3.10 이상 커널에서 전체 실행한다. 로컬 Python의 표준 라이브러리로 검색하며 GPU가 필요 없다.
-3. `git rev-parse --short HEAD`와 첫 출력의 데이터 버전을 비교한다. 팀에서 같은 버전을 쓸 때 두 값이 각각 일치해야 한다. 데이터 변경은 `data/StatKG.json` 한 곳에 반영하고 다시 실행한다.
+3. 조원끼리 `git rev-parse --short HEAD`의 결과를 맞춘 뒤, 첫 출력의 데이터 버전도 서로 대조한다. 기본 자료는 `data/StatKG.json`, 연구자 관계는 `data/links.json`에서 바꾼다. 변경을 받은 뒤에는 커널을 다시 시작하고 전체 실행한다.
 4. 수정할 때는 새 브랜치에서 작업한다. 노트북 실행 결과를 지운 뒤 PR을 올리고, 병합되면 나머지 팀원이 다시 최신본을 받는다.
 
 공개 표본은 8개교 81개 교수 ID와 339개 관계를 포함한다. 실명은 ID로 바꿨지만 공개 출처를 따라가면 인물을 확인할 수 있다. 강의 자료는 일부 학교만 있고 학부 강의도 포함돼 있다. 학교별 정식 대학원 편람과 지도 가능 여부는 추가 확인이 필요하다. 각 사실의 출처는 JSON의 sources에 있다. MIT는 프로젝트 코드와 문서에 적용하며 외부 자료의 권리는 각 출처에 있다.

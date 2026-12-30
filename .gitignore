@@ -11,3 +11,4 @@ private/
 *.pdf
 !/StatKG_Lab.ipynb
 !/data/StatKG.json
+!/data/links.json
