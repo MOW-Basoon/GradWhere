@@ -10,7 +10,7 @@ class GradWhereTests(unittest.TestCase):
                 continue
             a, b = [read(folder.name, v) for v in ("basic", "expanded")]
             self.assertEqual(a["field"], folder.name)
-            self.assertEqual(set(b) - set(a), {"experience", "papers"})
+            self.assertEqual(set(b) - set(a), {"experience", "papers", "network", "cv", "neighbor_profiles"})
             for k in a:
                 if k != "relations":
                     self.assertEqual(a[k], b[k])
@@ -19,6 +19,16 @@ class GradWhereTests(unittest.TestCase):
                 self.assertEqual(len({x["id"] for x in a[key]}), len(a[key]))
             ids = {x["id"] for x in a["faculty"]}
             self.assertTrue(set(b["experience"]) <= ids)
+            self.assertTrue(set(b["network"]) <= ids)
+            self.assertTrue(set(b["cv"]) <= ids)
+            for entries in b["network"].values():
+                for record in entries:
+                    self.assertIn(record["evidence"], {"profile_doi", "profile_citation"})
+                    self.assertTrue(record["coauthors"])
+                    self.assertTrue(record["title"])
+                    self.assertRegex(record["source"], "^https://")
+                    if record["evidence"] != "profile_citation":
+                        self.assertRegex(record["doi"], "^https://doi.org/10[.]")
             for t in a["faculty"]:
                 self.assertRegex(t["source"], "^https://")
                 self.assertNotIn("doctorate", t)
@@ -51,6 +61,25 @@ class GradWhereTests(unittest.TestCase):
             self.assertIn(neighbor, [t["name"] for t in b["neighbors"]])
             self.assertNotIn(neighbor, [t["name"] for t in b["faculty"]])
 
+    def test_advisors(self):
+        for field in ("statistics", "sociology"):
+            g = read(field, "expanded")
+            for uid, profiles in g["neighbor_profiles"].items():
+                for person in profiles:
+                    self.assertIn(person["name"], g["experience"][uid][person["relation"]])
+                    for key in ("source", "relation_source"):
+                        self.assertRegex(person[key], "^https://")
+        for version in ("basic", "expanded"):
+            result = packet(read("statistics", version), "서울대학교", "위상자료분석", "통계적 기계학습")
+            sample = ROOT.parent / "examples" / "advisor" / f"{version}.json"
+            self.assertEqual(result, json.loads(sample.read_text(encoding="utf8")))
+            if version == "basic":
+                self.assertNotIn("neighbor_profiles", result)
+        self.assertEqual(list(result["neighbor_profiles"]), ["statistics|서울대학교|김지수"])
+        people = result["neighbor_profiles"]["statistics|서울대학교|김지수"]
+        self.assertIn("Larry Wasserman", [p["name"] for p in people])
+        self.assertTrue(any(p["curriculum"] for p in result["programs"]))
+
     def test_all_observed_queries(self):
         from evidence_check import measure
         for folder in ROOT.iterdir():
@@ -60,6 +89,21 @@ class GradWhereTests(unittest.TestCase):
                 self.assertLessEqual(neighbors, added)
                 self.assertLessEqual(added, total)
                 self.assertLessEqual(missing, total)
+
+    def test_academic_path(self):
+        q = ("이화여자대학교", "근접인과추론", "생존분석")
+        a, b = [packet(read("statistics", v), *q) for v in ("basic", "expanded")]
+        self.assertEqual(a, {k: b[k] for k in a})
+        uid = "statistics|이화여자대학교|유명훈"
+        self.assertIn("Xu Shi", b["experience"][uid]["postdoc_mentors"])
+        self.assertTrue(any(name == "Xu Shi" and "University of Michigan" in affiliations
+                            for work in b["network"][uid] for name, affiliations in work["coauthors"]))
+
+    def test_candidates_stay_out_of_packets(self):
+        result = packet(read("statistics", "expanded"), "서울대학교", "", "")
+        self.assertTrue(result["network"])
+        self.assertFalse(any(p["evidence"] == "author_affiliation"
+                             for works in result["network"].values() for p in works))
 
     def test_no_inferred_neighbors(self):
         p = packet(read("statistics", "expanded"), "서울대학교", "일치하지않는검색어", "고급생존분석")
