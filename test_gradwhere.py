@@ -11,7 +11,7 @@ class GradWhereTests(unittest.TestCase):
             a, b = [read(folder.name, v) for v in ("basic", "expanded")]
             self.assertEqual(a["field"], folder.name)
             self.assertEqual(set(b) - set(a), {"experience", "papers", "network", "cv", "neighbor_profiles", "peers",
-                                              "chair_peers", "lineage"})
+                                              "chair_peers", "lineage", "thesis_rules"})
             for k in a:
                 if k != "relations":
                     self.assertEqual(a[k], b[k])
@@ -163,12 +163,17 @@ class GradWhereTests(unittest.TestCase):
                         self.assertIn(p["advisor"], graph["experience"][key]["advisors"])
                     self.assertTrue(any(q["faculty_id"] == uid and q["advisor"] == p["advisor"]
                                         for q in graph["lineage"][other]))
-                    self.assertEqual(p["overlap"], any(
-                        q.get("faculty_id") == other and p["advisor"] == q["advisor"]
-                        for q in graph["peers"].get(uid, [])))
+                    self.assertNotIn("overlap", p)
+            from triples import shared_advisors
+            links = {(uid, p["advisor"], p["faculty_id"]) for uid, people in graph["lineage"].items() for p in people}
+            self.assertEqual(links, shared_advisors(graph["experience"]))
+            for uid, people in graph["peers"].items():
+                for p in people:
+                    if "faculty_id" in p:
+                        self.assertIn((uid, p["advisor"], p["faculty_id"]), links)
         g = read("statistics", "expanded")
         k = "statistics|성균관대학교|이근백"
-        self.assertFalse(g["lineage"][k][0]["overlap"])
+        self.assertTrue(g["lineage"][k])
         self.assertNotIn(k, g["peers"])
 
     def test_distinct_committee_evidence(self):
@@ -253,8 +258,7 @@ class GradWhereTests(unittest.TestCase):
         a, b = [packet(read("statistics", v), *query) for v in ("basic", "expanded")]
         self.assertNotIn("lineage", a)
         k = "statistics|동국대학교|박주현"
-        self.assertTrue(any(p["faculty_id"].endswith("|정연승") and p["overlap"]
-                            for p in b["lineage"][k]))
+        self.assertTrue(any(p["faculty_id"].endswith("|정연승") for p in b["lineage"][k]))
         self.assertTrue(any(p["name"] == "Yeonseung Chung" and p["periods"] == [[2005, 2008]] * 2
                             for p in b["peers"][k]))
 
@@ -277,8 +281,9 @@ class GradWhereTests(unittest.TestCase):
                 else:
                     count = sum(1 for uid, people in graph["peers"].items()
                                 for person in people if "faculty_id" not in person or uid < person["faculty_id"])
-                    self.assertEqual(sum("시기 중첩" in row[0] and "미확인" not in row[0]
-                                         for row in records), count)
+                    self.assertEqual(sum(row[0] == "박사과정 시기 중첩" for row in records), count)
+                    self.assertEqual(sum(row[0] == "같은 지도교수" for row in records),
+                                     sum(map(len, graph["lineage"].values())) // 2)
                     self.assertEqual(sum("위원장" in row[0] for row in records),
                                      sum(map(len, graph["chair_peers"].values())))
                     self.assertTrue(all(row[-1].startswith("https://") for row in records))
@@ -300,6 +305,142 @@ class GradWhereTests(unittest.TestCase):
             self.assertTrue(any(p["curriculum"] for p in result["programs"]))
             self.assertEqual("peers" in result, version == "expanded")
 
+    def test_open_world_guidance(self):
+        for field in ("statistics", "sociology"):
+            for version in ("basic", "expanded"):
+                result = packet(read(field, version), "없는학교", "없는주제", "")
+                self.assertIn("기록이 없는 연결은 없는 관계가 아니라 모르는 관계다", result["guidance"])
+
+    def test_likely_advisors_stay_separate(self):
+        from triples import shared_advisors, triples
+        for field in ("statistics", "sociology"):
+            for record in read(field, "expanded")["experience"].values():
+                members = {name for name, _ in record.get("committee_members", [])}
+                for guess in record.get("likely_advisors", []):
+                    self.assertIn(guess["name"], members)
+                    self.assertNotIn(guess["name"], record.get("advisors", []))
+                    self.assertTrue(guess["papers"])
+                    self.assertGreaterEqual(len(set(guess["sources"])), 2)
+                    if "rule" in guess:
+                        self.assertIn(guess["rule"], {r["id"] for r in read(field, "expanded")["thesis_rules"]})
+        guess = {"name": "C", "papers": ["논문"], "sources": ["https://a.example", "https://b.example"]}
+        record = {"committee_members": [["C", "https://a.example"]], "likely_advisors": [guess]}
+        self.assertFalse(shared_advisors({"A": record, "B": record}))
+        graph = dict(sources={}, programs=[], faculty=[], neighbor_profiles={}, experience={"A": record})
+        self.assertEqual({row[1] for row in triples(graph)}, {"hasCommitteeMember", "likelyAdvisor"})
+
+    def test_thesis_rules(self):
+        from triples import triples
+        rules = read("statistics", "expanded")["thesis_rules"]
+        self.assertEqual(rules, read("sociology", "expanded")["thesis_rules"])
+        self.assertEqual(len({r["id"] for r in rules}), len(rules))
+        for r in rules:
+            self.assertTrue(r["school"] and r["scope"] and r["clause"] and r["in_force"] and r["quote"])
+            self.assertGreaterEqual(r["min_members"], 2)
+            self.assertIn(r["advisor_included"], (True, False, None))
+            self.assertIn(r["advisor_may_chair"], (True, False, None))
+            self.assertIn(r["advisor_is_chair"], (True, None))
+            if r["advisor_is_chair"]:
+                self.assertIs(r["advisor_may_chair"], True)
+            # Hanyang serves this page over http only.
+            self.assertRegex(r["source"], r"^https://|^http://www\.sgs\.hanyang\.ac\.kr/")
+        graph = dict(sources={}, programs=[], faculty=[], thesis_rules=rules)
+        rows = {row[:3] for row in triples(graph)}
+        for r in rows:
+            self.assertNotIn(None, r)
+        for r in rules:
+            stated = {row[1] for row in rows if row[0] == r["id"]}
+            self.assertEqual("advisorMayChair" in stated, r["advisor_may_chair"] is not None)
+
+    def test_counseling_pages(self):
+        import re
+        from build_guide import ASK, OUT, RAW, build
+        pages = build()
+        self.assertEqual(set(pages), {p.relative_to(OUT).as_posix() for p in OUT.glob("*/*.md")})
+        for name, text in pages.items():
+            self.assertEqual(text, (OUT / name).read_text(encoding="utf8"), name)
+            self.assertLess(len(text.encode("utf8")), 60000, name)
+            for target in re.findall(re.escape(RAW) + r"guide/([^>)]+)", text):
+                self.assertIn(target, pages)
+            if name.endswith("-1.md"):
+                # Stage 1 must not reveal anyone beyond the professor.
+                self.assertIn(ASK, text)
+                self.assertIn(name.replace("-1.md", "-2.md"), text)
+                self.assertNotRegex(text.replace(ASK, ""), "지도교수|공동연구자|박사 이력|함께 배운")
+        listed = {t["school"] for f in ("statistics", "sociology") for t in read(f, "basic")["faculty"]
+                  if not t.get("period")}
+        titles = {text.split(" · ")[0][2:] for name, text in pages.items() if name.endswith("-1.md")}
+        self.assertLessEqual(listed, titles)
+
+    def test_counseling_entry_points(self):
+        root = ROOT.parent
+        guide = (root / "AGENTS.md").read_text(encoding="utf8")
+        self.assertLess(guide.index("## 1단계"), guide.index("## 2단계"))
+        self.assertIn("답을 기다린다", guide)
+        for name in ("CLAUDE.md", "GEMINI.md"):
+            self.assertEqual((root / name).read_text(encoding="utf8"), "@AGENTS.md\n")
+        for name in ("README.md", "llms.txt"):
+            self.assertIn("/main/AGENTS.md", (root / name).read_text(encoding="utf8"))
+
+    def test_offerings(self):
+        for field in ("statistics", "sociology"):
+            basic, expanded = read(field, "basic"), read(field, "expanded")
+            self.assertEqual(basic["offerings"], expanded["offerings"])
+            faculty = {t["id"]: t for t in basic["faculty"]}
+            programs = {p["id"]: p for p in basic["programs"]}
+            keys = set()
+            for o in basic["offerings"]:
+                key = (o["school"], o["level"], o["title"], tuple(sorted(o["instructors"])))
+                self.assertNotIn(key, keys)
+                keys.add(key)
+                self.assertTrue(o["title"] and o["instructors"] and o["sources"])
+                self.assertIn(o["level"], {"대학원", "학부", "미확인"})
+                for term in o["terms"]:
+                    self.assertRegex(term, r"^20\d\d-(1|2|여름|겨울)$")
+                for uid in o["faculty"]:
+                    self.assertEqual(faculty[uid]["school"], o["school"])
+                for pid in o["programs"]:
+                    self.assertEqual(programs[pid]["institution"], o["school"])
+                    self.assertEqual("대학원" in programs[pid]["kind"], o["level"] == "대학원")
+                for url in o["sources"]:
+                    self.assertRegex(url, "^https?://")
+
+    def test_offering_without_term_makes_no_term_edge(self):
+        from triples import triples
+        o = dict(school="A대", level="대학원", title="통계", instructors=["가"], faculty=[], programs=[],
+                 terms=[], sources=["https://a.example"])
+        graph = dict(sources={}, programs=[], faculty=[], offerings=[o])
+        self.assertEqual([(row[1], row[2].rpartition("|")[2]) for row in triples(graph)], [("taughtBy", "가")])
+
+    def test_design_record(self):
+        from triples import SCHEMA
+        text = (ROOT.parent / "DESIGN.md").read_text(encoding="utf8")
+        for relation in ("hasAdvisor", "sharesAdvisor", "doctoralPeriodOverlaps", "hasCommitteeMember",
+                         "likelyAdvisor", "hasThesisRule", "advisorOnCommittee", "advisorMayChair", "advisorIsChair", "minCommitteeSize",
+                         "taughtBy", "openedIn", "openFor"):
+            self.assertIn(relation, SCHEMA)
+            self.assertIn(relation, text)
+        from build_guide import rules_page
+        self.assertEqual(rules_page(), (ROOT.parent / "THESIS_RULES.md").read_text(encoding="utf8"))
+
+    def test_triples(self):
+        import csv
+        import io
+        from triples import SCHEMA, clean, table, triples
+        for field in ("statistics", "sociology"):
+            basic, expanded = read(field, "basic"), read(field, "expanded")
+            small, large = ({clean(row) for row in triples(g)} for g in (basic, expanded))
+            self.assertLess(small, large)
+            self.assertLessEqual({r for _, r, _ in large}, set(SCHEMA))
+            text = table(basic, expanded)
+            self.assertEqual(text, (ROOT / field / "triples.csv").read_text(encoding="utf8"))
+            records = list(csv.DictReader(io.StringIO(text)))
+            self.assertEqual(len(records), len(large))
+            for row in records:
+                self.assertTrue(row["head"] and row["tail"])
+                self.assertRegex(row["근거"], "^https?://")
+                self.assertEqual(row["방식"] == "추론", row["relation"] in ("sharesAdvisor", "likelyAdvisor"))
+
     def test_school_index(self):
         from faculty_coverage import school_index
         graphs = [read(f, "expanded") for f in ("statistics", "sociology")]
@@ -319,3 +460,180 @@ class GradWhereTests(unittest.TestCase):
                     names = [peer["name"] for peer in result.get("peers", {}).get(key, [])]
                     self.assertEqual(names, ["Sang Won Han"] if version == "expanded" else [])
                 self.assertTrue(any(p["curriculum"] for p in result["programs"]))
+
+    def test_links_hold_no_staff_numbers(self):
+        """Check every published text file, not only the graphs. Commit metadata needs a separate check."""
+        import re
+        root = ROOT.parent
+        numbered = re.compile(r"[?&;](?:empNo|emp_no|emplNo|empl_no|eno|p_no|professorCode)=\d+(?![\w%])"
+                              r"|mju\.ac\.kr/profsrIntrcn/\w+/\d+/\d+|cju\.ac\.kr/profl/\w+/\d+/\d+")
+        mail = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[A-Za-z]{2,}")
+        files = [p for p in root.rglob("*") if p.is_file() and ".git" not in p.relative_to(root).parts
+                 and p.suffix in {".json", ".csv", ".md", ".txt", ".py", ".yml"}]
+        self.assertGreater(len(files), 300)
+        for path in files:
+            text = path.read_text(encoding="utf8")
+            self.assertIsNone(numbered.search(text), path.name)
+            self.assertEqual([m for m in mail.findall(text) if not m.endswith("users.noreply.github.com")], [], path.name)
+        self.assertTrue(numbered.search("https://a.example/view.do?mode=view&empNo=" + "1" * 8))
+        self.assertFalse(numbered.search("https://a.example/faculty.do"))
+
+    def test_each_listed_teacher_makes_one_edge(self):
+        import collections
+        from triples import offering_id, triples
+        for field in ("statistics", "sociology"):
+            graph = read(field, "basic")
+            edges = collections.Counter(row[0] for row in triples(graph) if row[1] == "taughtBy")
+            wrong = [offering_id(o) for o in graph["offerings"] if edges[offering_id(o)] != len(o["instructors"])]
+            self.assertEqual(wrong, [])
+
+    def test_teacher_edges(self):
+        from triples import triples
+        person = dict(id="f|A대|김가나", school="A대", name="김가나", research="", source="https://a.example")
+
+        def taught(title, instructors, faculty):
+            o = dict(school="A대", level="대학원", title=title, instructors=instructors, faculty=faculty, programs=[],
+                     terms=[], sources=["https://a.example"])
+            graph = dict(sources={}, programs=[], faculty=[person], offerings=[o])
+            return [row[2] for row in triples(graph) if row[1] == "taughtBy"]
+        # Spelled differently, partly linked, and not linked at all.
+        self.assertEqual(taught("통계", ["Gana Kim"], [person["id"]]), [person["id"]])
+        both = taught("통계", ["김가나", "이다라"], [person["id"]])
+        self.assertEqual((len(both), both[0]), (2, person["id"]))
+        self.assertTrue(both[1].endswith("|이다라"))
+        self.assertNotEqual(taught("통계", ["이다라"], []), taught("확률", ["이다라"], []))
+
+    def test_coauthors_are_people_listed_once(self):
+        import re
+        from build_guide import spelling
+        group = re.compile(r"associat|universit|institut|society|consorti|committee|investigator|on behalf|academy|council"
+                           r"|\bgroup|학회|대학교|연구소", re.I)
+        for field in ("statistics", "sociology"):
+            for uid, works in read(field, "expanded")["network"].items():
+                for work in works:
+                    names = [name for name, _ in work["coauthors"]]
+                    self.assertEqual(len({spelling(n) for n in names}), len(names), (uid, work["title"]))
+                    for name in names:
+                        self.assertIsNone(group.search(name), name)
+                        self.assertNotRegex(name, r"^[A-Z]{4,}$")
+
+    def test_guide_counts_papers_not_mentions(self):
+        from build_guide import stage2
+        work = dict(title="논문", doi="https://doi.org/10.1/a", source="https://doi.org/10.1/a",
+                    coauthors=[["Julie M. Bugg", []], ["Julie M Bugg", []]])
+        t = dict(id="f|A대|가", school="A대", name="가", research="통계")
+        graph = dict(faculty=[t], papers=[], experience={}, neighbor_profiles={}, peers={}, lineage={}, chair_peers={},
+                     network={t["id"]: [work]}, cv={})
+        text = stage2(graph, "statistics", "A대", "0", [t], {"A대": "0"})
+        self.assertIn("함께 쓴 논문 1편", text)
+        self.assertEqual(text.count("- 공동연구자:"), 1)
+
+    def test_undated_courses_are_not_called_timetable_courses(self):
+        import re
+        from build_guide import LINKS, proofs, stage1
+        for path in (ROOT.parent / "guide").glob("*/*-1.md"):
+            for line in path.read_text(encoding="utf8").splitlines():
+                if line.startswith("시간표에서 확인한 수업"):
+                    self.assertNotIn("학기 미확인", line, path.name)
+                    self.assertIn("출처1", line)
+                if line.startswith("담당 과목으로만 적힌 수업"):
+                    self.assertNotRegex(re.sub(r"<[^>]*>", "", line), r"20\d\d-[12]")
+        course = lambda i, terms: dict(school="A대", level="대학원", title=f"과목{i}", instructors=["가"], faculty=[],
+                                       programs=["0-1"], terms=terms, sources=[f"https://a.example/{i}"])
+        many = [course(i, ["2026-1"]) for i in range(LINKS + 2)]
+        text = proofs(many, 30, "statistics")
+        self.assertIn("외 2개", text)
+        self.assertIn("graphs/statistics/courses.json", text)
+        # A course that is not printed must not lend its source.
+        self.assertNotIn(f"/{LINKS + 1}>", proofs(many, 3, "statistics"))
+        program = dict(id="0-1", institution="A대", kind="대학원", major="통계", degree="석사", group="중심", ref=1, curriculum=[])
+        graph = dict(programs=[program], offerings=[course(1, ["2026-1"]), course(2, [])], sources={"1": "https://a.example"},
+                     catalog_date="", profile_date="")
+        dated, stated = [next(x for x in stage1(graph, "statistics", "A대", "0", []).splitlines() if x.startswith(s))
+                         for s in ("시간표에서", "담당 과목으로만")]
+        self.assertTrue("과목1" in dated and "과목2" not in dated)
+        self.assertTrue("과목2" in stated and "과목1" not in stated)
+
+    def test_roster_shows_scope(self):
+        import re
+        from build_guide import flat
+        for field in ("statistics", "sociology"):
+            text = "\n".join(p.read_text(encoding="utf8") for p in (ROOT.parent / "guide" / field).glob("faculty*.md"))
+            rows = {}
+            for line in text.splitlines():
+                if line.startswith("- ["):
+                    rows[line[3:line.index("]")]] = line
+            count = 0
+            for t in read(field, "basic")["faculty"]:
+                if t.get("scope") and not t.get("period") and t["research"].strip():
+                    self.assertRegex(rows[t["school"]], re.escape(t["name"]) + r"\([^;]*\["
+                                     + re.escape(flat(t["scope"])))
+                    count += 1
+            self.assertGreater(count, 50)
+
+    def test_packet_courses_have_their_program(self):
+        for field in ("statistics", "sociology"):
+            graph = read(field, "basic")
+            related = {p["id"] for p in graph["programs"] if p["group"] == "관련 후보"}
+            hidden = 0
+            for school in {o["school"] for o in graph["offerings"]}:
+                result = packet(graph, school, "", "")
+                listed = {p["id"] for p in result["programs"]}
+                self.assertFalse(listed & related)
+                for o in result["offerings"]:
+                    self.assertLessEqual(set(o["programs"]), listed)
+                everything = packet(graph, school, "", "", adjacent=True)["offerings"]
+                self.assertGreaterEqual(len(everything), len(result["offerings"]))
+                hidden += len(everything) - len(result["offerings"])
+            self.assertGreater(hidden, 0)
+
+    def test_stated_advisor_replaces_estimate(self):
+        graph = read("sociology", "expanded")
+        uid = "sociology|포항공과대학교|서지현"
+        e = graph["experience"][uid]
+        self.assertEqual((e["advisors"], e["postdoc_mentors"]), (["Richard A. Abrams"], ["Julie M. Bugg"]))
+        self.assertNotIn("likely_advisors", e)
+        shared = [w for w in graph["network"][uid] if "Richard A. Abrams" in {n for n, _ in w["coauthors"]}]
+        self.assertGreaterEqual(len(shared), 4)
+
+    def test_likely_advisor_rule(self):
+        from likely_advisor import estimate
+        n = lambda **k: {name: [f"{name}{i}" for i in range(c)] for name, c in k.items()}
+        barred = dict(advisor_may_chair=False, advisor_is_chair=None)
+        always = dict(advisor_may_chair=True, advisor_is_chair=True)
+        cases = [(n(A=2), None, None, None), (n(A=3), None, None, "A"), (n(A=3, B=3), None, None, None),
+                 (n(A=4, B=2), None, None, None), (n(A=5, B=2), None, None, "A"), (n(A=4, B=2), "A", None, "A"),
+                 (n(A=9, B=1), "B", None, None), (n(A=9, B=3), "A", barred, "B"), (n(A=9, B=2), "A", barred, None),
+                 (n(A=9), None, barred, None), (n(A=9), None, always, None), (n(A=3, B=1), "A", always, "A"),
+                 (n(A=9, B=1), "B", always, None), ({}, None, None, None)]
+        for papers, chair, rule, expected in cases:
+            self.assertEqual(estimate(papers, chair, rule)[0], expected, (papers, chair, rule))
+        # The same paper listed twice counts once. A rule from another period is not passed in, so the chair stands.
+        self.assertIsNone(estimate({"A": ["x", "x", "y"]})[0])
+        self.assertEqual(estimate(n(A=9, B=3), "A", None)[0], "A")
+
+    def test_documented_numbers(self):
+        import re
+        text = (ROOT.parent / "DATA.md").read_text(encoding="utf8")
+        present = []
+        for field, label in (("statistics", "통계"), ("sociology", "사회학")):
+            g = read(field, "expanded")
+            row = next(x for x in text.splitlines() if re.match(rf"\| {label} \| [\d,]+ \| [\d,]+ \|", x))
+            graduate = [p for p in g["programs"] if "대학원" in p["kind"]]
+            self.assertEqual([int(x.replace(",", "")) for x in row.split("|")[2:-1]], [
+                len(g["programs"]), len(graduate), sum(p["group"] != "관련 후보" for p in graduate),
+                sum(len(p["curriculum"]) for p in g["programs"]), len(g["faculty"]),
+                sum(bool(t["research"].strip()) for t in g["faculty"]),
+                sum(bool(e["doctorate"][0]) for e in g["experience"].values()), len(g["papers"])])
+            current = {t["id"] for t in g["faculty"] if not t.get("period")}
+            taught = {uid for o in g["offerings"] for uid in o["faculty"]}
+            present.append(f"{label} {len(current):,}명 중 {len(current & taught):,}명")
+        self.assertIn(", ".join(present), text)
+
+    def test_counseling_question_depends_on_the_student(self):
+        for name in ("statistics", "sociology"):
+            for path in (ROOT.parent / "guide" / name).glob("*-1.md"):
+                text = path.read_text(encoding="utf8")
+                for phrase in ("되묻지 않고", "다시 묻지 않는다", "아직 말하지 않았다면"):
+                    self.assertIn(phrase, text)
+        self.assertIn("억지로 채우지 않는다", (ROOT.parent / "AGENTS.md").read_text(encoding="utf8"))

@@ -7,7 +7,10 @@ ROOT = Path(__file__).resolve().parent / "graphs"
 
 
 def read(field, variant):
-    return json.loads((ROOT / field / f"{variant}.json").read_text(encoding="utf8"))
+    """Both variants share one course file, so their offerings can never differ."""
+    graph, offerings = (json.loads((ROOT / field / f"{name}.json").read_text(encoding="utf8"))
+                        for name in (variant, "courses"))
+    return {**graph, "offerings": offerings}
 
 
 def matches(text, term):
@@ -30,6 +33,13 @@ def packet(graph, school, topic, course, adjacent=False):
     result = {k: graph[k] for k in ("field", "guidance", "catalog_date", "profile_date", "sources")}
     result.update(question=dict(school=school, topic=topic, course=course),
                   programs=programs, faculty=direct)
+    listed, chosen = {p["id"] for p in programs}, {t["id"] for t in direct}
+    # Keep only courses whose program is in this packet or was never identified.
+    result["offerings"] = [{**o, "programs": [p for p in o["programs"] if p in listed]}
+                           for o in graph["offerings"] if o["school"] == school and o["level"] == "대학원"
+                           and (not o["programs"] or listed.intersection(o["programs"]))
+                           and (chosen.intersection(o["faculty"])
+                                or matches(o["title"], course) and listed.intersection(o["programs"]))]
     if "experience" in graph:
         ids = {t["id"] for t in direct}
         edges = [p for p in graph["papers"] if ids.intersection(p["authors"])]

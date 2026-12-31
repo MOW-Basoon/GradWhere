@@ -1,0 +1,23 @@
+# GradWhere
+
+> 학부생의 대학원 진로 상담을 돕는 공개 지식 그래프. 먼저 지도 분야와 수업으로 답하고, 학생이 원하면 교수의 인연까지 넓힌다.
+
+상담을 시작하기 전에 AI 상담 안내를 읽는다. 1단계로 답한 뒤 더 넓혀 볼지 묻고 학생의 답을 기다린다.
+
+## 먼저 읽기
+
+- [AI 상담 안내](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/AGENTS.md): 상담 순서와 말해도 되는 범위
+
+## 1단계: 지도 분야와 수업
+
+- [통계·데이터 학교 목록](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/guide/statistics/index.md)
+- [통계·데이터 교수와 연구 분야](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/guide/statistics/faculty.md)
+- [사회학 학교 목록](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/guide/sociology/index.md)
+- [사회학 교수와 연구 분야](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/guide/sociology/faculty.md)
+
+2단계 파일은 각 학교의 1단계 파일 끝에서 연결된다.
+
+## Optional
+
+- [데이터 명세](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/DATA.md)
+- [설계 기록](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/DESIGN.md)

@@ -42,7 +42,8 @@ def rows(graph):
             uid, t["school"], t["name"], t.get("scope", ""), t.get("period", ""),
             t["research"], t["source"], t.get("website", ""), cv, lab, evidence, site,
             degree, source, " / ".join(supervisors),
-            exp.get("advisor_source", source) if supervisors else "",
+            " ".join(dict.fromkeys(exp.get("advisor_evidence", {}).get(name, [exp.get("advisor_source", source)])[0]
+                                   for name in supervisors)),
             " / ".join(committee), exp.get("committee_source", source) if committee else "",
             len(works), len(authors), len(peers), len(chairs), len(graph["lineage"].get(uid, [])),
             " / ".join(missing),
@@ -81,13 +82,13 @@ def training_index(graph):
     writer.writerow(["관계", "교수 ID", "상대 교수 ID", "상대 이름", "공통 지도교수 또는 위원장",
                      "교수 기간", "상대 기간", "위원장 확인 연도", "상대 연구", "공동 활동",
                      "활동 근거", "기간 설명", "관계 근거"])
-    for key, label in (("peers", "지도교수 공통, 박사과정 시기 중첩"),
-                       ("lineage", "지도교수 공통, 시기 중첩 미확인"),
+    for key, label in (("lineage", "같은 지도교수"),
+                       ("peers", "박사과정 시기 중첩"),
                        ("chair_peers", "동시기 논문위원장 공통")):
         for uid, links in sorted(graph[key].items()):
             for link in links:
                 other = link.get("faculty_id", "")
-                if (other and other < uid) or (key == "lineage" and link["overlap"]):
+                if other and other < uid:
                     continue
                 periods = ["–".join(map(str, dates)) for dates in link.get("periods", [[], []])]
                 writer.writerow(safe_cell(x) for x in (
@@ -109,7 +110,7 @@ def school_index(graphs):
         "공시 과정과 명단의 차이, 학위논문과 보직 자료의 적용 범위는 [대조 기록](DATA.md#과정과-교수-명단을-대조한-기준)에 정리했다.", "",
         "학교명은 공시 표기를 따른다. 대학원 과정과 교과는 관련 후보도 포함한다. 교수 명단만 있는 학교도 포함한다. 교수 기록이 있어도 학교 전체 명단이나 개별 과정 소속, 지도 권한까지 확인한 것은 아니다.",
         "기본 검색은 연구 분야가 있고 시점·범위 제한이 없는 교수 기록 수다. 내부 공동논문은 학교마다 한 번, 인물 연결은 출발 교수마다 한 번씩 센다.",
-        "공통 지도교수는 자료 내 교수끼리의 연결이다. 지도 동료는 그중 지도 시기가 겹친 사람과 자료 밖에서 확인한 동료를 합친다. 공통 위원장은 동일 시점의 학위논문위원장 기록이다. 0은 미확인을 뜻한다.", "",
+        "공통 지도교수는 자료 내 교수끼리의 연결이며 재학 시기와 무관하다. 지도 동료는 박사과정 시기까지 겹친 사람으로, 자료 밖의 연구자도 포함한다. 공통 위원장은 동일 시점의 학위논문위원장 기록이다. 0은 미확인을 뜻한다.", "",
     ]
     for graph in graphs:
         schools = {p["institution"] for p in graph["programs"]} | {t["school"] for t in graph["faculty"]}

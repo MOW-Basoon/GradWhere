@@ -14,9 +14,11 @@ private/
 !/data/links.json
 !/graphs/*/basic.json
 !/graphs/*/expanded.json
+!/graphs/*/courses.json
 !/examples/*/basic.json
 !/examples/*/expanded.json
 !/graphs/*/evidence.csv
 !/graphs/*/training.csv
+!/graphs/*/triples.csv
 !/graphs/*/publications.csv
 !/graphs/*/review.csv

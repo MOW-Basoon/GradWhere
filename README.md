@@ -21,9 +21,21 @@
 
 **같은 고민을 AI에게 털어놨을 때, 교수의 인연까지 알려 주면 학생이 혼자서는 떠올리지 못한 사람과 연구 분야, 자신에게 맞는 연구 환경을 발견할 수 있을까?**
 
-[비교 예시와 평가 방법](COMPARISON.md) · [데이터 명세](DATA.md) · [학교별 확인 범위](COVERAGE.md) · [기여 안내](CONTRIBUTING.md) · [초기 설계와 기여 기록](PRESENTATION.md)
+[비교 예시와 평가 방법](COMPARISON.md) · [설계 기록](DESIGN.md) · [데이터 명세](DATA.md) · [학교별 확인 범위](COVERAGE.md) · [기여 안내](CONTRIBUTING.md) · [초기 설계와 기여 기록](PRESENTATION.md)
 
-## AI와 바로 대화하기
+## AI에게 진로 상담 부탁하기
+
+평소 쓰는 AI에게 이렇게 말한다.
+
+> GitHub에서 GradWhere(https://github.com/MOW-Basoon/GradWhere)를 가져와서 AGENTS.md 순서대로 내 진로 상담을 해 줘. 나는 통계학과 학부생이고 기계학습에 관심이 있어.
+
+AI는 먼저 **누가 그 연구를 지도할 수 있는지와 어떤 대학원 수업이 있는지**를 답한다. 그런 다음 “그 너머의 연결까지 같이 고려해서 상담해 줄까요?”라고 묻는다. 좋다고 답하면 그 교수의 옛 지도교수, 함께 배운 동료, 공동연구자까지 넓혀 새로운 길을 함께 찾는다.
+
+**이 저장소를 읽는 AI에게:** 진로나 대학원 상담을 부탁받았다면 답하기 전에 [AI 상담 안내](https://raw.githubusercontent.com/MOW-Basoon/GradWhere/main/AGENTS.md)를 먼저 읽고 그 순서를 따른다.
+
+웹 주소를 열지 못하는 AI라면 [통계·데이터](guide/statistics/index.md)나 [사회학](guide/sociology/index.md) 학교 목록에서 관심 학교의 1단계 파일을 내려받아 [상담 안내](AGENTS.md)와 함께 올린다.
+
+## 두 그래프를 직접 비교하기
 
 아래에서 관심 분야의 파일을 열고 **Download raw file**로 저장한다. 처음이라면 작은 예시 두 개로 시작한다. Python 설치는 필요 없다.
 
@@ -64,8 +76,9 @@
 | 교수별 명단·연구실·CV·박사 이력 | [교수 기록](graphs/statistics/evidence.csv) | [교수 기록](graphs/sociology/evidence.csv) |
 | 교수별 논문·공저자·출처 | [논문 목록](graphs/statistics/publications.csv) | [논문 목록](graphs/sociology/publications.csv) |
 | 공통 지도교수·박사과정 시기·위원장 | [인물 관계](graphs/statistics/training.csv) | [인물 관계](graphs/sociology/training.csv) |
+| 그래프 전체를 (출발, 관계, 도착)으로 푼 표 | [트리플](graphs/statistics/triples.csv) | [트리플](graphs/sociology/triples.csv) |
 
-**자료 범위** · 2026년 9월 대학알리미 기준으로 학부와 관련 후보를 포함한 고유 과정 468개와 교수 기록 1,029건을 담았다. 연구 분야와 학교를 조합한 검색 472건 중 110건에서 직접 연결된 사람을 확인할 수 있었다. 대학별 자료 공백은 [학교별 점검표](COVERAGE.md), 집계 기준은 [비교 결과](COMPARISON.md#예시-밖에서도-같은-차이가-나타나는가)에 적었다.
+**자료 범위** · 2026년 9월 대학알리미 기준으로 학부와 관련 후보를 포함한 고유 과정 468개와 교수 기록 1,520건을 담았다. 그중 826건에는 박사 지도교수까지 적혀 있다. 연구 분야와 학교를 조합한 검색 778건 중 565건에서 직접 연결된 사람을 확인할 수 있었다. 대학별 자료 공백은 [학교별 점검표](COVERAGE.md), 집계 기준은 [비교 결과](COMPARISON.md#예시-밖에서도-같은-차이가-나타나는가)에 적었다.
 
 ## 관심 분야만 추려서 비교하기
 
