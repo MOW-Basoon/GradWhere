@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 356" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" text-anchor="middle">
+<title id="t">관심사에서 새로운 연구까지 이어지는 길</title>
+<desc id="d">1단계는 점들의 모양에 대한 관심사에서 서울대 김지수 교수와 통계적 기계학습 수업으로 이어진다. 2단계는 김지수 교수의 옛 지도교수 Larry Wasserman, 같은 시기에 함께 배운 Yen-Chi Chen, 은하들이 이어진 구조 연구로 이어진다.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="658" height="354" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="18" y="37" text-anchor="start" font-size="17" font-weight="700" fill="#1d4ed8">1단계 · 지도 분야와 수업</text>
+<text x="124" y="217" text-anchor="start" font-size="17" font-weight="700" fill="#b45309">2단계 · 그 너머의 연결</text>
+<rect x="16" y="56" width="188" height="96" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+<text x="110" y="100" font-size="18" font-weight="700" fill="#0f172a">관심사</text>
+<text x="110" y="124" font-size="16" fill="#334155">점들이 이루는 모양</text>
+<rect x="236" y="56" width="188" height="96" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+<text x="330" y="100" font-size="18" font-weight="700" fill="#0f172a">서울대 김지수 교수</text>
+<text x="330" y="124" font-size="16" fill="#334155">위상자료분석</text>
+<rect x="456" y="56" width="188" height="96" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+<text x="550" y="92" font-size="18" font-weight="700" fill="#0f172a">통계적 기계학습</text>
+<text x="550" y="116" font-size="16" fill="#334155">대학원 수업</text>
+<text x="550" y="136" font-size="16" fill="#334155">2026-1 담당</text>
+<rect x="16" y="236" width="188" height="96" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="110" y="272" font-size="18" font-weight="700" fill="#0f172a">Larry Wasserman</text>
+<text x="110" y="296" font-size="16" fill="#334155">김지수 교수의</text>
+<text x="110" y="316" font-size="16" fill="#334155">옛 지도교수</text>
+<rect x="236" y="236" width="188" height="96" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="330" y="272" font-size="18" font-weight="700" fill="#0f172a">Yen-Chi Chen</text>
+<text x="330" y="296" font-size="16" fill="#334155">같은 시기에</text>
+<text x="330" y="316" font-size="16" fill="#334155">함께 배운 동료</text>
+<rect x="456" y="236" width="188" height="96" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="550" y="272" font-size="18" font-weight="700" fill="#0f172a">새로 만난 연구</text>
+<text x="550" y="296" font-size="16" fill="#334155">은하들이 이어진</text>
+<text x="550" y="316" font-size="16" fill="#334155">구조</text>
+<path d="M204 104H235" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M424 104H455" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M204 284H235" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<path d="M424 284H455" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<path d="M330 152V180H110V235" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+</svg>
