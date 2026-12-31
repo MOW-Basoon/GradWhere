@@ -637,3 +637,29 @@ class GradWhereTests(unittest.TestCase):
                 for phrase in ("되묻지 않고", "다시 묻지 않는다", "아직 말하지 않았다면"):
                     self.assertIn(phrase, text)
         self.assertIn("억지로 채우지 않는다", (ROOT.parent / "AGENTS.md").read_text(encoding="utf8"))
+
+    def test_front_page(self):
+        """The README numbers come from the graphs, and every file it offers exists."""
+        import re
+        root = ROOT.parent
+        text = (root / "README.md").read_text(encoding="utf8")
+        graphs = [read(f, "expanded") for f in ("statistics", "sociology")]
+        for label, count in (
+                ("공시된 학과·전공 과정", lambda g: len(g["programs"])),
+                ("교수 기록", lambda g: len(g["faculty"])),
+                ("담당 교수가 적힌 강좌", lambda g: len(g["offerings"])),
+                ("박사 지도교수를 확인한 교수", lambda g: sum(bool(e.get("advisors")) for e in g["experience"].values())),
+                ("같은 스승에게 배운 교수 쌍", lambda g: len({frozenset((uid, p["faculty_id"]))
+                                                   for uid, people in g["lineage"].items() for p in people})),
+                ("교수와 공동논문의 연결", lambda g: sum(map(len, g["network"].values())))):
+            self.assertIn("| " + " | ".join([label] + [f"{count(g):,}" for g in graphs]) + " |", text)
+        for target in re.findall(r"\]\((?!https?:|#)([^)#]+)", text):
+            self.assertTrue((root / target).exists(), target)
+        for field in ("statistics", "sociology"):
+            for name in ("basic.json", "expanded.json", "courses.json", "triples.csv"):
+                self.assertIn(f"graphs/{field}/{name}", text)
+        # The example on the front page must stay true.
+        taught = {(o["title"], tuple(o["instructors"])): o["terms"] for o in graphs[0]["offerings"]
+                  if o["school"] == "서울대학교" and o["level"] == "대학원"}
+        self.assertIn("2026-1", taught["통계적 기계학습", ("김지수",)])
+        self.assertIn("2027-1", taught["통계적 기계학습", ("김용대",)])
